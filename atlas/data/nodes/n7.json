@@ -48,7 +48,7 @@
    "status": "public",
    "one_liner": "Managed OpenAI-compatible inference for open-weight models and a WebAssembly sandbox for agent code (beta)",
    "url": "https://www.akamai.com",
-   "source": "https://www.infobae.com/america/agencias/2026/10/30/google-anuncia-el-cierre-de-su-agente-de-codificacion-jules-que-se-unificara-con-la-plataforma-antigravity/",
+   "source": "https://www.akamai.com/newsroom/press-release/akamai-launches-ai-inference-service-and-agent-execution-environment",
    "tags": [
     "developer",
     "security"
@@ -344,6 +344,30 @@
    "source": "https://www.f5.com/products/ai-gateway"
   },
   {
+   "name": "fal",
+   "aka": [
+    "fal.ai"
+   ],
+   "kind": "company",
+   "subsegments": [
+    "n7.api",
+    "n4.serverless"
+   ],
+   "hq": "US",
+   "region": "North America",
+   "status": "private",
+   "one_liner": "Inference platform and serverless GPU cloud for image, video and audio generative models",
+   "url": "https://fal.ai",
+   "source": "https://fal.ai/blog/series-e-f",
+   "stage": "Series C+",
+   "last_round": "$1.3B Series F led by Bessemer at ~$16B valuation (Nov 2026)",
+   "round_source": "https://techstartups.com/2026/11/04/startup-funding-news-today-november-4-2026-fal-traversal-lingchuan-technology-more/",
+   "tags": [
+    "performance",
+    "developer"
+   ]
+  },
+  {
    "name": "Featherless AI",
    "kind": "company",
    "subsegments": [
@@ -486,8 +510,8 @@
    "tags": [
     "security"
    ],
-   "url": "https://thehackernews.com/2025/11/google-launches-private-ai-compute.html",
-   "source": "https://thehackernews.com/2025/11/google-launches-private-ai-compute.html",
+   "url": "https://blog.google/technology/ai/google-private-ai-compute/",
+   "source": "https://blog.google/technology/ai/google-private-ai-compute/",
    "note": "Launched Nov 2025"
   },
   {
@@ -607,6 +631,27 @@
    ],
    "url": "https://github.com/kvcache-ai/ktransformers",
    "source": "https://github.com/kvcache-ai/ktransformers"
+  },
+  {
+   "name": "Luminal",
+   "kind": "company",
+   "subsegments": [
+    "n7.opt",
+    "n7.api"
+   ],
+   "hq": "US",
+   "region": "North America",
+   "status": "private",
+   "one_liner": "Search-based ML compiler that finds fastest kernels per chip, plus a serverless inference cloud",
+   "url": "https://luminal.com",
+   "source": "https://techfundingnews.com/luminal-25m-series-a-ai-inference-compiler-cloud/",
+   "stage": "Series A",
+   "last_round": "$25M Series A led by Standard Capital (Nov 2026)",
+   "round_source": "https://techfundingnews.com/luminal-25m-series-a-ai-inference-compiler-cloud/",
+   "tags": [
+    "performance",
+    "cost"
+   ]
   },
   {
    "name": "Martian",

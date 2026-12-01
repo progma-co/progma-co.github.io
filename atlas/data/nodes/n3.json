@@ -162,7 +162,10 @@
     "performance"
    ],
    "url": "https://ayarlabs.com",
-   "source": "https://ayarlabs.com"
+   "source": "https://ayarlabs.com",
+   "stage": "Series C+",
+   "last_round": "$650M Series E (Mar 2026, extended Sep 2026; led by Neuberger Berman)",
+   "round_source": "https://siliconangle.com/2026/09/10/ayar-labs-bags-150m-in-additional-series-e-funding-to-help-make-bigger-ai-chip-clusters/"
   },
   {
    "name": "Canonical MAAS",
@@ -882,7 +885,7 @@
    "url": "https://www.lumentum.com",
    "source": "https://www.tomshardware.com/tech-industry/semiconductors/marvell-to-buy-lumentum-in-usd115-billion-all-stock-deal-combined-company-to-supply-scale-up-and-scale-in-optics-for-ai-data-centers",
    "parent": "Marvell (agreed Nov 2026)",
-   "note": "Marvell agreed to acquire in an all-stock deal, Nov 2026; close expected H1 2028"
+   "note": "Pending acquisition by Marvell (all-stock, ~$115B EV, announced Nov 2026); close expected H1 2028. NOT yet closed."
   },
   {
    "name": "MinIO",
@@ -1346,7 +1349,10 @@
    ],
    "url": "https://www.vastdata.com",
    "source": "https://www.blocksandfiles.com/flash/2026/03/11/vast-data-raises-1b-at-30b-valuation-as-ai-storage-demand-surges/5208106",
-   "note": "Raised $1B at $30B valuation (Mar 2026)"
+   "note": "Raised $1B Series F at $30B valuation (reported Mar, announced 22 Apr 2026)",
+   "stage": "Series C+",
+   "last_round": "$1B Series F at $30B valuation, Apr 2026 (led by Drive Capital)",
+   "round_source": "https://siliconangle.com/2026/04/22/vast-data-raises-1b-30b-valuation-ai-infrastructure-demand-accelerates/"
   },
   {
    "name": "Vdura",

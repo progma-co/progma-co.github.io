@@ -112,7 +112,7 @@
    ],
    "url": "https://www.amd.com",
    "source": "https://www.datacenterdynamics.com/en/news/amd-extends-acquisition-run-brings-software-optimization-firm-brium-and-staff-from-recently-shuttered-untether-ai-into-the-fold/",
-   "note": "2025 acqui-hires of Untether AI team and Brium (compiler) to strengthen inference/software"
+   "note": "Completed Taalas (hardwired inference chips, ~$2.9B) 17 Nov 2026 and World Labs 16 Nov 2026; 2025 acqui-hires of Untether AI team and Brium (compiler)"
   },
   {
    "name": "Ampere Computing",
@@ -230,7 +230,8 @@
     "cost"
    ],
    "url": "https://aws.amazon.com/ai/machine-learning/trainium/",
-   "source": "https://aws.amazon.com/ai/machine-learning/trainium/"
+   "source": "https://www.geekwire.com/2026/amazon-is-buying-decarts-ai-chip-software-for-a-reported-7-5b-and-bringing-its-founders-aboard/",
+   "note": "23 Nov 2026: Amazon agreed to acquire Decart's optimization stack and hire its founders/team into Annapurna Labs to boost Trainium/Inferentia performance (pending regulatory clearance; ~$7.5B reported by Bloomberg, unconfirmed). Bloomberg reported 29 Nov 2026 that Amazon plans to sell Trainium systems to third parties (unconfirmed by Amazon)."
   },
   {
    "name": "Axelera AI",
@@ -640,7 +641,10 @@
    ],
    "url": "https://www.etched.com",
    "source": "https://www.builtinsf.com/articles/etched-raises-500m-funding-20260114",
-   "note": "Raised $500M Jan 2026; further raises at higher valuations reported mid-2026"
+   "note": "Raised $500M Jan 2026, $300M Series C at $10.3B Jul 2026, then $700M at $21B Aug 2026",
+   "stage": "Series C+",
+   "last_round": "$700M at $21B valuation, Aug 2026 (led by Jane Street)",
+   "round_source": "https://siliconangle.com/2026/08/18/inference-chip-startup-etched-raises-another-700m-at-21b-valuation/"
   },
   {
    "name": "Euclyd",
@@ -692,7 +696,7 @@
    ],
    "url": "https://www.ferricsemi.com",
    "source": "https://www.credenceresearch.com/news/onsemi-acquire-ferric-775-million-integrated-voltage-regulators-ai-processors",
-   "note": "onsemi agreed to acquire for $600M cash plus up to $175M milestones (Nov 2026); close expected Q4 2026"
+   "note": "Pending acquisition by onsemi ($600M cash plus up to $175M milestones, announced 2 Nov 2026); close expected Q4 2026; no completion announced as of 1 Dec 2026."
   },
   {
    "name": "Fractile",
@@ -761,13 +765,17 @@
    "region": "North America",
    "status": "public",
    "parent": "Alphabet",
-   "one_liner": "In-house Tensor Processing Units (Ironwood/v7) for Google and Google Cloud customers",
+   "one_liner": "In-house Tensor Processing Units (Ironwood, TPU 8 family) for Google and Google Cloud customers",
    "tags": [
     "performance",
     "cost"
    ],
    "url": "https://cloud.google.com/tpu",
-   "source": "https://cloud.google.com/tpu"
+   "source": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/tpu-8i-max-and-8tx/",
+   "aka": [
+    "TPU 8tx",
+    "TPU 8i Max"
+   ]
   },
   {
    "name": "Graphcore",
@@ -1425,7 +1433,7 @@
    ],
    "url": "https://www.nvidia.com",
    "source": "https://evertiq.com/design/2025-12-17-nvidia-acquires-slurm-developer-schedmd",
-   "note": "Acquired SchedMD (Slurm) Dec 2025; licensed Groq tech and hired its leaders Dec 2025 (~$20B reported); ~$900M Enfabrica acqui-hire Sep 2025"
+   "note": "Jensen Huang resigned as CEO 12 Nov 2026 (CFO Colette Kress interim CEO); board reinstated him 23 Nov 2026 and created a National Security and Export Control Committee. Acquired SchedMD (Slurm) Dec 2025; licensed Groq tech and hired its leaders Dec 2025 (~$20B reported); ~$900M Enfabrica acqui-hire Sep 2025"
   },
   {
    "name": "NXP (incl. Kinara)",
@@ -1802,7 +1810,10 @@
     "cost"
    ],
    "url": "https://sima.ai",
-   "source": "https://sima.ai"
+   "source": "https://sima.ai",
+   "stage": "Series C+",
+   "last_round": "$150M Series C at $1.45B valuation, Sep 2026",
+   "round_source": "https://thenextweb.com/news/sima-ai-150m-series-c-1-45bn-valuation-physical-ai"
   },
   {
    "name": "SiPearl",
@@ -1890,13 +1901,15 @@
    ],
    "hq": "CA",
    "region": "North America",
-   "status": "private",
+   "status": "acquired",
    "one_liner": "Model-specific hardwired inference chips that bake model weights into silicon",
    "tags": [
     "cost"
    ],
    "url": "https://taalas.com",
-   "source": "https://taalas.com"
+   "source": "https://www.techpowerup.com/354943/amd-completes-acquisition-of-taalas-to-advance-ai-inference",
+   "parent": "AMD (2026)",
+   "note": "AMD completed acquisition on 17 Nov 2026 (agreed 6 Aug 2026; ~$2.9B cash and stock incl. up to ~$1.4B contingent, per AMD 10-Q)"
   },
   {
    "name": "Teramount",
@@ -2848,7 +2861,8 @@
     "developer"
    ],
    "url": "https://www.classiq.io",
-   "source": "https://www.classiq.io"
+   "source": "https://postquantum.com/industry-news/intel-classiq-acquisition/",
+   "note": "Pending acquisition by Intel (definitive agreement announced 26 Oct 2026; ~$2.2-2.3B reported, terms undisclosed by Intel); close expected H1 2027. NOT yet closed."
   },
   {
    "name": "D-Wave Quantum",

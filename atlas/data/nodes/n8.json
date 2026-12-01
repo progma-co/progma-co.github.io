@@ -510,6 +510,28 @@
    "source": "https://brave.com/search/api/"
   },
   {
+   "name": "C1.ai",
+   "aka": [
+    "ConductorOne"
+   ],
+   "kind": "company",
+   "subsegments": [
+    "n8.identity",
+    "n8.gov"
+   ],
+   "hq": "US",
+   "region": "North America",
+   "status": "acquired",
+   "parent": "Workday (2026)",
+   "one_liner": "Identity governance for employees and AI agents: scoped access, policy enforcement, shadow-agent discovery",
+   "url": "https://www.c1.ai",
+   "source": "https://www.unite.ai/workday-closes-c1-ai-deal-to-govern-employee-and-ai-agent-access",
+   "tags": [
+    "security",
+    "enterprise"
+   ]
+  },
+  {
    "name": "C3 AI",
    "kind": "company",
    "subsegments": [
@@ -769,6 +791,26 @@
    "note": "~$25B acquisition closed Feb 2026"
   },
   {
+   "name": "Dante Security",
+   "kind": "company",
+   "subsegments": [
+    "n8.identity",
+    "n8.security"
+   ],
+   "hq": "US",
+   "region": "North America",
+   "status": "private",
+   "one_liner": "Discovers enterprise AI agents and ties each agent's actions to a named human owner for audit",
+   "url": "https://www.dantesecurity.ai",
+   "source": "https://www.unite.ai/dante-security-10-million-seed-ai-agent-accountability",
+   "stage": "Pre-seed/Seed",
+   "last_round": "$10M seed led by NFX (Nov 2026)",
+   "round_source": "https://www.unite.ai/dante-security-10-million-seed-ai-agent-accountability",
+   "tags": [
+    "security"
+   ]
+  },
+  {
    "name": "Databricks (Agent Bricks, Mosaic AI, MLflow)",
    "aka": [
     "Databricks Mosaic AI",
@@ -975,6 +1017,24 @@
    "source": "https://domino.ai"
   },
   {
+   "name": "Dreadnode",
+   "kind": "company",
+   "subsegments": [
+    "n8.security"
+   ],
+   "hq": "US",
+   "region": "North America",
+   "status": "private",
+   "one_liner": "Automated AI red-teaming of models, agents and MCP servers against 100+ attack strategies",
+   "url": "https://dreadnode.io",
+   "source": "https://www.cyberdaily.au/security/14400-crowdstrike-to-acquire-fiddler-ai-and-dreadnode-in-push-to-secure-enterprise-ai",
+   "note": "Pending acquisition by CrowdStrike (announced 3 Nov 2026, ~$95M reported; expected close by 31 Jan 2027)",
+   "tags": [
+    "security"
+   ],
+   "parent": "CrowdStrike (agreed Nov 2026)"
+  },
+  {
    "name": "Elastic (Elasticsearch, Jina AI)",
    "aka": [
     "Jina AI"
@@ -1117,8 +1177,9 @@
     "enterprise"
    ],
    "url": "https://www.fiddler.ai",
-   "source": "https://www.csoonline.com/article/4244500/crowdstrike-to-acquire-fiddler-dreadnode-to-extend-ai-security-across-agent-lifecycle.html",
-   "parent": "CrowdStrike (agreed Nov 2026)"
+   "source": "https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-acquire-fiddler-deliver-agent-observability-ai-trust",
+   "parent": "CrowdStrike (agreed Nov 2026)",
+   "note": "Pending acquisition by CrowdStrike (announced 3 Nov 2026, ~$400M reported; expected to close in CrowdStrike's fiscal Q4 FY2027, i.e. by 31 Jan 2027). Not closed as of 1 Dec 2026."
   },
   {
    "name": "Future AGI",
@@ -1415,7 +1476,8 @@
     "enterprise"
    ],
    "url": "https://www.honeyhive.ai",
-   "source": "https://www.honeyhive.ai"
+   "source": "https://elastic.co/blog/elastic-and-honeyhive",
+   "note": "Pending acquisition by Elastic (agreement announced 19 Nov 2026, terms undisclosed); not closed as of 1 Dec 2026"
   },
   {
    "name": "Humanloop",
@@ -1678,7 +1740,9 @@
    ],
    "url": "https://www.langchain.com",
    "source": "https://www.langchain.com",
-   "note": "Raised $125M at $1.25B valuation (Oct 2025)"
+   "stage": "Series C+",
+   "last_round": "$300M Series C at $3B valuation (Nov 2026), led by CapitalG",
+   "round_source": "https://www.langchain.com/blog/series-c"
   },
   {
    "name": "LangWatch",
@@ -2131,6 +2195,25 @@
    "source": "https://nanonets.com"
   },
   {
+   "name": "Nebuly",
+   "kind": "company",
+   "subsegments": [
+    "n8.eval"
+   ],
+   "hq": "US",
+   "region": "North America",
+   "status": "private",
+   "one_liner": "Analytics on AI agent and LLM usage to measure productivity and revenue impact for enterprises",
+   "url": "https://nebuly.com",
+   "source": "https://www.thesaasnews.com/news/nebuly-raises-21m-series-a/",
+   "stage": "Series A",
+   "last_round": "$21M Series A led by Planven (Nov 2026)",
+   "round_source": "https://www.thesaasnews.com/news/nebuly-raises-21m-series-a/",
+   "tags": [
+    "enterprise"
+   ]
+  },
+  {
    "name": "Nekuda",
    "kind": "company",
    "subsegments": [
@@ -2314,21 +2397,19 @@
    "name": "OpenAI Agents SDK & AgentKit",
    "kind": "company",
    "subsegments": [
-    "n8.framework",
-    "n8.lowcode",
-    "n8.eval"
+    "n8.framework"
    ],
    "hq": "US",
    "region": "North America",
    "status": "private",
    "parent": "OpenAI",
-   "one_liner": "Agents SDK, visual Agent Builder, ChatKit and evals for building agents on OpenAI models",
+   "one_liner": "Agents SDK and ChatKit for building agents on OpenAI models; Agent Builder and Prompts API retired Nov 2026",
    "tags": [
     "developer"
    ],
    "url": "https://openai.com/index/introducing-agentkit/",
-   "source": "https://openai.com/index/introducing-agentkit/",
-   "note": "AgentKit launched Oct 2025; acquired Promptfoo (Mar 2026)"
+   "source": "https://developers.openai.com/api/docs/deprecations",
+   "note": "Agent Builder and /v1/prompts API shut down 30 Nov 2026 (notice 3 Jun 2026); Evals dashboard/API made read-only with migration to Promptfoo. ChatKit remains available. Acquired Promptfoo (Mar 2026)."
   },
   {
    "name": "Openlayer",
@@ -2584,7 +2665,7 @@
    ],
    "url": "https://www.pipecat.ai",
    "source": "https://deepgram.com/blog/daily-pipecat-deepgram",
-   "note": "Deepgram is acquiring Daily (announced Oct 2026, pending); Pipecat to move to an independent Pipecat Foundation and stay open source"
+   "note": "Daily is pending acquisition by Deepgram (announced 29 Oct 2026, terms undisclosed); no completion announced as of 1 Dec 2026. Pipecat to move to an independent Pipecat Foundation and stay BSD-2 licensed."
   },
   {
    "name": "Pipedream",
@@ -2604,6 +2685,29 @@
    "url": "https://pipedream.com",
    "source": "https://pipedream.com/blog/pipedream-to-be-acquired-by-workday/",
    "note": "Workday agreed to acquire, Nov 2025"
+  },
+  {
+   "name": "Prefect",
+   "aka": [
+    "FastMCP",
+    "ThruWire"
+   ],
+   "kind": "company",
+   "subsegments": [
+    "n8.orch",
+    "n8.durable",
+    "n8.tools"
+   ],
+   "hq": "US",
+   "region": "North America",
+   "status": "private",
+   "one_liner": "Workflow orchestration for data and agentic workloads; maintains FastMCP for building MCP servers",
+   "url": "https://www.prefect.io",
+   "source": "https://www.unite.ai/prefect-buys-thruwire-to-add-checkpoints-for-long-running-ai-agents",
+   "tags": [
+    "developer",
+    "open-source"
+   ]
   },
   {
    "name": "Prompt Security",

@@ -1,5 +1,5 @@
 {
- "asof": "18 Nov 2026",
+ "asof": "1 Dec 2026",
  "personas": [
   {
    "id": "inference",
@@ -223,6 +223,10 @@
  ],
  "changelog": [
   {
+   "date": "1 Dec 2026",
+   "text": "13 additions, 10 acquisitions/mergers, 2 shutdowns, 106 corrections, 11 funding updates. Highlights: Anthropic listed on Nasdaq (ANT) on 19 Nov; AMD closed Taalas and World Labs, and Workday closed C1.ai (formerly ConductorOne); Palo Alto Networks agreed to buy Applied Compute, ElevenLabs agreed to buy Kotoba, Elastic agreed to buy HoneyHive and Amazon agreed to buy Decart's optimisation stack; Sierra raised $1.75B at $30B and Isomorphic Labs $5B; OpenAI retired Agent Builder and Jules went read-only ahead of its 31 Dec shutdown; added fal, Luminal, Marlowe, Model ML, Blue J and Thinking Machines' first open-weight model, Inkling 2 Mini; Siemens Energy is now Omterra and Damac Edgnex is DAMAC Digital."
+  },
+  {
    "date": "18 Nov 2026",
    "text": "Out-of-cycle update. New box: Quantum processors & systems, with QpiAI (India's full-stack superconducting quantum computer and its own Bengaluru chip foundry), IBM Quantum, Google Quantum AI, Quantinuum, IonQ, PsiQuantum, IQM, Pasqal, Rigetti, D-Wave, QuEra, Classiq and QNu Labs. Also added companies seen at Bengaluru Tech Summit 2026: Vicharak, Sensesemi, SignOff Semiconductors, Mettlesemi, PragyanAI, NeevSemi, Datasamudra, IndicStack AI, Vaani AI Research, TrustFabric, KavachAI, SatSure and Fivetran."
   },
@@ -243,58 +247,10 @@
   "goatcounter": ""
  },
  "recheck_cursor": {
-  "link": "n0",
-  "after": "Submer",
-  "note": "Next slice starts after this entry; 'pending' were in the 15 Nov 2026 slice but not verified (search limit) and go first next time",
+  "link": "n1",
+  "after": "Nova",
+  "note": "Next slice starts after this entry; 'pending' were in the 1 Dec 2026 slice but not verified (search limit) and go first next time",
   "pending": [
-   "Build AI",
-   "Deeptune",
-   "Human Archive",
-   "Idler",
-   "Lilac",
-   "Mecka AI",
-   "Re-LAION-5B",
-   "Intellihealth",
-   "Shodh AI",
-   "OpenMDW License",
-   "Google Private AI Compute",
-   "Bloomberg (Terminal AI)",
-   "CoCounsel (Thomson Reuters)",
-   "Ode with Anthropic",
-   "EU Code of Practice on Transparency of AI-generated Content",
-   "IndiaAI Startups Global",
-   "Nava",
-   "ABB",
-   "Adani Green Energy",
-   "AECOM",
-   "AirTrunk",
-   "Auras Technology",
-   "Bechtel",
-   "Black & Veatch",
-   "Blackstone",
-   "Blue Owl Capital",
-   "Brookfield Asset Management",
-   "Brookfield Renewable",
-   "CapitaLand (data centres)",
-   "Caterpillar",
-   "CBRE Data Center Solutions",
-   "center3",
-   "Comfort Systems USA",
-   "CtrlS Datacenters",
-   "Cummins",
-   "Cushman & Wakefield",
-   "CyrusOne",
-   "Damac Edgnex",
-   "Delta Electronics",
-   "Digital Realty",
-   "Dominion Energy",
-   "DPR Construction",
-   "EMCOR",
-   "Entergy",
-   "Equinix",
-   "GDS Holdings",
-   "GE Vernova",
-   "GIC",
    "Hammond Power Solutions",
    "HD Hyundai Electric",
    "Hitachi Energy",
@@ -314,16 +270,33 @@
    "NRG Energy",
    "NTPC",
    "NuScale Power",
-   "nVent",
-   "Quanta Services",
-   "Rolls-Royce Power Systems (mtu)",
-   "Rolls-Royce SMR",
-   "Securitas",
-   "Siemens Energy",
-   "Siemens Smart Infrastructure",
-   "Sterling Infrastructure",
-   "Stulz",
-   "Submer"
+   "Micron Technology",
+   "MIPS",
+   "Nanya Technology",
+   "Naura Technology",
+   "Nikon",
+   "Nittobo",
+   "Nova"
+  ]
+ },
+ "next_run_first": {
+  "set": "1 Dec 2026",
+  "note": "Cover these before the regular scan in the next fortnightly run; they were left uncovered on 1 Dec 2026 when the web-search budget ran out.",
+  "recheck": "All names in recheck_cursor.pending (26 listings) first, then continue after recheck_cursor.after",
+  "scan_gaps": [
+   "n0 Energy & Data Centres and n3 Systems, Networking & Storage: new entrants and funding",
+   "n7 Inference & Serving and n8 Dev Tooling: licence changes, archived repos, rebrands, vector DBs, routers/gateways, funding for listed companies, multi-segment check",
+   "n10 Services & Adoption and n11 Users: SI, consultancy and GCC deals; Indian application and services companies",
+   "n4 neoclouds, n5 data labelling and RL environments: thin coverage"
+  ],
+  "open_checks": [
+   "onsemi-Ferric: closed? (expected Q4 2026)",
+   "Salesforce-Fin (Jun 2026) and Zendesk-Forethought (Mar 2026): closed?",
+   "Tomoro: status acquired but parent says agreed May 2026; confirm close and fix either way",
+   "Anthropic-Stainless (reported ~26 Nov 2026): source and add if confirmed",
+   "Leads to source: Mirendil, GMI Cloud round, PaleBlueDot AI, CScale, Dream Labs, Corma, Numa, Five9-Level AI, Nebius-Inferize",
+   "Synthesis AI reported offline; Pipecat (Daily) vs Pipecat possible duplicate; Meta Muse open models missing",
+   "Swap trade-press sources for primary ones where possible (Anthropic IPO, C1.ai, Prefect, Luminal, Nebuly)"
   ]
  }
 }
