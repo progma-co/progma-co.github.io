@@ -130,10 +130,13 @@
    "hq": "DE",
    "region": "Europe",
    "status": "private",
-   "note": "NVIDIA-backed late-stage round (2026)",
+   "note": "Series F led by SoftBank with NVIDIA and Hitachi (12 Nov 2026)",
    "one_liner": "AI-driven robotic arms, hands and humanoids for industrial automation",
    "url": "https://www.agile-robots.com",
-   "source": "https://dealroom.co/news/164126-nvidia-backs-germanys-agile-robots-in-late-stage-round/"
+   "source": "https://www.automate.org/robotics/news/physical-ai-leader-agile-robots-raises-500-million-series-f-at-8-5-billion-valuation-to-accelerate-global-growth",
+   "stage": "Series C+",
+   "last_round": "$500M Series F at $8.5B valuation (Nov 2026)",
+   "round_source": "https://www.automate.org/robotics/news/physical-ai-leader-agile-robots-raises-500-million-series-f-at-8-5-billion-valuation-to-accelerate-global-growth"
   },
   {
    "name": "Agility Robotics",
@@ -661,9 +664,12 @@
    "hq": "US",
    "region": "North America",
    "status": "private",
-   "one_liner": "Generative AI summaries and document search on the Bloomberg Terminal",
-   "url": "https://www.bloomberg.com/professional/",
-   "source": "https://www.bloomberg.com/professional/"
+   "one_liner": "AI news and earnings summaries, document search and ASKB agentic assistant on the Bloomberg Terminal",
+   "url": "https://professional.bloomberg.com/products/bloomberg-terminal/ai/",
+   "source": "https://professional.bloomberg.com/products/bloomberg-terminal/ai/",
+   "aka": [
+    "ASKB"
+   ]
   },
   {
    "name": "Bloomreach",
@@ -680,6 +686,26 @@
    ],
    "url": "https://www.bloomreach.com",
    "source": "https://documentation.bloomreach.com/clarity/docs/get-started-with-bloomreach-clarity"
+  },
+  {
+   "name": "Blue J",
+   "kind": "company",
+   "subsegments": [
+    "n9.finance",
+    "n9.legal"
+   ],
+   "hq": "CA",
+   "region": "North America",
+   "status": "private",
+   "stage": "Series C+",
+   "last_round": "$176M Series E at >$700M valuation (Nov 2026)",
+   "round_source": "https://www.cpapracticeadvisor.com/2026/11/10/blue-j-announces-us176-million-series-e-to-put-ai-agents-to-work-for-tax-professionals/193567/",
+   "one_liner": "AI tax research and agentic workflows for tax professionals, such as return reviews and IRS notice responses",
+   "url": "https://www.bluej.com",
+   "source": "https://www.cpapracticeadvisor.com/2026/11/10/blue-j-announces-us176-million-series-e-to-put-ai-agents-to-work-for-tax-professionals/193567/",
+   "tags": [
+    "enterprise"
+   ]
   },
   {
    "name": "Blue Yonder",
@@ -729,7 +755,7 @@
    ],
    "url": "https://www.bolna.ai",
    "source": "https://techcrunch.com/2026/01/20/bolna-nabs-6-3-million-from-general-catalyst-for-its-india-focused-voice-orchestration-platform/",
-   "note": "$6.3M seed led by General Catalyst (Jan 2026)"
+   "note": "$6.3M seed led by General Catalyst (Jan 2026). Nov 2026: partnered with Truecaller for caller ID and AI-call disclosure on enterprise voice-agent calls"
   },
   {
    "name": "Bolt.new (StackBlitz)",
@@ -924,15 +950,16 @@
    ],
    "hq": "US",
    "region": "North America",
-   "status": "private",
+   "status": "public",
    "one_liner": "Chat assistant, Claude Code coding agent and desktop/browser agents for work tasks",
    "tags": [
     "enterprise",
     "developer"
    ],
    "url": "https://claude.ai",
-   "source": "https://www.anthropic.com/news/acquires-vercept",
-   "note": "Acquired Vercept (computer-use agents) Feb 2026"
+   "source": "https://www.techrepublic.com/article/news-anthropic-ipo-nasdaq-trading-debut/",
+   "note": "Acquired Vercept (computer-use agents) Feb 2026",
+   "parent": "Anthropic"
   },
   {
    "name": "Clay",
@@ -1158,7 +1185,8 @@
    ],
    "url": "https://cresta.com",
    "source": "https://www.salesforce.com/news/stories/salesforce-signs-definitive-agreement-to-acquire-cresta/",
-   "parent": "Salesforce (agreed Nov 2026)"
+   "parent": "Salesforce (agreed Nov 2026)",
+   "note": "Pending acquisition by Salesforce (definitive agreement announced 2 Nov 2026; expected to close in Salesforce's Q1 FY2028, subject to regulatory approvals). Not closed as of 1 Dec 2026"
   },
   {
    "name": "Cropin",
@@ -2053,13 +2081,13 @@
    "region": "North America",
    "status": "public",
    "parent": "Alphabet",
-   "one_liner": "Google's agent-first IDE; the Jules asynchronous coding agent is being folded into it",
+   "one_liner": "Google's agent-first IDE; the Jules coding agent is read-only and shuts down 31 Dec 2026",
    "tags": [
     "developer"
    ],
    "url": "https://antigravity.google",
-   "source": "https://www.infobae.com/america/agencias/2026/10/30/google-anuncia-el-cierre-de-su-agente-de-codificacion-jules-que-se-unificara-con-la-plataforma-antigravity/",
-   "note": "Google announced on 30 Oct 2026 that Jules will shut down and its capabilities move into Antigravity"
+   "source": "https://jules.google/docs/changelog/2026-10-29",
+   "note": "Jules active use ended 11 Nov 2026; read-only until it shuts down on 31 Dec 2026. Google says its learnings feed Antigravity; users can export data via Jules Tools CLI. Not yet fully shut down as of 1 Dec 2026"
   },
   {
    "name": "Google Cloud Marketplace (AI agents)",
@@ -2323,8 +2351,8 @@
    "region": "Asia-Pacific",
    "status": "private",
    "stage": "Series C+",
-   "last_round": "$100M Series C, Sep 2026 (Blackbird, Headline, Point72 Ventures)",
-   "round_source": "https://www.cbinsights.com/company/heidi-health/financials",
+   "last_round": "$100M Series C plus $240M growth investment at $900M valuation, Sep 2026 (Blackbird; General Catalyst Customer Value Fund)",
+   "round_source": "https://www.financialcontent.com/article/bizwire-2026-9-22-heidi-secures-us340m-to-scale-agents-across-health-systems-globally",
    "one_liner": "AI medical scribe used by clinicians across many countries",
    "url": "https://www.heidihealth.com",
    "source": "https://www.heidihealth.com"
@@ -3378,6 +3406,25 @@
    "one_liner": "Conversation intelligence and agent assist for contact centres and in-car voice",
    "url": "https://www.mihup.ai",
    "source": "https://www.ringg.ai/blog/best-ai-voice-agent-companies"
+  },
+  {
+   "name": "Model ML",
+   "kind": "company",
+   "subsegments": [
+    "n9.finance"
+   ],
+   "hq": "GB",
+   "region": "Europe",
+   "status": "private",
+   "stage": "Series B",
+   "last_round": "$250M Series B at $1.5B valuation (Nov 2026)",
+   "round_source": "https://tech.eu/2026/11/17/model-ml-hits-15b-valuation-with-250m-raise-just-18-months-after-emerging-from-stealth/",
+   "one_liner": "AI agents automating banking, consulting and investment workflows, deployable on the client's own infrastructure",
+   "url": "https://modelml.com",
+   "source": "https://tech.eu/2026/11/17/model-ml-hits-15b-valuation-with-250m-raise-just-18-months-after-emerging-from-stealth/",
+   "tags": [
+    "enterprise"
+   ]
   },
   {
    "name": "MoEngage",
@@ -4575,7 +4622,10 @@
    "status": "private",
    "one_liner": "AI agents for account research and revenue workflows",
    "url": "https://www.rox.com",
-   "source": "https://www.rox.com"
+   "source": "https://www.prnewswire.com/news-releases/rox-raises-100-million-series-b-at-1-3-billion-valuation-to-grow-revenue-for-the-global-2000--302936434.html",
+   "stage": "Series B",
+   "last_round": "$100M Series B at $1.3B valuation (Nov 2026)",
+   "round_source": "https://www.prnewswire.com/news-releases/rox-raises-100-million-series-b-at-1-3-billion-valuation-to-grow-revenue-for-the-global-2000--302936434.html"
   },
   {
    "name": "RWS (Language Weaver)",
@@ -4660,15 +4710,15 @@
    "region": "North America",
    "status": "private",
    "stage": "Series C+",
-   "last_round": "$2B at $12.7B valuation, Mar 2026",
-   "round_source": "https://bloomberg.com/news/articles/2026-03-26/defense-startup-shield-ai-nabs-2-billion-at-12-7-billion-value",
+   "last_round": "$1B Series H at $28.8B post-money valuation (Nov 2026)",
+   "round_source": "https://www.airframer.com/news/release/shield-to-acquire-echodyne-in-a-transaction-valued-at-5-3-billion-and-raise-2-5",
    "one_liner": "Hivemind AI pilot autonomy software and military aircraft",
    "tags": [
     "sovereign"
    ],
    "url": "https://shield.ai",
-   "source": "https://bloomberg.com/news/articles/2026-03-26/defense-startup-shield-ai-nabs-2-billion-at-12-7-billion-value",
-   "note": "Raised $2B at $12.7B valuation (Mar 2026)"
+   "source": "https://www.airframer.com/news/release/shield-to-acquire-echodyne-in-a-transaction-valued-at-5-3-billion-and-raise-2-5",
+   "note": "Nov 2026: $2.5B financing ($1B Series H co-led by Disruptive and Innovation X; $1B Blackstone structured equity; $500M debt). Agreed to acquire radar maker Echodyne for $5.3B; expected to close early 2027 (pending)"
   },
   {
    "name": "Shift Technology",
@@ -4715,14 +4765,14 @@
    "region": "North America",
    "status": "private",
    "stage": "Series C+",
-   "last_round": "$950M at >$15B valuation, May 2026",
-   "round_source": "https://www.vktr.com/customer-experience/sierra-raises-950m-at-15b-valuation-eyes-transformation-beyond-customer-support/",
+   "last_round": "$1.75B Series F at $30B valuation (Nov 2026)",
+   "round_source": "https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/",
    "one_liner": "AI customer service agents for consumer brands, priced on outcomes",
    "tags": [
     "enterprise"
    ],
    "url": "https://sierra.ai",
-   "source": "https://www.vktr.com/customer-experience/sierra-raises-950m-at-15b-valuation-eyes-transformation-beyond-customer-support/",
+   "source": "https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/",
    "note": "Raised $950M at >$15B valuation, May 2026"
   },
   {

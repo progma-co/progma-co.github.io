@@ -26,7 +26,7 @@
    "status": "public",
    "one_liner": "Switchgear, UPS, transformers and electrification for data centres",
    "url": "https://www.abb.com",
-   "source": "https://www.abb.com"
+   "source": "https://www.abb.com/global/en/industries/data-centers"
   },
   {
    "name": "Accelsius",
@@ -55,12 +55,12 @@
    "region": "India",
    "status": "public",
    "parent": "Adani Group",
-   "one_liner": "India's largest renewables developer, supplying Adani and partner DC campuses",
+   "one_liner": "India's largest renewables developer; its 30 GW Khavda park underpins Adani Group's AI data-centre plan",
    "tags": [
     "sovereign"
    ],
    "url": "https://www.adanigreenenergy.com",
-   "source": "https://www.adanigreenenergy.com"
+   "source": "https://www.adani.com/newsroom/media-releases/adani-commits-usd-100-bn-to-sovereign-ai-infrastructure"
   },
   {
    "name": "AdaniConneX",
@@ -83,14 +83,15 @@
    "name": "AECOM",
    "kind": "company",
    "subsegments": [
-    "n0.build"
+    "n0.build",
+    "n0.water"
    ],
    "hq": "US",
    "region": "North America",
    "status": "public",
    "one_liner": "Engineering, design and construction management for DC campuses",
    "url": "https://aecom.com",
-   "source": "https://aecom.com"
+   "source": "https://aecom.com/markets/industrial/high-tech/"
   },
   {
    "name": "Africa Data Centres",
@@ -133,9 +134,9 @@
    "region": "Asia-Pacific",
    "status": "private",
    "parent": "Blackstone / CPP Investments",
-   "one_liner": "Hyperscale DC developer across Australia, Japan and Southeast Asia",
+   "one_liner": "Hyperscale DC developer in Australia, Japan, Malaysia, Singapore and Hong Kong",
    "url": "https://airtrunk.com",
-   "source": "https://airtrunk.com"
+   "source": "https://airtrunk.com/?p=14233"
   },
   {
    "name": "Aligned Data Centers",
@@ -230,7 +231,7 @@
    "status": "private",
    "one_liner": "EPC for power plants and GW-scale campus infrastructure",
    "url": "https://www.bechtel.com",
-   "source": "https://www.bechtel.com"
+   "source": "https://www.bechtel.com/press-releases/bechtel-to-accelerate-ai-data-center-construction-with-nvidia/"
   },
   {
    "name": "Black & Veatch",
@@ -243,7 +244,7 @@
    "status": "private",
    "one_liner": "Engineering for DC power, substations and grid interconnects",
    "url": "https://www.bv.com",
-   "source": "https://www.bv.com"
+   "source": "https://www.bv.com/industries/data-centers"
   },
   {
    "name": "Blackstone",
@@ -255,10 +256,10 @@
    "hq": "US",
    "region": "North America",
    "status": "public",
-   "one_liner": "Largest DC investor; owns QTS and AirTrunk",
+   "one_liner": "Private-markets firm owning QTS and AirTrunk, with about $70B of data-centre assets",
    "tags": [],
    "url": "https://www.blackstone.com",
-   "source": "https://www.blackstone.com"
+   "source": "https://www.blackstone.com/insights/article/behind-the-deal-airtrunk/"
   },
   {
    "name": "Bloom Energy",
@@ -291,7 +292,7 @@
    "one_liner": "Private capital backing Crusoe Abilene and Meta Hyperion JV",
    "tags": [],
    "url": "https://www.blueowl.com",
-   "source": "https://www.blueowl.com"
+   "source": "https://about.fb.com/news/2025/10/meta-blue-owl-capital-develop-hyperion-data-center/"
   },
   {
    "name": "Boyd Thermal",
@@ -339,7 +340,7 @@
    "parent": "Brookfield",
    "one_liner": "Hydro, wind and solar platform with multi-GW hyperscaler framework PPAs",
    "url": "https://bep.brookfield.com",
-   "source": "https://bep.brookfield.com"
+   "source": "https://bep.brookfield.com/press-releases/bep/brookfield-and-google-sign-hydro-framework-agreement-deliver-3000-mw-homegrown"
   },
   {
    "name": "Cameco",
@@ -365,9 +366,9 @@
    "region": "Asia-Pacific",
    "status": "public",
    "parent": "CapitaLand",
-   "one_liner": "Developing DC campuses in Navi Mumbai, Chennai and Hyderabad",
+   "one_liner": "Developing DC campuses in Navi Mumbai, Chennai, Hyderabad and Bengaluru",
    "url": "https://www.capitaland.com",
-   "source": "https://www.capitaland.com"
+   "source": "https://www.capitaland.com/in/en/lease/data-centres.html"
   },
   {
    "name": "Carrier",
@@ -397,7 +398,7 @@
    "one_liner": "Diesel/gas gensets and gas turbines (Solar Turbines) for backup and prime DC power",
    "tags": [],
    "url": "https://www.cat.com",
-   "source": "https://www.cat.com"
+   "source": "https://www.cat.com/en_GB/by-industry/electric-power/electric-power-industries/data-centers.html"
   },
   {
    "name": "CATL",
@@ -426,7 +427,7 @@
    "one_liner": "Outsourced critical facilities management for DCs",
    "tags": [],
    "url": "https://www.cbre.com",
-   "source": "https://www.cbre.com"
+   "source": "https://www.cbre.com/services/property-types/data-center/data-center-operations"
   },
   {
    "name": "CDC Data Centres",
@@ -460,7 +461,7 @@
     "sovereign"
    ],
    "url": "https://center3.com",
-   "source": "https://center3.com"
+   "source": "https://www.zawya.com/en/press-release/companies-news/stc-group-subsidiary-center3-and-humain-announce-jv-partnership-meulj2ql"
   },
   {
    "name": "Centrus Energy",
@@ -652,7 +653,9 @@
    ],
    "url": "https://www.crusoe.ai",
    "source": "https://www.datacenterdynamics.com/en/news/crusoe-raises-14bn-valued-at-10bn/",
-   "note": "Later round reported at ~$30B valuation (2026)"
+   "stage": "Series C+",
+   "last_round": "$3.9B Series F at $30.9B valuation, Sep 2026 (led by Atreides, Mubadala Capital, Valor)",
+   "round_source": "https://techcrunch.com/2026/09/17/crusoe-raises-3-9b-to-build-massive-data-centers-and-small-modular-ai-factories/"
   },
   {
    "name": "CtrlS Datacenters",
@@ -663,35 +666,38 @@
    "hq": "IN",
    "region": "India",
    "status": "private",
-   "one_liner": "Indian Tier IV DC operator building AI-ready hyperscale campuses",
+   "one_liner": "Indian DC operator with 19 sites in nine markets, building AI-ready hyperscale campuses",
    "url": "https://www.ctrls.com",
-   "source": "https://www.ctrls.com"
+   "source": "https://en.prnasia.com/releases/apac/ctrls-secures-7-000-crore-commitment-from-cpp-investments-to-scale-datacenter-infrastructure-in-india-537559.shtml",
+   "note": "CPP Investments took an 8.2% stake and 48% of a hyperscale campus JV (announced 17 Jun 2026)"
   },
   {
    "name": "Cummins",
    "kind": "company",
    "subsegments": [
-    "n0.grid"
+    "n0.grid",
+    "n0.storage"
    ],
    "hq": "US",
    "region": "North America",
    "status": "public",
-   "one_liner": "Backup diesel and gas generator sets for data centres",
+   "one_liner": "Backup generator sets and battery energy storage for data centres",
    "url": "https://www.cummins.com",
-   "source": "https://www.cummins.com"
+   "source": "https://cummins.com/generators/data-centers"
   },
   {
    "name": "Cushman & Wakefield",
    "kind": "company",
    "subsegments": [
-    "n0.land"
+    "n0.land",
+    "n0.ops"
    ],
    "hq": "US",
    "region": "North America",
    "status": "public",
-   "one_liner": "Data-centre advisory, site selection and leasing brokerage",
+   "one_liner": "Data-centre advisory, site selection, leasing brokerage and facilities management",
    "url": "https://www.cushmanwakefield.com",
-   "source": "https://www.cushmanwakefield.com"
+   "source": "https://www.cushmanwakefield.com/en/industries/data-centers"
   },
   {
    "name": "CyrusOne",
@@ -722,7 +728,7 @@
    "source": "https://daikinapplied.com/news/news/daikin-applied-expands-data-center-offering-with-acquisition-of-chilldyne"
   },
   {
-   "name": "Damac Edgnex",
+   "name": "DAMAC Digital",
    "kind": "company",
    "subsegments": [
     "n0.dcdev"
@@ -731,9 +737,14 @@
    "region": "Middle East",
    "status": "private",
    "parent": "DAMAC Group",
-   "one_liner": "Dubai-based Damac data-centre arm developing AI-ready sites across MEA, Asia and Europe",
-   "url": "https://edgnex.com",
-   "source": "https://edgnex.com"
+   "one_liner": "Dubai-based DAMAC Group data-centre arm with 6,000 MW planned landbank across Middle East, Asia, Europe, North America",
+   "url": "https://www.damacdigital.com/en/",
+   "source": "https://www.newswire.ca/news-releases/damac-digital-reaches-6-000mw-planned-it-capacity-landbank-across-north-america-europe-asia-and-the-middle-east-888644062.html",
+   "aka": [
+    "Damac Edgnex",
+    "Edgnex",
+    "Edgnex Data Centers by DAMAC"
+   ]
   },
   {
    "name": "datacenterHawk",
@@ -824,7 +835,7 @@
     "performance"
    ],
    "url": "https://www.deltaww.com",
-   "source": "https://www.deltaww.com",
+   "source": "https://www.deltaww.com/en-US/products/data-center",
    "note": "660 kW 800 VDC power rack with 480 kW BBUs (GTC 2026)"
   },
   {
@@ -958,7 +969,7 @@
    "status": "public",
    "one_liner": "Electrical and mechanical contracting for data centres",
    "url": "https://www.emcorgroup.com",
-   "source": "https://www.emcorgroup.com"
+   "source": "https://emcorgroup.com/missioncritical"
   },
   {
    "name": "Emerald AI",
@@ -1016,7 +1027,7 @@
    "status": "public",
    "one_liner": "Gulf South utility building gas generation for Meta's Hyperion campus in Louisiana",
    "url": "https://www.entergy.com",
-   "source": "https://www.entergy.com"
+   "source": "https://www.entergy.com/news/entergy-louisiana-breaks-ground-on-new-state-of-the-art-generation-facilities-to-power-reliability-growth-and-innovation"
   },
   {
    "name": "Envicool",
@@ -1045,7 +1056,7 @@
     "enterprise"
    ],
    "url": "https://www.equinix.com",
-   "source": "https://www.equinix.com"
+   "source": "https://investor.equinix.com/news-events/press-releases/detail/1036/equinix-and-pgim-real-estate-enter-into-600-million-jv-for"
   },
   {
    "name": "Etalytics",
@@ -1130,7 +1141,7 @@
    "status": "public",
    "one_liner": "Leading Chinese carrier-neutral hyperscale DC operator",
    "url": "https://www.gds-services.com",
-   "source": "https://www.gds-services.com"
+   "source": "https://www.financialcontent.com/article/gnwcq-2026-8-13-gds-holdings-limited-reports-second-quarter-2026-results"
   },
   {
    "name": "GE Vernova",
@@ -1144,7 +1155,7 @@
    "status": "public",
    "one_liner": "Gas turbines, grid transformers and electrification equipment for power plants serving DCs",
    "url": "https://www.gevernova.com",
-   "source": "https://www.gevernova.com"
+   "source": "https://www.gevernova.com/news/press-releases/ge-vernova-completes-prolec-ge-acquisition"
   },
   {
    "name": "Generac",
@@ -1943,14 +1954,15 @@
    "name": "nVent",
    "kind": "company",
    "subsegments": [
-    "n0.cooling"
+    "n0.cooling",
+    "n3.rackpower"
    ],
    "hq": "GB",
    "region": "Europe",
    "status": "public",
-   "one_liner": "Liquid-cooling CDUs, manifolds and enclosures",
+   "one_liner": "Liquid-cooling CDUs and manifolds, racks, enclosures and in-rack PDUs for data centres",
    "url": "https://www.nvent.com",
-   "source": "https://www.nvent.com"
+   "source": "https://www.nvent.com/en-us/data-solutions"
   },
   {
    "name": "Nxtra by Airtel",
@@ -2098,7 +2110,7 @@
    "status": "public",
    "one_liner": "Electrical/transmission contractor building grid connections for DCs",
    "url": "https://www.quantaservices.com",
-   "source": "https://www.quantaservices.com"
+   "source": "https://www.quantaservices.com/capabilities/electric-power"
   },
   {
    "name": "Rack Centre",
@@ -2180,9 +2192,9 @@
    "region": "Europe",
    "status": "public",
    "parent": "Rolls-Royce",
-   "one_liner": "mtu backup generator sets for hyperscale data centres",
+   "one_liner": "mtu diesel and gas generator sets and Kinetic PowerPack dynamic UPS for data centres",
    "url": "https://www.mtu-solutions.com",
-   "source": "https://www.mtu-solutions.com"
+   "source": "https://www.mtu-solutions.com/eu/en/applications/power-generation/power-generation-applications/data-centers.html"
   },
   {
    "name": "Rolls-Royce SMR",
@@ -2255,21 +2267,27 @@
     "security"
    ],
    "url": "https://www.securitas.com",
-   "source": "https://www.securitas.com"
+   "source": "https://www.securitas.com/en/industries/data-centers/"
   },
   {
-   "name": "Siemens Energy",
+   "name": "Omterra",
    "kind": "company",
    "subsegments": [
     "n0.power",
-    "n0.grid"
+    "n0.grid",
+    "n0.storage"
    ],
    "hq": "DE",
    "region": "Europe",
    "status": "public",
-   "one_liner": "Gas turbines, grid technology and transformers for power plants and DC grid connections",
-   "url": "https://www.siemens-energy.com",
-   "source": "https://www.siemens-energy.com"
+   "one_liner": "Gas turbines, substations, transformers and battery storage for power plants and data-centre grid connections",
+   "url": "https://www.omterra.com",
+   "source": "https://www.omterra.com/global/en/home/company/siemens-energy-siemens-gamesa.html",
+   "note": "Siemens Energy and Siemens Gamesa rebranded as Omterra (announced 14 Jul 2026); listed entity remains Siemens Energy AG for now, ticker unchanged",
+   "aka": [
+    "Siemens Energy",
+    "Siemens Gamesa"
+   ]
   },
   {
    "name": "Siemens Smart Infrastructure",
@@ -2283,8 +2301,8 @@
    "status": "public",
    "parent": "Siemens",
    "one_liner": "Medium-voltage switchgear, power distribution and building management for DCs",
-   "url": "https://www.siemens.com",
-   "source": "https://www.siemens.com"
+   "url": "https://www.siemens.com/global/en/company/about/businesses/smart-infrastructure.html",
+   "source": "https://www.siemens.com/global/en/markets/data-centers.html"
   },
   {
    "name": "Sify Infinit Spaces",
@@ -2365,7 +2383,7 @@
    "status": "public",
    "one_liner": "Site development and civil works for hyperscale campuses",
    "url": "https://www.strlco.com",
-   "source": "https://www.strlco.com"
+   "source": "https://www.strlco.com/what-we-do/e-infrastructure-solutions/"
   },
   {
    "name": "Stonepeak",
@@ -2405,24 +2423,26 @@
    "status": "private",
    "one_liner": "Precision air and liquid cooling units for data centres",
    "url": "https://www.stulz.com",
-   "source": "https://www.stulz.com"
+   "source": "https://www.stulz.com/products/liquid-cooling/"
   },
   {
    "name": "Submer",
    "kind": "company",
    "subsegments": [
     "n0.cooling",
-    "n3.opt"
+    "n3.opt",
+    "n0.modular",
+    "n0.dcdev"
    ],
    "hq": "ES",
    "region": "Europe",
    "status": "private",
-   "one_liner": "Single-phase immersion cooling and AI DC infrastructure",
+   "one_liner": "Immersion and liquid cooling, modular data centres and development of AI-ready data centres",
    "tags": [
     "performance"
    ],
    "url": "https://submer.com",
-   "source": "https://submer.com"
+   "source": "https://submer.com/about-us/"
   },
   {
    "name": "Suez",
@@ -2435,20 +2455,21 @@
    "status": "private",
    "one_liner": "Water and wastewater treatment, reuse and digital water management for industrial sites",
    "url": "https://www.suez.com",
-   "source": "https://www.suez.com"
+   "source": "https://www.suez.com/en/who-we-are"
   },
   {
    "name": "Sunbird Software",
    "kind": "company",
    "subsegments": [
-    "n0.ops"
+    "n0.ops",
+    "n0.opt"
    ],
    "hq": "US",
    "region": "North America",
    "status": "private",
    "one_liner": "DCIM software for capacity, power and asset monitoring",
    "url": "https://www.sunbirddcim.com",
-   "source": "https://www.sunbirddcim.com"
+   "source": "https://www.sunbirddcim.com/about-us"
   },
   {
    "name": "Sungrow",
@@ -2460,8 +2481,8 @@
    "region": "China",
    "status": "public",
    "one_liner": "Inverters and PowerTitan battery storage systems for utility and C&I sites",
-   "url": "https://en.sungrowpower.com",
-   "source": "https://en.sungrowpower.com"
+   "url": "https://www.sungrowpower.com/en",
+   "source": "https://www.sungrowpower.com/en/ess-utility-scale"
   },
   {
    "name": "Switch",
@@ -2502,7 +2523,7 @@
    "parent": "Tata Group",
    "one_liner": "Indian integrated utility offering renewable PPAs incl. to data-centre operators",
    "url": "https://www.tatapower.com",
-   "source": "https://www.tatapower.com"
+   "source": "https://www.tatapower.com/renewables"
   },
   {
    "name": "Teraco",
@@ -2516,7 +2537,7 @@
    "parent": "Digital Realty (2022)",
    "one_liner": "Largest South African colocation operator",
    "url": "https://www.teraco.co.za",
-   "source": "https://www.teraco.co.za"
+   "source": "https://www.teraco.co.za/about/"
   },
   {
    "name": "TeraWulf",
@@ -2527,9 +2548,9 @@
    "hq": "US",
    "region": "North America",
    "status": "public",
-   "one_liner": "Miner converting zero-carbon sites to HPC colocation backed by Google",
+   "one_liner": "Bitcoin miner turned AI/HPC data-centre developer on owned power sites; $19B lease with Anthropic (Oct 2026)",
    "url": "https://www.terawulf.com",
-   "source": "https://www.terawulf.com"
+   "source": "https://www.terawulf.com/about"
   },
   {
    "name": "TerraPower",
@@ -2611,7 +2632,7 @@
    "parent": "HOCHTIEF / ACS",
    "one_liner": "Leading US general contractor for hyperscale data centres",
    "url": "https://www.turnerconstruction.com",
-   "source": "https://www.turnerconstruction.com"
+   "source": "https://www.turnerconstruction.com/pages/critical-facilities-market"
   },
   {
    "name": "Uptime Institute",
@@ -2624,7 +2645,7 @@
    "status": "private",
    "one_liner": "Tier certification and operational standards for data centres",
    "url": "https://uptimeinstitute.com",
-   "source": "https://uptimeinstitute.com"
+   "source": "https://uptimeinstitute.com/tier-certification"
   },
   {
    "name": "Urenco",
@@ -2637,7 +2658,7 @@
    "status": "private",
    "one_liner": "Uranium enrichment plants in UK, Netherlands, Germany and US",
    "url": "https://www.urenco.com",
-   "source": "https://www.urenco.com"
+   "source": "https://www.urenco.com/about/global-locations"
   },
   {
    "name": "Vantage Data Centers",
@@ -2651,7 +2672,7 @@
    "parent": "DigitalBridge / Silver Lake",
    "one_liner": "Hyperscale campus developer in Americas, EMEA and APAC; Frontier campus in Texas",
    "url": "https://vantage-dc.com",
-   "source": "https://vantage-dc.com"
+   "source": "https://vantage-dc.com/company/"
   },
   {
    "name": "Veolia",
@@ -2680,13 +2701,14 @@
    "hq": "US",
    "region": "North America",
    "status": "private",
-   "parent": "Spun out of Alphabet X",
+   "parent": "Sidewalk Infrastructure Partners",
    "one_liner": "Flexible, battery-backed DC designs to unlock grid capacity",
    "tags": [
     "cost"
    ],
-   "url": "https://www.verrus.com",
-   "source": "https://www.verrus.com"
+   "url": "https://verrusdata.com/",
+   "source": "https://verrusdata.com/about-us",
+   "note": "Incubated by Sidewalk Infrastructure Partners (itself spun out of Alphabet)"
   },
   {
    "name": "Vertiv",
@@ -2757,7 +2779,7 @@
    "one_liner": "AP1000 large reactors and eVinci microreactor vendor",
    "tags": [],
    "url": "https://www.westinghousenuclear.com",
-   "source": "https://www.westinghousenuclear.com",
+   "source": "https://www.westinghousenuclear.com/about",
    "note": "Oct 2025: US government partnership for at least $80B of new reactors"
   },
   {
@@ -2810,14 +2832,15 @@
    "name": "Xylem",
    "kind": "company",
    "subsegments": [
-    "n0.water"
+    "n0.water",
+    "n0.cooling"
    ],
    "hq": "US",
    "region": "North America",
    "status": "public",
    "one_liner": "Pumps, treatment and water-reuse equipment; absorbed Evoqua treatment business (2023)",
    "url": "https://www.xylem.com",
-   "source": "https://www.xylem.com"
+   "source": "https://www.xylem.com/en-us/markets/buildings-facilities/data-centers/"
   },
   {
    "name": "Yotta Data Services",
@@ -3087,7 +3110,7 @@
     "cost"
    ],
    "url": "https://www.openadr.org",
-   "source": "https://www.openadr.org"
+   "source": "https://www.openadr.org/openadr-3-0"
   },
   {
    "name": "openDCIM",
@@ -3153,7 +3176,8 @@
     "cost"
    ],
    "url": "https://www.thegreengrid.org",
-   "source": "https://www.thegreengrid.org"
+   "source": "https://www.iso.org/standard/63451.html",
+   "note": "ISO/IEC 30134-2:2016 withdrawn; replaced by ISO/IEC 30134-2:2026"
   },
   {
    "name": "PyPSA",

@@ -22,9 +22,9 @@
    "hq": "KR",
    "region": "Asia-Pacific",
    "status": "public",
-   "one_liner": "Korean ASIC design house for Samsung Foundry advanced-node AI chips",
+   "one_liner": "Korean ASIC/SoC design house offering turnkey design, IP and MPW services incl. AI chips",
    "url": "https://www.adtek.co.kr",
-   "source": "https://www.adtek.co.kr"
+   "source": "https://www.adtek.co.kr/en/"
   },
   {
    "name": "Advantest",
@@ -38,7 +38,7 @@
    "status": "public",
    "one_liner": "Leading SoC and HBM automatic test equipment",
    "url": "https://www.advantest.com",
-   "source": "https://www.advantest.com"
+   "source": "https://www.advantest.com/en/products/semiconductor-test-system/"
   },
   {
    "name": "AGC",
@@ -64,7 +64,7 @@
    "status": "public",
    "one_liner": "Ultra-high-purity gases for fabs",
    "url": "https://www.airliquide.com",
-   "source": "https://www.airliquide.com"
+   "source": "https://www.airliquide.com/group/activities/electronics"
   },
   {
    "name": "Ajinomoto Fine-Techno",
@@ -77,8 +77,8 @@
    "status": "public",
    "parent": "Ajinomoto",
    "one_liner": "ABF build-up film, the standard dielectric for AI package substrates",
-   "url": "https://www.ajinomoto.com",
-   "source": "https://www.ajinomoto.com"
+   "url": "https://www.aft-website.com/en/",
+   "source": "https://www.aft-website.com/en/products/insulating_film-abf/"
   },
   {
    "name": "Akeana",
@@ -109,7 +109,7 @@
    "status": "public",
    "one_liner": "TSMC-aligned ASIC design house for AI chips",
    "url": "https://www.alchip.com",
-   "source": "https://www.alchip.com"
+   "source": "https://www.alchip.com/en/About_Alchip/company"
   },
   {
    "name": "Alphawave Semi",
@@ -156,7 +156,7 @@
    "status": "public",
    "one_liner": "Second-largest OSAT; building Arizona advanced packaging plant",
    "url": "https://amkor.com",
-   "source": "https://amkor.com"
+   "source": "https://amkor.com/arizona"
   },
   {
    "name": "Andes Technology",
@@ -187,7 +187,7 @@
    "one_liner": "Largest WFE vendor: deposition, etch, CMP, implant, inspection",
    "tags": [],
    "url": "https://www.appliedmaterials.com",
-   "source": "https://www.appliedmaterials.com"
+   "source": "https://www.appliedmaterials.com/us/en/semiconductor/products.html"
   },
   {
    "name": "Architect Labs",
@@ -209,7 +209,8 @@
   {
    "name": "Arm",
    "aka": [
-    "Arm (Neoverse)"
+    "Arm (Neoverse)",
+    "Arm AGI CPU"
    ],
    "kind": "company",
    "subsegments": [
@@ -220,9 +221,9 @@
    "region": "Europe",
    "status": "public",
    "parent": "SoftBank Group (majority)",
-   "one_liner": "CPU ISA and Neoverse cores/CSS used in hyperscaler CPUs and AI SoCs",
+   "one_liner": "CPU ISA and Neoverse IP; since March 2026 also sells its own AGI CPU data-centre chip",
    "url": "https://www.arm.com",
-   "source": "https://www.arm.com"
+   "source": "https://newsroom.arm.com/news/arm-agi-cpu-launch"
   },
   {
    "name": "Arteris",
@@ -235,7 +236,7 @@
    "status": "public",
    "one_liner": "Network-on-chip interconnect IP",
    "url": "https://www.arteris.com",
-   "source": "https://www.arteris.com"
+   "source": "https://www.arteris.com/products/non-coherent-interconnect-ip/flexnoc/"
   },
   {
    "name": "ASE Technology (incl. SPIL)",
@@ -248,7 +249,7 @@
    "status": "public",
    "one_liner": "World's largest OSAT; CoWoS-like and fan-out packaging and test",
    "url": "https://www.aseglobal.com",
-   "source": "https://www.aseglobal.com"
+   "source": "https://www.aseglobal.com/about"
   },
   {
    "name": "ASM International",
@@ -261,7 +262,7 @@
    "status": "public",
    "one_liner": "Atomic-layer deposition and epitaxy tools",
    "url": "https://www.asm.com",
-   "source": "https://www.asm.com"
+   "source": "https://www.asm.com/our-technology-products"
   },
   {
    "name": "ASML",
@@ -274,7 +275,7 @@
    "status": "public",
    "one_liner": "Sole supplier of EUV lithography; also DUV and metrology",
    "url": "https://www.asml.com",
-   "source": "https://www.asml.com"
+   "source": "https://www.asml.com/en/products"
   },
   {
    "name": "ASMPT",
@@ -288,7 +289,7 @@
    "status": "public",
    "one_liner": "Advanced packaging and TCB bonding equipment",
    "url": "https://www.asmpt.com",
-   "source": "https://www.asmpt.com"
+   "source": "https://www.asmpt.com/en/innovation/thermo-compression-bonding/"
   },
   {
    "name": "Axiomatic AI",
@@ -321,7 +322,10 @@
     "performance"
    ],
    "url": "https://bayasystems.com",
-   "source": "https://bayasystems.com"
+   "source": "https://www.businesswire.com/news/home/20250123832870/en/Baya-Systems-Raises-%2436M-to-Propel-AI-and-Chiplet-Innovation",
+   "stage": "Series B",
+   "last_round": "$36M Series B (Jan 2025)",
+   "round_source": "https://www.businesswire.com/news/home/20250123832870/en/Baya-Systems-Raises-%2436M-to-Propel-AI-and-Chiplet-Innovation"
   },
   {
    "name": "BE Semiconductor (Besi)",
@@ -338,7 +342,8 @@
     "performance"
    ],
    "url": "https://www.besi.com",
-   "source": "https://www.besi.com"
+   "source": "https://www.besi.com/products-technology/productgroup/hybrid-bonding/",
+   "note": "Applied Materials agreed on 26 Oct 2026 to raise its minority stake to about 20% (share purchase pending US HSR clearance; Applied says no plan to go higher or seek a board seat). Not an acquisition."
   },
   {
    "name": "Bronco AI",
@@ -370,12 +375,12 @@
    "hq": "US",
    "region": "North America",
    "status": "public",
-   "one_liner": "EDA, system analysis, interface IP and Cerebrus AI design optimisation",
+   "one_liner": "EDA with Cerebrus AI optimisation, interface IP, and the Reality digital twin for data-centre design",
    "tags": [
     "performance"
    ],
    "url": "https://www.cadence.com",
-   "source": "https://www.cadence.com"
+   "source": "https://www.cadence.com/en_US/home/tools/system-innovation/data-center-solutions.html"
   },
   {
    "name": "Canon",
@@ -388,7 +393,7 @@
    "status": "public",
    "one_liner": "DUV and nanoimprint lithography",
    "url": "https://global.canon",
-   "source": "https://global.canon"
+   "source": "https://global.canon/en/product/indtech/semicon/fpa1200nz2c.html"
   },
   {
    "name": "CEVA",
@@ -570,7 +575,7 @@
    "status": "public",
    "one_liner": "Photomasks including EUV masks; developing masks for 2nm-class",
    "url": "https://www.global.dnp/",
-   "source": "https://www.global.dnp/"
+   "source": "https://www.nasdaq.com/press-release/dnp-achieves-fine-pattern-resolution-euv-lithography-photomasks-beyond-2nm-generation"
   },
   {
    "name": "Disco",
@@ -584,7 +589,7 @@
    "status": "public",
    "one_liner": "Dicing, grinding and polishing tools critical for HBM stacks",
    "url": "https://www.disco.co.jp",
-   "source": "https://www.disco.co.jp"
+   "source": "https://disco.co.jp/eg/introduction/index.html"
   },
   {
    "name": "Eliyan",
@@ -596,12 +601,15 @@
    "hq": "US",
    "region": "North America",
    "status": "private",
-   "one_liner": "Die-to-die chiplet interconnect PHY IP",
+   "one_liner": "NuLink chiplet interconnect PHY IP and NuGear interconnect chiplets for die-to-die and chip-to-chip links",
    "tags": [
     "performance"
    ],
    "url": "https://eliyan.com",
-   "source": "https://eliyan.com"
+   "source": "https://thenextweb.com/news/eliyan-145m-series-c-unicorn-ai-chip-interconnects",
+   "stage": "Series C+",
+   "last_round": "$145M Series C (Jul 2026)",
+   "round_source": "https://thenextweb.com/news/eliyan-145m-series-c-unicorn-ai-chip-interconnects"
   },
   {
    "name": "Empyrean Technology",
@@ -630,7 +638,7 @@
    "status": "public",
    "one_liner": "UK mixed-signal ASIC design and supply company",
    "url": "https://www.ensilica.com",
-   "source": "https://www.ensilica.com"
+   "source": "https://ensilica.com/custom-asic"
   },
   {
    "name": "Entegris",
@@ -643,7 +651,7 @@
    "status": "public",
    "one_liner": "Specialty chemicals, filtration and materials handling",
    "url": "https://www.entegris.com",
-   "source": "https://www.entegris.com"
+   "source": "https://www.entegris.com/en/home/resources/reference-materials/articles/corporate-fact-sheet.html"
   },
   {
    "name": "Expedera",
@@ -701,7 +709,7 @@
    "parent": "TSMC (affiliate)",
    "one_liner": "TSMC-affiliated ASIC design services with CoWoS/HBM integration",
    "url": "https://www.guc-asic.com",
-   "source": "https://www.guc-asic.com"
+   "source": "https://www.tsmc.com/english/dedicatedFoundry/oip/value-chain-alliance/guc"
   },
   {
    "name": "GlobalFoundries",
@@ -718,7 +726,7 @@
    "status": "public",
    "one_liner": "Specialty and mature-node foundry incl. silicon photonics",
    "url": "https://gf.com",
-   "source": "https://gf.com",
+   "source": "https://www.nasdaq.com/press-release/globalfoundries-accelerates-adoption-co-packaged-optics-advanced-ai-data-centers",
    "note": "Deal closed Jun 2026"
   },
   {
@@ -762,7 +770,7 @@
    "one_liner": "CD-SEM metrology and etch",
    "tags": [],
    "url": "https://www.hitachi-hightech.com",
-   "source": "https://www.hitachi-hightech.com"
+   "source": "https://www.hitachi-hightech.com/us/en/products/semiconductor-manufacturing/cd-sem/metrology-solution/"
   },
   {
    "name": "HOYA",
@@ -817,7 +825,8 @@
    "status": "private",
    "one_liner": "GPU and AI compute IP",
    "url": "https://www.imaginationtech.com",
-   "source": "https://www.imaginationtech.com"
+   "source": "https://www.imaginationtech.com/products/e-series/",
+   "parent": "Canyon Bridge Capital Partners"
   },
   {
    "name": "InCore Semiconductors",
@@ -882,7 +891,8 @@
    "parent": "JIC (Japan Investment Corp)",
    "one_liner": "Photoresists incl. EUV (Inpria metal-oxide)",
    "url": "https://www.jsr.co.jp",
-   "source": "https://www.jsr.co.jp"
+   "source": "https://www.siliconreport.com/mitsui-chemicals-agrees-to-acquire-jsr-for-approximately-11-6-billion",
+   "note": "Pending acquisition by Mitsui Chemicals from JIC (announced 9 Nov 2026, ~JPY1.84T / ~$11.6B, with DBJ taking a preferred stake). NOT yet closed; parent remains JIC."
   },
   {
    "name": "Kaynes Semicon",
@@ -892,14 +902,14 @@
    ],
    "hq": "IN",
    "region": "India",
-   "status": "public",
+   "status": "private",
    "parent": "Kaynes Technology",
-   "one_liner": "OSAT in Sanand, Gujarat",
+   "one_liner": "OSAT in Sanand, Gujarat; began commercial production of power modules in March 2026",
    "tags": [
     "sovereign"
    ],
    "url": "https://www.kaynestechnology.co.in",
-   "source": "https://www.kaynestechnology.co.in"
+   "source": "https://www.businesstoday.in/technology/story/pm-modi-inaugurates-rs-3300-crore-kaynes-semiconductor-plant-in-gujarat-523321-2026-03-31"
   },
   {
    "name": "Keysight EDA",
@@ -926,7 +936,7 @@
    "status": "public",
    "one_liner": "Testing services for AI GPUs and SoCs",
    "url": "https://www.kyec.com.tw",
-   "source": "https://www.kyec.com.tw"
+   "source": "https://www.kyec.com.tw/en/About"
   },
   {
    "name": "Kioxia",
@@ -939,7 +949,7 @@
    "status": "public",
    "one_liner": "NAND flash and enterprise SSDs (listed Dec 2024)",
    "url": "https://www.kioxia.com",
-   "source": "https://www.kioxia.com"
+   "source": "https://www.kioxia.com/en-jp/about.html"
   },
   {
    "name": "KLA",
@@ -980,12 +990,12 @@
    "region": "India",
    "status": "private",
    "parent": "Larsen & Toubro",
-   "one_liner": "Indian fabless/design unit of L&T",
+   "one_liner": "Fabless L&T subsidiary designing power, MEMS sensor, analog mixed-signal and RF chips",
    "tags": [
     "sovereign"
    ],
-   "url": "https://www.larsentoubro.com",
-   "source": "https://www.lntsemiconductors.com"
+   "url": "https://www.larsentoubro.com/corporate/products-and-services/semiconductors/lt-semiconductor-technologies",
+   "source": "https://www.larsentoubro.com/corporate/products-and-services/semiconductors/lt-semiconductor-technologies"
   },
   {
    "name": "Lam Research",
@@ -1015,7 +1025,7 @@
    "one_liner": "EUV mask inspection",
    "tags": [],
    "url": "https://www.lasertec.co.jp",
-   "source": "https://www.lasertec.co.jp"
+   "source": "https://www.lasertec.co.jp/en/products/semiconductor/actis_a300.html"
   },
   {
    "name": "Linde",
@@ -1028,20 +1038,21 @@
    "status": "public",
    "one_liner": "Electronic and specialty gases",
    "url": "https://www.linde.com",
-   "source": "https://www.linde.com"
+   "source": "https://www.linde-gas.com/industries/electronics/gases-and-services/specialty-gases"
   },
   {
    "name": "Merck KGaA (EMD Electronics)",
    "kind": "company",
    "subsegments": [
-    "n1.materials"
+    "n1.materials",
+    "n1.equip"
    ],
    "hq": "DE",
    "region": "Europe",
    "status": "public",
-   "one_liner": "Specialty gases, precursors and patterning materials",
+   "one_liner": "Semiconductor gases, precursors and patterning materials, plus Unity SC metrology and inspection tools",
    "url": "https://www.emdgroup.com",
-   "source": "https://www.emdgroup.com"
+   "source": "https://www.businesswire.com/news/home/20241030134076/en/The-Electronics-Business-of-Merck-KGaA-Darmstadt-Germany-Completes-Acquisition-of-Unity-SC-and-Strengthens-Optronics-Offering-to-Better-Serve-the-Semiconductor-Industry"
   },
   {
    "name": "Micron Technology",
@@ -2325,14 +2336,14 @@
    "status": "open",
    "steward": "UCIe Consortium",
    "access": "Specification from UCIe Consortium; IP from multiple vendors",
-   "one_liner": "Open die-to-die chiplet interconnect standard; UCIe 3.0 doubles data rate to 64 GT/s",
+   "one_liner": "Open die-to-die chiplet interconnect standard; UCIe 4.0 adds UCIe.mem memory protocol and chiplet security reporting",
    "tags": [
     "open-standard",
     "performance"
    ],
    "url": "https://www.uciexpress.org",
-   "source": "https://www.businesswire.com/news/home/20250805909613/en/UCIe-Consortium-Introduces-3.0-Specification-With-64-GTs-Performance-and-Enhanced-Manageability",
-   "note": "UCIe 3.0 released Aug 2025; UALink Chiplet Spec 1.0 (Apr 2026) is UCIe 3.0-compliant"
+   "source": "https://www.hpcwire.com/2026/11/12/ucie-consortium-tackles-the-memory-wall-with-new-4-0-chiplet-spec/",
+   "note": "UCIe 4.0 released Nov 2026: UCIe.mem memory expansion protocol, 30-80% lower link power, Trusted Reporting of Chiplet State; UCIe 3.0 (Aug 2025) reached 64 GT/s; UALink Chiplet Spec 1.0 (Apr 2026) is UCIe 3.0-compliant"
   },
   {
    "name": "Verilator",

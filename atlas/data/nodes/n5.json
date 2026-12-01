@@ -287,8 +287,8 @@
    "region": "North America",
    "status": "private",
    "one_liner": "Egocentric factory-worker video datasets (Egocentric-100K)",
-   "url": "https://www.humanoidsdaily.com/news/build-ai-scales-to-100-000-hours-as-data-scaling-becomes-robotics-new-frontier",
-   "source": "https://www.humanoidsdaily.com/news/build-ai-scales-to-100-000-hours-as-data-scaling-becomes-robotics-new-frontier",
+   "url": "https://build.ai",
+   "source": "https://huggingface.co/datasets/builddotai/Egocentric-100K",
    "note": "Dec 2025: 100K-hour dataset; $15M raised"
   },
   {
@@ -652,8 +652,8 @@
    "tags": [
     "performance"
    ],
-   "url": "https://www.herohunt.ai/blog/mercor-vs-surge-vs-scale-ai-2026-buyer-guide/",
-   "source": "https://www.herohunt.ai/blog/mercor-vs-surge-vs-scale-ai-2026-buyer-guide/",
+   "url": "https://www.deeptune.com",
+   "source": "https://mercor.com/blog/mercor-to-acquire-deeptune",
    "note": "Acquired by Mercor Jul 2026 (secondary source)"
   },
   {
@@ -990,8 +990,8 @@
    "region": "North America",
    "status": "private",
    "one_liner": "Egocentric video and motion data recorded by Indian gig workers",
-   "url": "https://techcrunch.com/2026/05/26/human-archive-taps-into-indias-services-startups-to-collect-data-for-physical-ai/",
-   "source": "https://techcrunch.com/2026/05/26/human-archive-taps-into-indias-services-startups-to-collect-data-for-physical-ai/",
+   "url": "https://www.humanarchive.ai/",
+   "source": "https://ycombinator.com/companies/human-archive",
    "note": "May 2026: $8.2M raise (Wing VC, YC)"
   },
   {
@@ -1056,8 +1056,8 @@
    "tags": [
     "performance"
    ],
-   "url": "https://dealroom.co/news/146192-idler-raises-9m-seed-from-paradigm-to-build-rl-environments/",
-   "source": "https://dealroom.co/news/146192-idler-raises-9m-seed-from-paradigm-to-build-rl-environments/",
+   "url": "https://idler.ai/",
+   "source": "https://ycombinator.com/companies/idler",
    "note": "$9M seed led by Paradigm"
   },
   {
@@ -1264,8 +1264,9 @@
    "tags": [
     "open-source"
    ],
-   "url": "https://www.databricks.com/blog/lilac-joins-databricks",
-   "source": "https://www.databricks.com/blog/lilac-joins-databricks"
+   "url": "https://github.com/databricks/lilac",
+   "source": "https://github.com/databricks/lilac",
+   "note": "Open-source repo archived (read-only) 25 Jul 2025"
   },
   {
    "name": "Loti AI",
@@ -1329,8 +1330,8 @@
    "last_round": "$60M Series B led by Sequoia, Oct 2026",
    "round_source": "https://dealroom.co/news/160699-mecka-raises-60m-series-b-to-turn-human-motion-into-robot-training-data/",
    "one_liner": "Egocentric human motion and video data (EgoVerse) for robot learning",
-   "url": "https://dealroom.co/news/160699-mecka-raises-60m-series-b-to-turn-human-motion-into-robot-training-data/",
-   "source": "https://dealroom.co/news/160699-mecka-raises-60m-series-b-to-turn-human-motion-into-robot-training-data/",
+   "url": "https://www.mecka.ai/",
+   "source": "https://www.mecka.ai/",
    "note": "Oct 2026: $60M Series B led by Sequoia; >$100M run-rate (Jun 2026)"
   },
   {

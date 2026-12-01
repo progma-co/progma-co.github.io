@@ -213,7 +213,11 @@
     "cost"
    ],
    "url": "https://qwen.ai",
-   "source": "https://qwen.ai"
+   "source": "https://qwen.ai",
+   "note": "Qwen4-Max generally available 16 Nov 2026, API only and weights not released; Alibaba says smaller open-weight Qwen4 models will follow (no date)",
+   "aka": [
+    "Qwen4-Max"
+   ]
   },
   {
    "name": "Amazon Nova (AGI SF / Amazon AGI)",
@@ -271,7 +275,7 @@
    ],
    "hq": "US",
    "region": "North America",
-   "status": "private",
+   "status": "public",
    "one_liner": "Claude frontier models, strong in coding and agents; interpretability and safety research",
    "tags": [
     "performance",
@@ -279,8 +283,8 @@
     "security"
    ],
    "url": "https://www.anthropic.com",
-   "source": "https://www.anthropic.com",
-   "note": "Azure $30B/1 GW (Nov 2025); Google TPUs up to 1 GW (Oct 2025); xAI/SpaceX >$40B (May 2026); Nscale $45B, Lambda $35B (Aug 2026, reported); filed S-1 to list on Nasdaq as ANT (Oct 2026, not yet priced)"
+   "source": "https://www.techrepublic.com/article/news-anthropic-ipo-nasdaq-trading-debut/",
+   "note": "IPO priced at $83/share; began trading on Nasdaq as ANT on 19 Nov 2026 (980M-share offering, ~$81.3B gross, plus a $26B concurrent private placement). Azure $30B/1 GW (Nov 2025); Google TPUs up to 1 GW (Oct 2025); xAI/SpaceX >$40B (May 2026); Nscale $45B, Lambda $35B (Aug 2026, reported)"
   },
   {
    "name": "Apollo Research",
@@ -319,6 +323,24 @@
    "url": "https://developer.apple.com/documentation/foundationmodels",
    "source": "https://developer.apple.com/documentation/foundationmodels",
    "note": "Framework opened to developers (Jun 2025)"
+  },
+  {
+   "name": "Applied Compute",
+   "kind": "company",
+   "subsegments": [
+    "n6.train"
+   ],
+   "hq": "US",
+   "region": "North America",
+   "status": "private",
+   "one_liner": "Platform for post-training, serving and continuously improving custom open-weight models on enterprise data",
+   "url": "https://appliedcompute.com",
+   "source": "https://www.sec.gov/Archives/edgar/data/0001327567/000132756726000030/ex992pressrelease_november.htm",
+   "tags": [
+    "enterprise"
+   ],
+   "note": "Pending acquisition by Palo Alto Networks (announced 18 Nov 2026, ~$4.5B all-stock; expected to close in PANW fiscal Q3 2027). HQ assumed US, not stated in sources",
+   "parent": "Palo Alto Networks (agreed Nov 2026)"
   },
   {
    "name": "Arabic.AI (Tarjama)",
@@ -786,14 +808,15 @@
    "region": "Middle East",
    "status": "private",
    "stage": "Series C+",
-   "last_round": "Series C, Mar 2026 (Amazon acquisition rumoured Aug 2026)",
+   "last_round": "Series C, Mar 2026",
    "round_source": "https://www.cbinsights.com/company/decart/financials",
    "one_liner": "Real-time interactive video and world generation models",
    "tags": [
     "performance"
    ],
    "url": "https://decart.ai",
-   "source": "https://decart.ai"
+   "source": "https://www.aboutamazon.com/news/company-news/amazon-decart-ai-optimization",
+   "note": "Amazon signed an agreement (23 Nov 2026) to buy the technology behind the Decart Optimization Stack and hire the co-founders and team; pending regulatory clearance. This is a technology purchase plus hires, not announced as an acquisition of Decart the company; Israeli press reported a total of more than $7B"
   },
   {
    "name": "Deep Cogito",
@@ -947,8 +970,8 @@
    "one_liner": "Text-to-speech, voice cloning, speech-to-text, dubbing and music models",
    "tags": [],
    "url": "https://elevenlabs.io",
-   "source": "https://elevenlabs.io",
-   "note": "Valuation ~$6.6B (2025 tender); larger 2026 round reported"
+   "source": "https://elevenlabs.io/blog/kotoba",
+   "note": "Valuation ~$6.6B (2025 tender); larger 2026 round reported; agreed to acquire Japanese voice AI lab Kotoba Technologies (announced 16 Nov 2026, pending)"
   },
   {
    "name": "ELYZA",
@@ -1571,6 +1594,27 @@
    "source": "https://www.businesswire.com/news/home/20230629810313/en/Inflection-AI-Announces-1.3-Billion-of-Funding-Led-by-Current-Investors-Microsoft-and-NVIDIA"
   },
   {
+   "name": "Inkling 2 Mini",
+   "kind": "open-weight model",
+   "subsegments": [
+    "n6.open",
+    "n6.small"
+   ],
+   "hq": "US",
+   "region": "North America",
+   "status": "open",
+   "steward": "Thinking Machines Lab",
+   "licence": "Apache-2.0",
+   "access": "Download from Hugging Face; hosted on Tinker",
+   "one_liner": "Thinking Machines' 26B-total, 3.4B-active looped open-weight model that fits in about 20 GB",
+   "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+   "source": "https://thinkingmachines.ai/news/inkling-2-mini/",
+   "tags": [
+    "open-source",
+    "developer"
+   ]
+  },
+  {
    "name": "InstaDeep",
    "kind": "company",
    "subsegments": [
@@ -1656,7 +1700,10 @@
    "tags": [],
    "url": "https://www.isomorphiclabs.com",
    "source": "https://www.isomorphiclabs.com",
-   "note": "Raised $600M first external round (Mar 2025)"
+   "note": "Raised $600M first external round (Mar 2025), $2.1B Series B (May 2026) and $5B Series C (17 Nov 2026); Alphabet continues to invest",
+   "stage": "Series C+",
+   "last_round": "$5B Series C (Nov 2026), co-led by Greenoaks and Sequoia Capital",
+   "round_source": "https://pharmaphorum.com/news/isomorphic-labs-raises-5bn-massive-third-round"
   },
   {
    "name": "ISSAI (KazLLM)",
@@ -1708,6 +1755,25 @@
    ],
    "url": "https://www.kakaocorp.com",
    "source": "https://www.kakaocorp.com"
+  },
+  {
+   "name": "Kotoba Technologies",
+   "kind": "company",
+   "subsegments": [
+    "n6.audio",
+    "n6.sovereign"
+   ],
+   "hq": "JP",
+   "region": "Asia-Pacific",
+   "status": "private",
+   "one_liner": "Japanese voice AI lab; Koto model for Japanese TTS, STT and simultaneous speech-to-speech interpretation",
+   "url": "https://www.kotoba.tech",
+   "source": "https://elevenlabs.io/blog/kotoba",
+   "tags": [
+    "sovereign"
+   ],
+   "note": "Pending acquisition by ElevenLabs (announced 16 Nov 2026, reported ~$100M; expected to close Q4 2026)",
+   "parent": "ElevenLabs (agreed Nov 2026)"
   },
   {
    "name": "Krea",
@@ -3151,8 +3217,11 @@
    "tags": [
     "sovereign"
    ],
-   "url": "https://www.medianama.com/2026/04/223-centre-funds-12-ai-projects-sovereign-models-bharatgen-4x-next-highest-allocation-rs-1000-crore/",
-   "source": "https://www.medianama.com/2026/04/223-centre-funds-12-ai-projects-sovereign-models-bharatgen-4x-next-highest-allocation-rs-1000-crore/"
+   "url": "https://www.shodh.ai",
+   "source": "https://www.shodh.ai",
+   "aka": [
+    "LUCAN"
+   ]
   },
   {
    "name": "Silo AI (Viking/Poro)",
@@ -3423,7 +3492,8 @@
    "kind": "company",
    "subsegments": [
     "n6.frontier",
-    "n6.train"
+    "n6.train",
+    "n6.open"
    ],
    "hq": "US",
    "region": "North America",
@@ -3437,7 +3507,10 @@
    ],
    "url": "https://thinkingmachines.ai",
    "source": "https://runtimewire.com/article/thinking-machines-1b-funding-talks-40b-valuation",
-   "note": "$2B seed at $12B (Jul 2025); Tinker launched Oct 2025; co-founder departures to OpenAI; in talks at >$40B (Sep 2026)"
+   "note": "$2B seed at $12B (Jul 2025); Tinker launched Oct 2025; co-founder departures to OpenAI; first open-weight model Inkling 2 Mini (Apache-2.0, 20 Nov 2026)",
+   "aka": [
+    "Inkling"
+   ]
   },
   {
    "name": "TII Falcon",
@@ -3620,11 +3693,12 @@
    ],
    "hq": "US",
    "region": "North America",
-   "status": "private",
+   "status": "acquired",
    "one_liner": "Spatial intelligence models generating 3D worlds (Marble)",
    "url": "https://www.worldlabs.ai",
-   "source": "https://www.worldlabs.ai",
-   "note": "Launched Marble (Nov 2025)"
+   "source": "https://www.hpcwire.com/aiwire/2026/11/16/amd-completes-acquisition-of-world-labs/",
+   "note": "AMD completed the acquisition on 16 Nov 2026 (deal announced Sep 2026, reported at ~$8.2B); Fei-Fei Li joined AMD as EVP and Chief Scientist. Launched Marble (Nov 2025)",
+   "parent": "AMD (2026)"
   },
   {
    "name": "Writer",
@@ -5138,7 +5212,7 @@
     "licensing",
     "open-standard"
    ],
-   "url": "https://huggingface.co/blog/linuxfoundation/openmdw",
+   "url": "https://openmdw.ai",
    "source": "https://lists.opensource.org/pipermail/license-review_lists.opensource.org/2026-August/006125.html",
    "note": "v1.1 submitted for OSI approval 13 Aug 2026"
   },

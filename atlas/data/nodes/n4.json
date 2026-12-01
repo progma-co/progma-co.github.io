@@ -1238,7 +1238,7 @@
    ],
    "url": "https://huggingface.co",
    "source": "https://semafor.com/article/09/03/2026/nvidia-to-buy-hugging-face-for-nearly-13-billion",
-   "note": "NVIDIA agreed to acquire Hugging Face for about $12.9B (Sep 2026); pending close; US DOJ reportedly making inquiries (Oct 2026)"
+   "note": "NVIDIA agreed to acquire Hugging Face for about $12.9B (Sep 2026); still pending. NVIDIA said on its 17 Nov 2026 earnings call that the deal remains on track after the CEO change. US DOJ reportedly making inquiries (Oct 2026)"
   },
   {
    "name": "Hydra Host",
@@ -1740,6 +1740,27 @@
    "source": "https://www.magnetar.com"
   },
   {
+   "name": "Marlowe",
+   "kind": "company",
+   "subsegments": [
+    "n4.neo"
+   ],
+   "hq": "US",
+   "region": "North America",
+   "status": "private",
+   "stage": "Pre-seed/Seed",
+   "last_round": "$277M seed (Nov 2026; Accel, Bessemer, Altimeter, Atreides and others)",
+   "round_source": "https://www.marlowe.ai/introducing-marlowe.html",
+   "one_liner": "Designs, builds and operates multi-silicon AI factories purpose-built for inference",
+   "url": "https://www.marlowe.ai",
+   "source": "https://www.marlowe.ai/introducing-marlowe.html",
+   "tags": [
+    "performance",
+    "cost"
+   ],
+   "note": "Founded May 2026; came out of stealth 23 Nov 2026. HQ assumed US (Marlowe AI, Inc.), not stated"
+  },
+  {
    "name": "Massed Compute",
    "kind": "company",
    "subsegments": [
@@ -1932,8 +1953,8 @@
    "tags": [
     "sovereign"
    ],
-   "url": "https://letsdatascience.com/news/kluisz-rebrands-as-nava-raises-22m-for-ai-neocloud-abbb1872",
-   "source": "https://letsdatascience.com/news/kluisz-rebrands-as-nava-raises-22m-for-ai-neocloud-abbb1872",
+   "url": "https://nava.com/",
+   "source": "https://technode.global/2026/04/10/india-based-cloud-infrastructure-firm-nava-raises-22m-series-a-expands-apac-activity/",
    "note": "$21.7M Series A led by Greenoaks (Apr 2026)"
   },
   {
