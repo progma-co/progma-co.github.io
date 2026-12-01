@@ -278,5 +278,25 @@
    "Nittobo",
    "Nova"
   ]
+ },
+ "next_run_first": {
+  "set": "1 Dec 2026",
+  "note": "Cover these before the regular scan in the next fortnightly run; they were left uncovered on 1 Dec 2026 when the web-search budget ran out.",
+  "recheck": "All names in recheck_cursor.pending (26 listings) first, then continue after recheck_cursor.after",
+  "scan_gaps": [
+   "n0 Energy & Data Centres and n3 Systems, Networking & Storage: new entrants and funding",
+   "n7 Inference & Serving and n8 Dev Tooling: licence changes, archived repos, rebrands, vector DBs, routers/gateways, funding for listed companies, multi-segment check",
+   "n10 Services & Adoption and n11 Users: SI, consultancy and GCC deals; Indian application and services companies",
+   "n4 neoclouds, n5 data labelling and RL environments: thin coverage"
+  ],
+  "open_checks": [
+   "onsemi-Ferric: closed? (expected Q4 2026)",
+   "Salesforce-Fin (Jun 2026) and Zendesk-Forethought (Mar 2026): closed?",
+   "Tomoro: status acquired but parent says agreed May 2026; confirm close and fix either way",
+   "Anthropic-Stainless (reported ~26 Nov 2026): source and add if confirmed",
+   "Leads to source: Mirendil, GMI Cloud round, PaleBlueDot AI, CScale, Dream Labs, Corma, Numa, Five9-Level AI, Nebius-Inferize",
+   "Synthesis AI reported offline; Pipecat (Daily) vs Pipecat possible duplicate; Meta Muse open models missing",
+   "Swap trade-press sources for primary ones where possible (Anthropic IPO, C1.ai, Prefect, Luminal, Nebuly)"
+  ]
  }
 }
