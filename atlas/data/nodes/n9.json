@@ -1066,8 +1066,8 @@
    "region": "North America",
    "status": "private",
    "stage": "Series C+",
-   "last_round": ">$2B Series E at $48B valuation, Sep 2026",
-   "round_source": "https://runtimewire.com/article/cognition-series-e-48-billion-valuation-scott-wu",
+   "last_round": ">$3B at $78B valuation, Dec 2026",
+   "round_source": "https://siliconangle.com/2026/12/03/cognition-raises-3b-in-funding-for-its-devin-vibe-coding-platform/",
    "one_liner": "Devin autonomous software engineer and Windsurf AI IDE",
    "tags": [
     "developer",
@@ -1075,7 +1075,7 @@
    ],
    "url": "https://cognition.ai",
    "source": "https://runtimewire.com/article/cognition-series-e-48-billion-valuation-scott-wu",
-   "note": "Acquired Windsurf July 2025; raised >$2B at $48B valuation (Sep 2026); acquiring Corridor, AI code security (Oct 2026)"
+   "note": "Acquired Windsurf July 2025; previous round >$2B at $48B (Sep 2026); acquiring Corridor, AI code security (Oct 2026)"
   },
   {
    "name": "Common Room",
@@ -1233,7 +1233,8 @@
     "security"
    ],
    "url": "https://www.crowdstrike.com/platform/charlotte-ai/",
-   "source": "https://www.crowdstrike.com/platform/charlotte-ai/"
+   "source": "https://www.crowdstrike.com/platform/charlotte-ai/",
+   "note": "CrowdStrike announced on 23 Nov 2026 that it will buy Zscaler (~$43.9B, pending); Fiddler AI and Dreadnode deals also pending"
   },
   {
    "name": "Curacel",
@@ -1877,11 +1878,12 @@
    ],
    "hq": "US",
    "region": "North America",
-   "status": "private",
+   "status": "acquired",
    "one_liner": "AI agents for support triage, resolution and agent assist",
    "url": "https://forethought.ai",
-   "source": "https://techcrunch.com/2026/03/11/zendesk-acquires-agentic-customer-service-startup-forethought",
-   "parent": "Zendesk (agreed Mar 2026)"
+   "source": "https://www.zendesk.com/newsroom/press-releases/zendesk-completes-acquisition-of-forethought/",
+   "parent": "Zendesk (2026)",
+   "note": "Zendesk completed the acquisition 26 Mar 2026"
   },
   {
    "name": "FourKites",
@@ -2658,16 +2660,16 @@
    ],
    "hq": "US",
    "region": "North America",
-   "status": "private",
+   "status": "acquired",
    "one_liner": "AI support agent resolving customer queries across channels",
    "url": "https://fin.ai",
-   "source": "https://investor.salesforce.com/news/news-details/2026/Salesforce-Signs-Definitive-Agreement-to-Acquire-Fin/default.aspx",
+   "source": "https://www.hpcwire.com/bigdatawire/this-just-in/salesforce-completes-acquisition-of-fin/",
    "aka": [
     "Intercom",
     "Intercom Fin"
    ],
-   "note": "Intercom renamed itself Fin; Salesforce signed a definitive agreement to acquire it for ~$3.6B (Jun 2026), pending close",
-   "parent": "Salesforce (agreed Jun 2026)"
+   "note": "Formerly Intercom; Salesforce completed the ~$3.6B acquisition in 2026 (agreed Jun 2026, reported closed Sep 2026)",
+   "parent": "Salesforce (2026)"
   },
   {
    "name": "Intron Health",
@@ -4592,8 +4594,8 @@
    "region": "North America",
    "status": "private",
    "stage": "Series C+",
-   "last_round": "$160M Series D at $2B valuation, led by Kleiner Perkins (2026)",
-   "round_source": "https://news.bensbites.co/posts/65455-rogo-which-uses-ai-to-help-lighten-junior-bankers-workloads-raised-a-160m-series-d-led-by-kleiner-perkins-at-a-2b-valuation-up-from-750m-in-january",
+   "last_round": "$400M Series E at $3.75B valuation, co-led by Bessemer and General Catalyst, Dec 2026",
+   "round_source": "https://rogo.com/blog/rogo-series-e-100m-arr-ai-for-finance",
    "one_liner": "AI analyst for investment banks and investment firms",
    "url": "https://rogo.ai",
    "source": "https://rogo.ai"
@@ -6271,8 +6273,8 @@
    "steward": "Genesis-Embodied-AI",
    "licence": "Apache-2.0",
    "access": "pip install genesis-world",
-   "repo": "https://github.com/Genesis-Embodied-AI/Genesis",
-   "stars": 30100,
+   "repo": "https://github.com/Genesis-Embodied-AI/genesis-world",
+   "stars": 30400,
    "archived": false,
    "one_liner": "Simulation platform for general-purpose robotics and embodied AI",
    "tags": [
@@ -6280,8 +6282,8 @@
     "robotics",
     "open-source"
    ],
-   "url": "https://github.com/Genesis-Embodied-AI/Genesis",
-   "source": "https://github.com/Genesis-Embodied-AI/Genesis"
+   "url": "https://github.com/Genesis-Embodied-AI/genesis-world",
+   "source": "https://github.com/Genesis-Embodied-AI/genesis-world"
   },
   {
    "name": "goose",
@@ -6609,8 +6611,8 @@
    "steward": "LibreChat (Danny Avila and community)",
    "licence": "MIT",
    "access": "Docker compose self-host; plug in any provider keys",
-   "repo": "https://github.com/danny-avila/LibreChat",
-   "stars": 46400,
+   "repo": "https://github.com/LibreChat-AI/LibreChat",
+   "stars": 48200,
    "archived": false,
    "one_liner": "Self-hostable multi-provider chat app with agents, MCP and enterprise SSO",
    "tags": [
@@ -6618,8 +6620,8 @@
     "sovereignty",
     "open-source"
    ],
-   "url": "https://github.com/danny-avila/LibreChat",
-   "source": "https://github.com/danny-avila/LibreChat"
+   "url": "https://github.com/LibreChat-AI/LibreChat",
+   "source": "https://github.com/LibreChat-AI/LibreChat"
   },
   {
    "name": "LibreTranslate",
@@ -6681,16 +6683,16 @@
    "steward": "LobeHub",
    "licence": "Apache-2.0 (per repo badge)",
    "access": "Docker/Vercel self-host or hosted lobehub.com",
-   "repo": "https://github.com/lobehub/lobe-chat",
-   "stars": 83600,
+   "repo": "https://github.com/lobehub/lobehub",
+   "stars": 86700,
    "archived": false,
    "one_liner": "Multi-provider chat and agent workspace with plugin and agent marketplace",
    "tags": [
     "self-host",
     "open-source"
    ],
-   "url": "https://github.com/lobehub/lobe-chat",
-   "source": "https://github.com/lobehub/lobe-chat"
+   "url": "https://github.com/lobehub/lobehub",
+   "source": "https://github.com/lobehub/lobehub"
   },
   {
    "name": "MIMIC-IV",
@@ -6842,8 +6844,8 @@
    "steward": "OpenBB Inc.",
    "licence": "Apache-2.0",
    "access": "pip install openbb; MCP servers for AI agents",
-   "repo": "https://github.com/OpenBB-finance/OpenBB",
-   "stars": 74900,
+   "repo": "https://github.com/openbq-org/OpenBB",
+   "stars": 76400,
    "archived": false,
    "one_liner": "Open data platform for analysts, quants and AI agents",
    "tags": [
@@ -6851,8 +6853,8 @@
     "mcp",
     "open-source"
    ],
-   "url": "https://github.com/OpenBB-finance/OpenBB",
-   "source": "https://github.com/OpenBB-finance/OpenBB"
+   "url": "https://github.com/openbq-org/OpenBB",
+   "source": "https://github.com/openbq-org/OpenBB"
   },
   {
    "name": "OpenCode",
@@ -7041,31 +7043,6 @@
    ],
    "url": "https://huggingface.co/datasets/pile-of-law/pile-of-law",
    "source": "https://huggingface.co/datasets/pile-of-law/pile-of-law"
-  },
-  {
-   "name": "Pipecat",
-   "kind": "open-source project",
-   "subsegments": [
-    "n9.voice",
-    "n8.realtime"
-   ],
-   "hq": "US",
-   "region": "North America",
-   "status": "open",
-   "steward": "Daily (and community)",
-   "licence": "BSD-2-Clause",
-   "access": "pip install pipecat-ai; plug in STT/LLM/TTS vendors",
-   "repo": "https://github.com/pipecat-ai/pipecat",
-   "stars": 17000,
-   "archived": false,
-   "one_liner": "Framework for real-time voice and multimodal agents",
-   "tags": [
-    "voice",
-    "realtime",
-    "open-source"
-   ],
-   "url": "https://github.com/pipecat-ai/pipecat",
-   "source": "https://github.com/pipecat-ai/pipecat"
   },
   {
    "name": "Presenton",
@@ -7316,16 +7293,16 @@
    "steward": "ItzCrazyKns (community)",
    "licence": "MIT",
    "access": "Docker self-host with SearxNG and local or API models",
-   "repo": "https://github.com/ItzCrazyKns/Perplexica",
-   "stars": 37800,
+   "repo": "https://github.com/ItzCrazyKns/Vane",
+   "stars": 38500,
    "archived": false,
    "one_liner": "Open-source Perplexity-style AI answer engine",
    "tags": [
     "search",
     "open-source"
    ],
-   "url": "https://github.com/ItzCrazyKns/Perplexica",
-   "source": "https://github.com/ItzCrazyKns/Perplexica",
+   "url": "https://github.com/ItzCrazyKns/Vane",
+   "source": "https://github.com/ItzCrazyKns/Vane",
    "note": "Project renamed from Perplexica to Vane"
   },
   {
@@ -7427,6 +7404,57 @@
    "one_liner": "AI decision intelligence from satellite, aerial and LiDAR data for agriculture, banking, insurance and infrastructure",
    "url": "https://www.satsure.co",
    "source": "https://www.satsure.co"
+  },
+  {
+   "name": "Viktor",
+   "kind": "company",
+   "status": "private",
+   "subsegments": [
+    "n9.agentic"
+   ],
+   "stage": "Series B",
+   "last_round": "$100M Series B at $2B valuation, led by DST Global, Dec 2026",
+   "round_source": "https://siliconangle.com/2026/12/07/ai-employee-startup-viktor-bags-100m-in-fresh-funding/",
+   "one_liner": "AI employee agent that works inside Slack and Microsoft Teams",
+   "tags": [
+    "enterprise"
+   ],
+   "url": "https://viktor.com",
+   "source": "https://siliconangle.com/2026/12/07/ai-employee-startup-viktor-bags-100m-in-fresh-funding/"
+  },
+  {
+   "name": "Hercules",
+   "kind": "company",
+   "status": "private",
+   "subsegments": [
+    "n9.coding"
+   ],
+   "stage": "Series A",
+   "last_round": "$41M Series A led by General Catalyst, Dec 2026",
+   "round_source": "https://siliconangle.com/2026/12/09/vibe-coding-startup-hercules-raises-41m-in-funding/",
+   "one_liner": "Builds SaaS and mobile apps from prompts, with a built-in code editor",
+   "tags": [
+    "developer"
+   ],
+   "url": "https://hercules.app",
+   "source": "https://siliconangle.com/2026/12/09/vibe-coding-startup-hercules-raises-41m-in-funding/"
+  },
+  {
+   "name": "Conduct",
+   "kind": "company",
+   "status": "private",
+   "subsegments": [
+    "n9.itops"
+   ],
+   "stage": "Series B",
+   "last_round": "$100M Series B at $1.35B post-money, led by ICONIQ, Dec 2026",
+   "round_source": "https://www.globenewswire.com/news-release/2026/12/10/3419401/0/en/conduct-raises-100-million-at-a-1-35-billion-valuation.html",
+   "one_liner": "AI platform for enterprise IT teams modernising ERP and other core systems",
+   "tags": [
+    "enterprise"
+   ],
+   "url": "https://conduct.ai",
+   "source": "https://www.globenewswire.com/news-release/2026/12/10/3419401/0/en/conduct-raises-100-million-at-a-1-35-billion-valuation.html"
   }
  ]
 }

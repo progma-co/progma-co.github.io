@@ -360,14 +360,15 @@
    ],
    "hq": "IL",
    "region": "Middle East",
-   "status": "private",
+   "status": "acquired",
    "one_liner": "Non-human identity and AI agent access security",
    "tags": [
     "security"
    ],
    "url": "https://astrix.security",
-   "source": "https://astrix.security",
-   "note": "Cisco agreed to acquire (May 2026, ~$400M reported)"
+   "source": "https://startwithidentity.com/vendors/ai-identity/astrix-security/",
+   "note": "Cisco announced intent 4 May 2026 and closed 29 Jun 2026 (~$400M reported); no longer sold standalone",
+   "parent": "Cisco (2026)"
   },
   {
    "name": "Atla AI",
@@ -2329,7 +2330,7 @@
    ],
    "hq": "US",
    "region": "North America",
-   "status": "private",
+   "status": "acquired",
    "stage": "Series B",
    "last_round": "$120M Series B, Mar 2026",
    "round_source": "https://www.securityweek.com/oasis-security-raises-120-million-for-agentic-access-management/",
@@ -2338,8 +2339,9 @@
     "security"
    ],
    "url": "https://www.oasis.security",
-   "source": "https://www.securityweek.com/oasis-security-raises-120-million-for-agentic-access-management/",
-   "note": "Raised $120M Series B (Mar 2026)"
+   "source": "https://www.analyticsvidhya.com/blog/2026/12/ai-agent-security-acquisition-boom/",
+   "note": "Acquired by Cyera: agreed Jul 2026, closed Sep 2026 (~$1B reported). Earlier: $120M Series B (Mar 2026)",
+   "parent": "Cyera (2026)"
   },
   {
    "name": "Obot AI",
@@ -2416,17 +2418,20 @@
    "kind": "company",
    "subsegments": [
     "n8.eval",
-    "n8.gov"
+    "n8.gov",
+    "n7.route"
    ],
    "hq": "US",
    "region": "North America",
-   "status": "private",
-   "one_liner": "Testing, monitoring and governance for AI systems",
+   "status": "acquired",
+   "one_liner": "AI evaluation, observability and governance, plus an AI gateway with guardrails and cost controls",
    "tags": [
     "enterprise"
    ],
    "url": "https://www.openlayer.com",
-   "source": "https://www.openlayer.com"
+   "source": "https://finance.yahoo.com/technology/ai/articles/logicmonitor-acquires-openlayer-put-trusted-142500846.html",
+   "parent": "LogicMonitor (2026)",
+   "note": "LogicMonitor completed the acquisition 4 Dec 2026 (announced 9 Dec 2026; terms undisclosed)"
   },
   {
    "name": "OpenSearch (Linux Foundation)",
@@ -2623,8 +2628,9 @@
     "security"
    ],
    "url": "https://www.pillar.security",
-   "source": "https://fintech.global/?p=197707",
-   "note": "Raised $9M seed (2025)"
+   "source": "https://www.infosecurity-magazine.com/news-features/ma-roundup-crowdstrike-record/",
+   "note": "Pending acquisition by Vanta (definitive agreement announced 9 Nov 2026, terms undisclosed). Raised $9M seed (2025)",
+   "parent": "Vanta (agreed Nov 2026)"
   },
   {
    "name": "Pinecone",
@@ -2649,23 +2655,34 @@
    "note": "CEO change Sep 2025 (Ash Ashutosh); Pinecone Nexus in public preview (2026)"
   },
   {
-   "name": "Pipecat (Daily)",
-   "kind": "company",
+   "name": "Pipecat",
+   "kind": "open-source project",
    "subsegments": [
     "n8.framework",
-    "n8.realtime"
+    "n8.realtime",
+    "n9.voice"
    ],
    "hq": "US",
    "region": "North America",
-   "status": "open-source",
-   "parent": "Daily (Deepgram agreed to acquire Daily, Oct 2026)",
-   "one_liner": "Open-source framework for real-time voice and multimodal agents",
+   "status": "open",
+   "steward": "Daily (and community)",
+   "licence": "BSD-2-Clause",
+   "access": "pip install pipecat-ai; plug in STT/LLM/TTS vendors",
+   "repo": "https://github.com/pipecat-ai/pipecat",
+   "stars": 17800,
+   "archived": false,
+   "one_liner": "Framework for real-time voice and multimodal agents",
    "tags": [
+    "voice",
+    "realtime",
     "open-source"
    ],
    "url": "https://www.pipecat.ai",
    "source": "https://deepgram.com/blog/daily-pipecat-deepgram",
-   "note": "Daily is pending acquisition by Deepgram (announced 29 Oct 2026, terms undisclosed); no completion announced as of 1 Dec 2026. Pipecat to move to an independent Pipecat Foundation and stay BSD-2 licensed."
+   "aka": [
+    "Pipecat (Daily)"
+   ],
+   "note": "Steward Daily is being acquired by Deepgram (announced 29 Oct 2026; no completion notice found as of 15 Dec 2026). Pipecat is to move to an independent Pipecat Foundation and stay BSD-2 licensed"
   },
   {
    "name": "Pipedream",
@@ -2968,7 +2985,10 @@
    ],
    "url": "https://www.runlayer.com",
    "source": "https://techcrunch.com/2025/11/17/mcp-ai-agent-security-startup-runlayer-launches-with-8-unicorns-11m-from-khoslas-keith-rabois-and-felicis",
-   "note": "$11M seed, Nov 2025"
+   "note": "Launched with $11M seed, Nov 2025",
+   "stage": "Series B",
+   "last_round": "$90M Series B led by ICONIQ, Dec 2026",
+   "round_source": "https://www.runlayer.com/blog/series-b"
   },
   {
    "name": "Runloop",
@@ -3919,8 +3939,8 @@
    "steward": "Zed Industries",
    "licence": "Apache-2.0",
    "access": "Implement in editors/agents via JSON-RPC SDKs",
-   "repo": "https://github.com/zed-industries/agent-client-protocol",
-   "stars": 4500,
+   "repo": "https://github.com/agentclientprotocol/agent-client-protocol",
+   "stars": 4900,
    "archived": false,
    "one_liner": "Protocol connecting code editors to coding agents (not IBM's ACP).",
    "tags": [
@@ -3928,8 +3948,8 @@
     "interoperability",
     "coding"
    ],
-   "url": "https://github.com/zed-industries/agent-client-protocol",
-   "source": "https://github.com/zed-industries/agent-client-protocol"
+   "url": "https://github.com/agentclientprotocol/agent-client-protocol",
+   "source": "https://github.com/agentclientprotocol/agent-client-protocol"
   },
   {
    "name": "AgentDojo",
@@ -4096,11 +4116,11 @@
    "status": "open",
    "steward": "Microsoft Research",
    "licence": "MIT (code), CC-BY-4.0 (docs)",
-   "access": "pip install autogen-agentchat; maintenance mode",
+   "access": "Archived; pip install autogen-agentchat still available, use Microsoft Agent Framework for new work",
    "repo": "https://github.com/microsoft/autogen",
    "stars": 60400,
-   "archived": false,
-   "one_liner": "Pioneering multi-agent conversation framework, now in maintenance mode.",
+   "archived": true,
+   "one_liner": "Pioneering multi-agent conversation framework, now archived.",
    "tags": [
     "open-source",
     "agents",
@@ -4108,7 +4128,7 @@
    ],
    "url": "https://github.com/microsoft/autogen",
    "source": "https://github.com/microsoft/autogen",
-   "note": "In maintenance mode; Microsoft directs users to Microsoft Agent Framework."
+   "note": "Repo archived by Microsoft (last push 12 Nov 2026); Microsoft directs users to Microsoft Agent Framework."
   },
   {
    "name": "Browser Use",
@@ -4588,8 +4608,8 @@
    "steward": "Google",
    "licence": "Apache-2.0",
    "access": "Install runsc as container runtime",
-   "repo": "https://github.com/google/gvisor",
-   "stars": 19300,
+   "repo": "https://github.com/gvisor/gvisor",
+   "stars": 20300,
    "archived": false,
    "one_liner": "Application kernel sandbox isolating containers; used for untrusted agent code execution.",
    "tags": [
@@ -4597,8 +4617,8 @@
     "isolation",
     "security"
    ],
-   "url": "https://github.com/google/gvisor",
-   "source": "https://github.com/google/gvisor"
+   "url": "https://github.com/gvisor/gvisor",
+   "source": "https://github.com/gvisor/gvisor"
   },
   {
    "name": "Haystack",
@@ -5194,8 +5214,8 @@
    "steward": "NVIDIA",
    "licence": "Apache-2.0",
    "access": "pip install nemoguardrails; define rails in Colang",
-   "repo": "https://github.com/NVIDIA/NeMo-Guardrails",
-   "stars": 7400,
+   "repo": "https://github.com/NVIDIA-NeMo/Guardrails",
+   "stars": 7700,
    "archived": false,
    "one_liner": "Programmable input, output, dialog and retrieval rails for LLM applications.",
    "tags": [
@@ -5203,8 +5223,8 @@
     "guardrails",
     "security"
    ],
-   "url": "https://github.com/NVIDIA/NeMo-Guardrails",
-   "source": "https://github.com/NVIDIA/NeMo-Guardrails"
+   "url": "https://github.com/NVIDIA-NeMo/Guardrails",
+   "source": "https://github.com/NVIDIA-NeMo/Guardrails"
   },
   {
    "name": "NIST AI Risk Management Framework",
@@ -5693,8 +5713,8 @@
    "steward": "AWS",
    "licence": "Apache-2.0",
    "access": "pip install strands-agents",
-   "repo": "https://github.com/strands-agents/sdk-python",
-   "stars": 9000,
+   "repo": "https://github.com/strands-agents/harness-sdk",
+   "stars": 9500,
    "archived": false,
    "one_liner": "Model-driven agent SDK from AWS, used in Amazon Q and Bedrock AgentCore.",
    "tags": [
@@ -5702,8 +5722,8 @@
     "agents",
     "developer"
    ],
-   "url": "https://github.com/strands-agents/sdk-python",
-   "source": "https://github.com/strands-agents/sdk-python"
+   "url": "https://github.com/strands-agents/harness-sdk",
+   "source": "https://github.com/strands-agents/harness-sdk"
   },
   {
    "name": "TextGrad",
@@ -5916,6 +5936,29 @@
    ],
    "url": "https://www.fivetran.com",
    "source": "https://www.fivetran.com"
+  },
+  {
+   "name": "ClickHouse",
+   "kind": "company",
+   "status": "private",
+   "subsegments": [
+    "n8.platform",
+    "n9.analytics"
+   ],
+   "hq": "US",
+   "region": "North America",
+   "stage": "Series C+",
+   "last_round": "$500M Series E at $25B valuation, led by Goldman Sachs Alternatives, Dec 2026",
+   "round_source": "https://clickhouse.com/blog/clickhouse-raises-500-million-series-e",
+   "one_liner": "Real-time analytics database and data platform used for AI and observability workloads",
+   "tags": [
+    "performance",
+    "open-source",
+    "enterprise"
+   ],
+   "url": "https://clickhouse.com",
+   "source": "https://clickhouse.com/blog/clickhouse-raises-500-million-series-e",
+   "note": "Owns Langfuse, LLM observability (acquired Jan 2026), listed separately"
   }
  ]
 }

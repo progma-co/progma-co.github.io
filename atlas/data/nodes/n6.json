@@ -214,7 +214,7 @@
    ],
    "url": "https://qwen.ai",
    "source": "https://qwen.ai",
-   "note": "Qwen4-Max generally available 16 Nov 2026, API only and weights not released; Alibaba says smaller open-weight Qwen4 models will follow (no date)",
+   "note": "Qwen4-Max generally available 16 Nov 2026, API only; first open-weight Qwen4 model, Qwen4-35B-A3B, released 3 Dec 2026 under Apache-2.0",
    "aka": [
     "Qwen4-Max"
    ]
@@ -284,7 +284,7 @@
    ],
    "url": "https://www.anthropic.com",
    "source": "https://www.techrepublic.com/article/news-anthropic-ipo-nasdaq-trading-debut/",
-   "note": "IPO priced at $83/share; began trading on Nasdaq as ANT on 19 Nov 2026 (980M-share offering, ~$81.3B gross, plus a $26B concurrent private placement). Azure $30B/1 GW (Nov 2025); Google TPUs up to 1 GW (Oct 2025); xAI/SpaceX >$40B (May 2026); Nscale $45B, Lambda $35B (Aug 2026, reported)"
+   "note": "IPO priced at $83/share; began trading on Nasdaq as ANT on 19 Nov 2026 (980M-share offering, ~$81.3B gross, plus a $26B concurrent private placement). Azure $30B/1 GW (Nov 2025); Google TPUs up to 1 GW (Oct 2025); xAI/SpaceX >$40B (May 2026); Nscale $45B, Lambda $35B (Aug 2026, reported); acquired SDK and MCP server generator Stainless (May 2026)"
   },
   {
    "name": "Apollo Research",
@@ -595,7 +595,8 @@
    "name": "Black Forest Labs",
    "kind": "company",
    "subsegments": [
-    "n6.image"
+    "n6.image",
+    "n6.world"
    ],
    "hq": "DE",
    "region": "Europe",
@@ -605,8 +606,8 @@
     "open-source"
    ],
    "url": "https://bfl.ai",
-   "source": "https://bfl.ai",
-   "note": "FLUX.2 released Nov 2025; $300M raise at $3.25B (Dec 2025)"
+   "source": "https://siliconangle.com/2026/12/10/black-forest-acquires-frontier-robotics-lab-mimic-to-build-next-gen-learning-systems/",
+   "note": "FLUX.2 released Nov 2025; $300M raise at $3.25B (Dec 2025); acquired Mimic Robotics, robot learning and video-action models (10 Dec 2026)"
   },
   {
    "name": "ByteDance Seed (Doubao)",
@@ -1612,7 +1613,8 @@
    "tags": [
     "open-source",
     "developer"
-   ]
+   ],
+   "note": "base model Inkling 2 Mini Base released 11 Dec 2026 (Apache-2.0)"
   },
   {
    "name": "InstaDeep",
@@ -2143,7 +2145,7 @@
    "source": "https://github.com/meituan-longcat"
   },
   {
-   "name": "Meta Superintelligence Labs (Llama)",
+   "name": "Meta Superintelligence Labs (Muse, Llama)",
    "kind": "company",
    "subsegments": [
     "n6.frontier",
@@ -2153,13 +2155,17 @@
    "region": "North America",
    "status": "public",
    "parent": "Meta",
-   "one_liner": "Meta's AI lab building Llama open-weight and frontier models",
+   "one_liner": "Meta's AI lab: Muse models (open-weight and API-only) and the earlier Llama open-weight family",
    "tags": [
     "open-source"
    ],
    "url": "https://ai.meta.com",
    "source": "https://ai.meta.com",
-   "note": "Reorganised as Meta Superintelligence Labs under Alexandr Wang (Jun 2025)"
+   "note": "Reorganised as Meta Superintelligence Labs under Alexandr Wang (Jun 2025)",
+   "aka": [
+    "Meta Superintelligence Labs (Llama)",
+    "Muse"
+   ]
   },
   {
    "name": "METR",
@@ -2234,7 +2240,7 @@
    ],
    "url": "https://www.minimax.io",
    "source": "https://restofworld.org/2026/zhipu-ai-minimax-ipo/",
-   "note": "Listed on Hong Kong Stock Exchange 9 Jan 2026"
+   "note": "Listed on Hong Kong Stock Exchange 9 Jan 2026; MiniMax M4 launched 3 Dec 2026, API only; weights promised after safety evaluations"
   },
   {
    "name": "Mistral AI",
@@ -2714,10 +2720,10 @@
    ],
    "hq": "US",
    "region": "North America",
-   "status": "private",
-   "parent": "Stripe (agreed Aug 2026)",
+   "status": "acquired",
+   "parent": "Stripe (2026)",
    "stage": "Series B",
-   "last_round": "$113M Series B at $1.3B valuation, May 2026 (Stripe agreed to acquire, Aug 2026)",
+   "last_round": "$113M Series B at $1.3B valuation, May 2026",
    "round_source": "https://openrouter.ai",
    "one_liner": "Unified API and marketplace routing to hundreds of models",
    "tags": [
@@ -2725,8 +2731,8 @@
     "cost"
    ],
    "url": "https://openrouter.ai",
-   "source": "https://openrouter.ai",
-   "note": "$113M Series B at $1.3B (May 2026); Stripe agreed to acquire, reported >$7B (announced 19 Aug 2026)"
+   "source": "https://www.tokenpost.com/news/business/54344",
+   "note": "Stripe agreed to acquire it 19 Aug 2026 and had completed the deal by 11 Nov 2026; price not disclosed (press reports put it above $7B)"
   },
   {
    "name": "Orbital Materials",
@@ -4105,7 +4111,8 @@
     "open-source"
    ],
    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash",
-   "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash"
+   "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash",
+   "note": "V4.1-Flash-1214 agentic update released 14 Dec 2026 (MIT)"
   },
   {
    "name": "DeepSpeed",
@@ -4188,19 +4195,19 @@
    "hq": "US",
    "region": "North America",
    "status": "open",
-   "steward": "EvolutionaryScale",
+   "steward": "Biohub (originally EvolutionaryScale)",
    "licence": "MIT (per repo README)",
    "access": "pip install esm; Forge API for larger models",
-   "repo": "https://github.com/evolutionaryscale/esm",
-   "stars": 3000,
+   "repo": "https://github.com/Biohub/esm",
+   "stars": 3100,
    "archived": false,
    "one_liner": "Protein language and generative models",
    "tags": [
     "bio",
     "open-source"
    ],
-   "url": "https://github.com/evolutionaryscale/esm",
-   "source": "https://github.com/evolutionaryscale/esm",
+   "url": "https://github.com/Biohub/esm",
+   "source": "https://github.com/Biohub/esm",
    "note": "Earlier ESM3-open/ESM C weights shipped under non-commercial Cambrian terms; repo now states MIT - verify per checkpoint"
   },
   {
@@ -4755,15 +4762,15 @@
    "steward": "hiyouga (community, Beihang University origin)",
    "licence": "Apache-2.0",
    "access": "pip install; web UI or CLI",
-   "repo": "https://github.com/hiyouga/LLaMA-Factory",
-   "stars": 75700,
+   "repo": "https://github.com/hiyouga/LlamaFactory",
+   "stars": 76600,
    "archived": false,
    "one_liner": "Popular open-source unified fine-tuning framework for 100+ LLMs",
    "tags": [
     "open-source"
    ],
-   "url": "https://github.com/hiyouga/LLaMA-Factory",
-   "source": "https://github.com/hiyouga/LLaMA-Factory"
+   "url": "https://github.com/hiyouga/LlamaFactory",
+   "source": "https://github.com/hiyouga/LlamaFactory"
   },
   {
    "name": "llama.cpp / GGUF",
@@ -5424,16 +5431,16 @@
    "steward": "Hugging Face",
    "licence": "Apache-2.0",
    "access": "pip install safetensors",
-   "repo": "https://github.com/huggingface/safetensors",
-   "stars": 3900,
+   "repo": "https://github.com/safetensors/safetensors",
+   "stars": 4100,
    "archived": false,
    "one_liner": "Safe, zero-copy tensor format replacing pickle for weight distribution",
    "tags": [
     "security",
     "open-standard"
    ],
-   "url": "https://github.com/huggingface/safetensors",
-   "source": "https://github.com/huggingface/safetensors"
+   "url": "https://github.com/safetensors/safetensors",
+   "source": "https://github.com/safetensors/safetensors"
   },
   {
    "name": "Sarvam-105B / 30B",
@@ -5671,8 +5678,8 @@
    "steward": "ByteDance Seed (volcengine) and community",
    "licence": "Apache-2.0",
    "access": "pip install verl",
-   "repo": "https://github.com/volcengine/verl",
-   "stars": 24000,
+   "repo": "https://github.com/verl-project/verl",
+   "stars": 24600,
    "archived": false,
    "one_liner": "Scalable RL post-training framework for LLMs (PPO, GRPO)",
    "tags": [
@@ -5680,8 +5687,8 @@
     "rl",
     "open-source"
    ],
-   "url": "https://github.com/volcengine/verl",
-   "source": "https://github.com/volcengine/verl"
+   "url": "https://github.com/verl-project/verl",
+   "source": "https://github.com/verl-project/verl"
   },
   {
    "name": "Voxtral",
@@ -5761,6 +5768,93 @@
    ],
    "url": "https://vaaniresearch.com",
    "source": "https://vaaniresearch.com"
+  },
+  {
+   "name": "Muse Glimmer 30B",
+   "kind": "open-weight model",
+   "hq": "US",
+   "region": "North America",
+   "status": "open",
+   "subsegments": [
+    "n6.open",
+    "n6.small"
+   ],
+   "steward": "Meta",
+   "licence": "Apache-2.0",
+   "access": "Download from Hugging Face",
+   "one_liner": "Meta's 30B open-weight text and image model for local agent workflows",
+   "tags": [
+    "llm",
+    "multimodal",
+    "open-source"
+   ],
+   "url": "https://huggingface.co/meta-models/Muse-Glimmer-30B",
+   "source": "https://huggingface.co/meta-models/Muse-Glimmer-30B"
+  },
+  {
+   "name": "Muse Spark Open",
+   "kind": "open-weight model",
+   "hq": "US",
+   "region": "North America",
+   "status": "open",
+   "subsegments": [
+    "n6.open"
+   ],
+   "steward": "Meta",
+   "licence": "Muse Model License (attribution, use-policy and model-as-a-service conditions)",
+   "access": "Gated download from Hugging Face",
+   "one_liner": "Meta's 816B-total, 42B-active open-weight model with a 1M-token context",
+   "tags": [
+    "llm"
+   ],
+   "url": "https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B",
+   "source": "https://wavect.io/blog/open-weight-llm-comparison-2026/"
+  },
+  {
+   "name": "Amazon Ergo",
+   "kind": "open-weight model",
+   "hq": "US",
+   "region": "North America",
+   "status": "open",
+   "subsegments": [
+    "n6.open",
+    "n6.code"
+   ],
+   "steward": "Amazon",
+   "licence": "Amazon Ergo Open-Weights License",
+   "access": "Amazon Bedrock; weights on Hugging Face",
+   "one_liner": "Amazon's 1.1T-total, 55B-active open-weight model for coding and agents",
+   "tags": [
+    "llm",
+    "developer"
+   ],
+   "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0-license.html",
+   "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0-license.html"
+  },
+  {
+   "name": "Qwen4",
+   "kind": "open-weight model",
+   "hq": "CN",
+   "region": "China",
+   "status": "open",
+   "subsegments": [
+    "n6.open",
+    "n6.small"
+   ],
+   "steward": "Alibaba Qwen",
+   "licence": "Apache-2.0 (Qwen4-35B-A3B)",
+   "access": "Download Qwen4-35B-A3B from Hugging Face; Qwen4-Max is API only",
+   "repo": "https://github.com/QwenLM/Qwen4",
+   "stars": 740,
+   "archived": false,
+   "one_liner": "First open-weight model of the Qwen4 family, the multimodal 35B-A3B",
+   "tags": [
+    "llm",
+    "multimodal",
+    "open-source"
+   ],
+   "url": "https://github.com/QwenLM/Qwen4",
+   "source": "https://beevr.ai/blog/ai-model-releases-december-2026"
   }
  ]
 }

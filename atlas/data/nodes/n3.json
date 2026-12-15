@@ -196,7 +196,7 @@
    "status": "public",
    "one_liner": "EMS/ODM for hyperscale AI racks and white-box 800G switches",
    "url": "https://www.celestica.com",
-   "source": "https://www.celestica.com"
+   "source": "https://www.celestica.com/our-expertise/platform-solutions/networking"
   },
   {
    "name": "Ciena",
@@ -210,7 +210,7 @@
    "status": "public",
    "one_liner": "Coherent optical transport for DC interconnect and scale-across",
    "url": "https://www.ciena.com",
-   "source": "https://www.ciena.com"
+   "source": "https://www.ciena.com/solutions/dci-scale-across-networks"
   },
   {
    "name": "Cisco",
@@ -262,7 +262,7 @@
    "status": "public",
    "one_liner": "Datacom transceivers, lasers and optical components",
    "url": "https://www.coherent.com",
-   "source": "https://www.coherent.com"
+   "source": "https://www.coherent.com/communications/datacom/datacenter"
   },
   {
    "name": "Compute Exchange",
@@ -309,7 +309,7 @@
    "status": "public",
    "one_liner": "Optical fibre and high-density connectivity for AI DCs",
    "url": "https://www.corning.com",
-   "source": "https://www.corning.com"
+   "source": "https://www.corning.com/optical-communications/worldwide/en/home/solutions/glassworks-ai.html"
   },
   {
    "name": "Credo Technology",
@@ -1543,15 +1543,15 @@
    "status": "open",
    "steward": "Meta",
    "access": "Build from source for supported switch platforms",
-   "repo": "https://github.com/facebook/fboss",
-   "stars": 987,
+   "repo": "https://github.com/meta/fboss",
+   "stars": 1000,
    "archived": false,
    "one_liner": "Meta's open switch software stack used in its datacentre and AI fabrics",
    "tags": [
     "open-source"
    ],
-   "url": "https://github.com/facebook/fboss",
-   "source": "https://github.com/facebook/fboss"
+   "url": "https://github.com/meta/fboss",
+   "source": "https://github.com/meta/fboss"
   },
   {
    "name": "JuiceFS",

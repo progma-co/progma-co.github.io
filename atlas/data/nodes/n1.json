@@ -1069,7 +1069,7 @@
    "status": "public",
    "one_liner": "DRAM, HBM and data-centre SSDs",
    "url": "https://www.micron.com",
-   "source": "https://www.micron.com"
+   "source": "https://www.micron.com/products/memory"
   },
   {
    "name": "MIPS",
@@ -1109,7 +1109,7 @@
    "status": "public",
    "one_liner": "Taiwanese DRAM maker",
    "url": "https://www.nanya.com",
-   "source": "https://www.nanya.com"
+   "source": "https://www.nanya.com/en/About"
   },
   {
    "name": "Naura Technology",
@@ -1208,7 +1208,7 @@
    "status": "public",
    "one_liner": "Merchant photomask maker for logic, memory and displays",
    "url": "https://www.photronics.com",
-   "source": "https://www.photronics.com"
+   "source": "https://www.photronics.com/products/"
   },
   {
    "name": "Powertech Technology (PTI)",
@@ -1221,7 +1221,7 @@
    "status": "public",
    "one_liner": "Memory and logic packaging and test",
    "url": "https://www.pti.com.tw",
-   "source": "https://www.pti.com.tw"
+   "source": "https://www.pti.com.tw/Handlers/CompanyAnnualReportDownload.ashx?lang=en&id=2b236895-54d5-4277-9800-b1dae0032a3c"
   },
   {
    "name": "Primarius Technologies",
@@ -1283,7 +1283,7 @@
     "performance"
    ],
    "url": "https://www.rambus.com",
-   "source": "https://www.rambus.com"
+   "source": "https://www.rambus.com/interface-ip/hbm/hbm4e-controller/"
   },
   {
    "name": "Rapidus",
@@ -1346,7 +1346,7 @@
    "status": "public",
    "one_liner": "Korean photomask blank maker developing EUV blanks and pellicles",
    "url": "https://www.snstech.co.kr",
-   "source": "https://www.snstech.co.kr"
+   "source": "https://snstech.co.kr/en/business/blank-mask"
   },
   {
    "name": "Samsung Foundry",
@@ -1388,7 +1388,7 @@
    "status": "public",
    "one_liner": "NAND flash and SSDs, spun off from Western Digital Feb 2025",
    "url": "https://www.sandisk.com",
-   "source": "https://www.sandisk.com"
+   "source": "https://www.sandisk.com/company/newsroom/press-releases/2026/sandisk-nand-innovation-for-era-of-ai-inference-at-fms-2026"
   },
   {
    "name": "SCREEN Holdings",
@@ -1445,7 +1445,7 @@
    "one_liner": "Largest silicon wafer maker; photoresists",
    "tags": [],
    "url": "https://www.shinetsu.co.jp",
-   "source": "https://www.shinetsu.co.jp"
+   "source": "https://www.shinetsu.co.jp/en/sustainability/sc_ai/"
   },
   {
    "name": "Siemens EDA",
@@ -1524,7 +1524,7 @@
     "performance"
    ],
    "url": "https://www.skhynix.com",
-   "source": "https://www.skhynix.com"
+   "source": "https://news.skhynix.com/en/fms-2026/"
   },
   {
    "name": "SK siltron",
@@ -1600,7 +1600,7 @@
     "cost"
    ],
    "url": "https://www.solidigm.com",
-   "source": "https://www.solidigm.com"
+   "source": "https://www.solidigm.com/products/technology/aic-gen5-dpu-based-jbof-platform.html"
   },
   {
    "name": "Sondrel",
@@ -1658,7 +1658,7 @@
    "status": "public",
    "one_liner": "Taiwanese merchant photomask maker",
    "url": "https://www.tmcnet.com.tw",
-   "source": "https://www.tmcnet.com.tw"
+   "source": "https://www.tmcnet.com.tw/Uploads/13/%E5%8F%B0%E7%81%A3%E5%85%89%E7%BD%A92023%E5%B9%B4%E5%BA%A6%20%E5%B9%B4%E5%A0%B1-%E8%8B%B1%E6%96%87_234206.pdf"
   },
   {
    "name": "Tata Electronics",
@@ -1728,7 +1728,7 @@
    "status": "public",
    "one_liner": "Semiconductor test equipment for compute and memory",
    "url": "https://www.teradyne.com",
-   "source": "https://www.teradyne.com"
+   "source": "https://investors.teradyne.com/news-events/press-releases/detail/451/teradyne-announces-magnum-e2-to-address-next-generation-memory-test-demands-driven-by-ai-and-high-performance-computing"
   },
   {
    "name": "Tessolve",
@@ -1768,7 +1768,7 @@
    "status": "public",
    "one_liner": "Photoresists",
    "url": "https://www.tok.co.jp",
-   "source": "https://www.tok.co.jp"
+   "source": "https://www.tok.co.jp/application/files/4717/5747/6720/corporateprofile_eng.pdf"
   },
   {
    "name": "Tongfu Microelectronics",
@@ -1781,7 +1781,7 @@
    "status": "public",
    "one_liner": "Chinese OSAT, major AMD packaging partner",
    "url": "https://www.tfme.com",
-   "source": "https://www.tfme.com"
+   "source": "https://en.tfme.com/"
   },
   {
    "name": "TSMC",
@@ -1995,15 +1995,15 @@
    "status": "open",
    "steward": "OpenHW Group",
    "access": "Clone SystemVerilog RTL; part of OpenHW CORE-V family",
-   "repo": "https://github.com/openhwgroup/cva6",
-   "stars": 3100,
+   "repo": "https://github.com/openhwfoundation/cva6",
+   "stars": 3200,
    "archived": false,
    "one_liner": "Application-class 64-bit RISC-V core with industrial-grade verification",
    "tags": [
     "open-source"
    ],
-   "url": "https://github.com/openhwgroup/cva6",
-   "source": "https://github.com/openhwgroup/cva6"
+   "url": "https://github.com/openhwfoundation/cva6",
+   "source": "https://github.com/openhwfoundation/cva6"
   },
   {
    "name": "CXL (Compute Express Link)",
