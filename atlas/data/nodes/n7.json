@@ -688,27 +688,6 @@
    "source": "https://learn.microsoft.com/azure/ai-foundry/foundry-local/"
   },
   {
-   "name": "Modular (MAX)",
-   "kind": "company",
-   "subsegments": [
-    "n7.engine",
-    "n7.opt",
-    "n2.sw"
-   ],
-   "hq": "US",
-   "region": "North America",
-   "status": "private",
-   "parent": "Qualcomm (pending)",
-   "one_liner": "MAX inference framework and Mojo language for portable high-performance serving across NVIDIA and AMD GPUs",
-   "tags": [
-    "performance",
-    "developer"
-   ],
-   "url": "https://www.modular.com",
-   "source": "https://noqta.tn/en/news/qualcomm-acquires-modular-mojo-cuda-challenge-2026",
-   "note": "Qualcomm agreed to acquire Modular for ~$3.9B in stock (announced Jun 2026, pending close)"
-  },
-  {
    "name": "Not Diamond",
    "kind": "company",
    "subsegments": [
@@ -1750,9 +1729,9 @@
    "region": "North America",
    "status": "private",
    "parent": "BerriAI",
-   "stage": "Pre-seed/Seed",
-   "last_round": "Seed (BerriAI, YC W23), Jun 2023",
-   "round_source": "https://www.cbinsights.com/company/berriai/financials",
+   "stage": "Series A",
+   "last_round": "$24.7M Series A led by Kleiner Perkins, Dec 2026",
+   "round_source": "https://www.prnewswire.com/news-releases/litellm-raises-24-7m-led-by-kleiner-perkins-to-become-the-control-layer-for-enterprise-ai-302960566.html",
    "steward": "BerriAI",
    "licence": "MIT (enterprise/ folder under commercial licence)",
    "access": "pip install litellm or run proxy Docker; one API for 100+ providers",
@@ -2431,6 +2410,41 @@
    ],
    "url": "https://indicstack.ai",
    "source": "https://indicstack.ai"
+  },
+  {
+   "name": "Inco AI",
+   "kind": "company",
+   "status": "private",
+   "subsegments": [
+    "n7.opt"
+   ],
+   "stage": "Pre-seed/Seed",
+   "last_round": "$45M seed led by B Capital, E14 and Tectonic, Dec 2026",
+   "round_source": "https://siliconangle.com/2026/12/08/inco-ai-raises-30m-to-automate-ai-inference-optimization-at-scale/",
+   "one_liner": "Inference platform whose agents tune model serving, including speculative decoding (DFlash)",
+   "tags": [
+    "performance",
+    "cost"
+   ],
+   "url": "https://inco.ai/",
+   "source": "https://siliconangle.com/2026/12/08/inco-ai-raises-30m-to-automate-ai-inference-optimization-at-scale/"
+  },
+  {
+   "name": "Crystil",
+   "kind": "company",
+   "status": "private",
+   "subsegments": [
+    "n7.obs"
+   ],
+   "last_round": "$6M, Dec 2026",
+   "round_source": "https://siliconangle.com/2026/12/08/crystil-raises-6m-to-tie-enterprise-ai-spend-to-the-teams-and-customers-behind-it/",
+   "one_liner": "Tracks enterprise AI cost, usage and risk by team and customer",
+   "tags": [
+    "cost",
+    "enterprise"
+   ],
+   "url": "https://www.crystil.com",
+   "source": "https://www.crystil.com/product"
   }
  ]
 }

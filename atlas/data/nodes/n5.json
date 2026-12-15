@@ -620,7 +620,10 @@
     "performance"
    ],
    "url": "https://www.datologyai.com",
-   "source": "https://www.datologyai.com"
+   "source": "https://www.datologyai.com",
+   "stage": "Series B",
+   "last_round": "$100M Series B at $1B valuation, co-led by Bain Capital Ventures and NEA, Dec 2026",
+   "round_source": "https://siliconangle.com/2026/12/07/datologyai-raises-100m-at-1b-valuation-to-help-enterprises-train-their-own-ai-models/"
   },
   {
    "name": "Deccan AI",
@@ -764,7 +767,10 @@
    ],
    "url": "https://exa.ai",
    "source": "https://exa.ai",
-   "note": "Raised $250M at $2.2B valuation (May 2026)"
+   "note": "Previous round: $250M at $2.2B valuation (May 2026)",
+   "stage": "Series C+",
+   "last_round": "$500M Series D at $7B valuation, led by Menlo Ventures, Dec 2026",
+   "round_source": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/"
   },
   {
    "name": "Extend Robotics",
@@ -1326,13 +1332,13 @@
    "hq": "US",
    "region": "North America",
    "status": "private",
-   "stage": "Series B",
-   "last_round": "$60M Series B led by Sequoia, Oct 2026",
-   "round_source": "https://dealroom.co/news/160699-mecka-raises-60m-series-b-to-turn-human-motion-into-robot-training-data/",
+   "stage": "Series C+",
+   "last_round": "$126M Series C at $1.4B valuation, led by Lightspeed, Dec 2026",
+   "round_source": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
    "one_liner": "Egocentric human motion and video data (EgoVerse) for robot learning",
    "url": "https://www.mecka.ai/",
    "source": "https://www.mecka.ai/",
-   "note": "Oct 2026: $60M Series B led by Sequoia; >$100M run-rate (Jun 2026)"
+   "note": "Previous round: $60M Series B led by Sequoia (Oct 2026); >$100M run-rate (Jun 2026)"
   },
   {
    "name": "Mercor",
@@ -2293,7 +2299,7 @@
    "steward": "LMArena",
    "licence": "Apache-2.0",
    "access": "Clone repo; LLM-judge pipeline",
-   "repo": "https://github.com/lmarena/arena-hard-auto",
+   "repo": "https://github.com/Arena-OSS/arena-hard-auto",
    "stars": 1100,
    "archived": false,
    "one_liner": "Automatic LLM-judge benchmark approximating Chatbot Arena rankings",
@@ -2301,8 +2307,8 @@
     "evaluation",
     "open-source"
    ],
-   "url": "https://github.com/lmarena/arena-hard-auto",
-   "source": "https://github.com/lmarena/arena-hard-auto"
+   "url": "https://github.com/Arena-OSS/arena-hard-auto",
+   "source": "https://github.com/Arena-OSS/arena-hard-auto"
   },
   {
    "name": "Argilla",
@@ -2526,8 +2532,8 @@
    "steward": "Alibaba (ModelScope)",
    "licence": "Apache-2.0",
    "access": "pip install py-data-juicer",
-   "repo": "https://github.com/modelscope/data-juicer",
-   "stars": 7200,
+   "repo": "https://github.com/datajuicer/data-juicer",
+   "stars": 7300,
    "archived": false,
    "one_liner": "100+ operators for multimodal data cleaning, filtering and synthesis",
    "tags": [
@@ -2535,8 +2541,8 @@
     "multimodal",
     "open-source"
    ],
-   "url": "https://github.com/modelscope/data-juicer",
-   "source": "https://github.com/modelscope/data-juicer"
+   "url": "https://github.com/datajuicer/data-juicer",
+   "source": "https://github.com/datajuicer/data-juicer"
   },
   {
    "name": "datatrove",
@@ -3011,8 +3017,8 @@
    "steward": "Meta PyTorch with technical committee (Hugging Face, Prime Intellect, NVIDIA, Unsloth, others)",
    "licence": "BSD-3-Clause",
    "access": "pip install; environments shared on Hugging Face Hub",
-   "repo": "https://github.com/meta-pytorch/OpenEnv",
-   "stars": 2800,
+   "repo": "https://github.com/openenv/OpenEnv",
+   "stars": 3000,
    "archived": false,
    "one_liner": "Standard interface library for RL post-training environments",
    "tags": [
@@ -3020,8 +3026,8 @@
     "agents",
     "open-source"
    ],
-   "url": "https://github.com/meta-pytorch/OpenEnv",
-   "source": "https://github.com/meta-pytorch/OpenEnv",
+   "url": "https://github.com/openenv/OpenEnv",
+   "source": "https://github.com/openenv/OpenEnv",
    "note": "Launched late 2025; now under a multi-company technical committee"
   },
   {
@@ -3255,6 +3261,20 @@
    ],
    "url": "https://www.trustfabric.in",
    "source": "https://www.trustfabric.in"
+  },
+  {
+   "name": "Tacit Labs",
+   "kind": "company",
+   "status": "private",
+   "subsegments": [
+    "n5.evaldata"
+   ],
+   "stage": "Series A",
+   "last_round": "$48M Series A co-led by Sequoia and a16z, Dec 2026",
+   "round_source": "https://www.tacitlabs.co/blog/announcing-tacit-labs-series-a",
+   "one_liner": "Evaluation data for scientific AI",
+   "url": "https://tacitlabs.co",
+   "source": "https://www.tacitlabs.co/blog/announcing-tacit-labs-series-a"
   }
  ]
 }

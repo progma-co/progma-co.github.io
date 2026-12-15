@@ -132,16 +132,15 @@
    ],
    "hq": "US",
    "region": "North America",
-   "status": "acquired",
-   "parent": "Nscale (Jul 2026)",
+   "status": "private",
    "one_liner": "Ray distributed compute framework and managed platform for AI workloads",
    "tags": [
     "open-source",
     "performance"
    ],
    "url": "https://www.anyscale.com",
-   "source": "https://www.nscale.com/press-releases/nscale-acquires-anyscale",
-   "note": "Acquired by Nscale, Jul 2026"
+   "source": "https://finance.yahoo.com/news/nscale-anyscale-call-off-1-132657917.html",
+   "note": "Nscale agreed to acquire it in Jul 2026; both sides called the deal off in Dec 2026 and Anyscale stays independent"
   },
   {
    "name": "Apollo",
@@ -2101,14 +2100,15 @@
    ],
    "hq": "DE",
    "region": "Europe",
-   "status": "public",
+   "status": "acquired",
    "one_liner": "European GPU cloud (Taiga) and HPC data centres",
    "tags": [
     "sovereign"
    ],
    "url": "https://northerndata.de",
-   "source": "https://northerndata.de",
-   "note": "Rumble agreed to acquire Northern Data (announced Nov 2025)"
+   "source": "https://www.financialcontent.com/article/gnwcq-2026-6-17-rumble-closes-acquisition-of-northern-data",
+   "note": "Rumble closed its acquisition of Northern Data in Jun 2026 (announced Nov 2025)",
+   "parent": "Rumble (2026)"
   },
   {
    "name": "Nosana",
@@ -3612,16 +3612,16 @@
    "steward": "CNCF (sandbox); NVIDIA-originated",
    "licence": "Apache-2.0",
    "access": "Helm install on Kubernetes GPU clusters",
-   "repo": "https://github.com/NVIDIA/KAI-Scheduler",
-   "stars": 1600,
+   "repo": "https://github.com/kai-scheduler/KAI-Scheduler",
+   "stars": 1700,
    "archived": false,
    "one_liner": "GPU-aware Kubernetes scheduler with quotas, fractional GPUs and gang scheduling",
    "tags": [
     "open-source",
     "cost"
    ],
-   "url": "https://github.com/NVIDIA/KAI-Scheduler",
-   "source": "https://github.com/NVIDIA/KAI-Scheduler",
+   "url": "https://github.com/kai-scheduler/KAI-Scheduler",
+   "source": "https://github.com/kai-scheduler/KAI-Scheduler",
    "note": "Open-sourced by NVIDIA from its Run:ai stack in 2025; now a CNCF sandbox project"
   },
   {

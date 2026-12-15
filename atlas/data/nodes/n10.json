@@ -453,7 +453,10 @@
    "one_liner": "Deploys AI systems for large enterprises and governments with embedded engineers",
    "url": "https://brain.co",
    "source": "https://pulse2.com/brain-co-30-million-series-a-closed-for-enhancing-enterprise-ai-adoption",
-   "note": "Out of stealth with $30M Series A (Sep 2025)"
+   "note": "Out of stealth with $30M Series A (Sep 2025)",
+   "stage": "Series B",
+   "last_round": "$150M Series B, Dec 2026",
+   "round_source": "https://brain.co/blog/brain-co-raises-150-million-series-b"
   },
   {
    "name": "Brillio",
@@ -2653,14 +2656,15 @@
    ],
    "hq": "GB",
    "region": "Europe",
-   "status": "acquired",
+   "status": "private",
    "parent": "OpenAI Deployment Company (agreed May 2026)",
    "one_liner": "Applied AI consulting and engineering firm",
    "tags": [
     "enterprise"
    ],
    "url": "https://tomoro.ai",
-   "source": "https://openai.com/index/openai-launches-the-deployment-company"
+   "source": "https://openai.com/index/openai-launches-the-deployment-company",
+   "note": "OpenAI Deployment Company agreed to acquire it, May 2026; no closing notice found as of 15 Dec 2026"
   },
   {
    "name": "Toptal",

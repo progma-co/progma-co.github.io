@@ -47,7 +47,7 @@
     "sovereign"
    ],
    "url": "https://www.t-head.cn",
-   "source": "https://www.t-head.cn"
+   "source": "https://developer.t-head.cn/docs_center/doc_detail/index.html?projectId=48"
   },
   {
    "name": "Alif Semiconductor",
@@ -111,8 +111,8 @@
     "cost"
    ],
    "url": "https://www.amd.com",
-   "source": "https://www.datacenterdynamics.com/en/news/amd-extends-acquisition-run-brings-software-optimization-firm-brium-and-staff-from-recently-shuttered-untether-ai-into-the-fold/",
-   "note": "Completed Taalas (hardwired inference chips, ~$2.9B) 17 Nov 2026 and World Labs 16 Nov 2026; 2025 acqui-hires of Untether AI team and Brium (compiler)"
+   "source": "https://www.eenewseurope.com/en/amd-acquires-robotec-ai-to-boost-physical-ai-development/",
+   "note": "Completed Taalas (hardwired inference chips, ~$2.9B) 17 Nov 2026 and World Labs 16 Nov 2026; 2025 acqui-hires of Untether AI team and Brium (compiler); acquired robot-simulation company Robotec.ai (Dec 2026)"
   },
   {
    "name": "Ampere Computing",
@@ -195,7 +195,7 @@
     "performance"
    ],
    "url": "https://www.asteralabs.com",
-   "source": "https://www.asteralabs.com"
+   "source": "https://www.asteralabs.com/products/scorpio-smart-fabric-switch/"
   },
   {
    "name": "Avicena",
@@ -212,7 +212,7 @@
     "cost"
    ],
    "url": "https://avicena.tech",
-   "source": "https://avicena.tech"
+   "source": "https://avicena.tech/avicena-announces-modular-lightbundle-optical-interconnect-platform-with-1tbps-mm-i-o-density-and-1pj-bit/"
   },
   {
    "name": "AWS Trainium & Inferentia (Annapurna Labs)",
@@ -267,7 +267,7 @@
     "cost"
    ],
    "url": "https://www.axera-tech.com",
-   "source": "https://www.axera-tech.com"
+   "source": "https://www.axera-tech.com/en/product/3295.html"
   },
   {
    "name": "BigEndian Semiconductors",
@@ -359,7 +359,7 @@
     "cost"
    ],
    "url": "https://brainchip.com",
-   "source": "https://brainchip.com"
+   "source": "https://brainchip.com/wp-content/uploads/2026/10/BrainChip-Product-Brief_Sequora-Core-IP_V1.0.pdf"
   },
   {
    "name": "Broadcom",
@@ -531,7 +531,7 @@
     "cost"
    ],
    "url": "https://deepx.ai",
-   "source": "https://deepx.ai"
+   "source": "https://deepx.ai/products/dx-m1m/"
   },
   {
    "name": "Denglin Technology",
@@ -547,7 +547,7 @@
     "sovereign"
    ],
    "url": "https://www.denglinai.com",
-   "source": "https://www.denglinai.com"
+   "source": "https://denglinai.com/sys-nd/76.html"
   },
   {
    "name": "Descartes Systems Group (Visual Compliance)",
@@ -688,15 +688,15 @@
    ],
    "hq": "US",
    "region": "North America",
-   "status": "private",
-   "parent": "onsemi (agreed Nov 2026)",
+   "status": "acquired",
+   "parent": "onsemi (2026)",
    "one_liner": "Integrated voltage regulator chiplets that deliver power close to AI and high-performance processors",
    "tags": [
     "performance"
    ],
    "url": "https://www.ferricsemi.com",
-   "source": "https://www.credenceresearch.com/news/onsemi-acquire-ferric-775-million-integrated-voltage-regulators-ai-processors",
-   "note": "Pending acquisition by onsemi ($600M cash plus up to $175M milestones, announced 2 Nov 2026); close expected Q4 2026; no completion announced as of 1 Dec 2026."
+   "source": "https://www.quantisnow.com/articles/onsemi-closes-ferric-deal-for-600-million-plus-175-million-in-revenue-milestones",
+   "note": "Acquired by onsemi, closed 7 Dec 2026: about $600M cash plus up to $175M on revenue milestones (agreed 2 Nov 2026)"
   },
   {
    "name": "Fractile",
@@ -834,7 +834,7 @@
     "cost"
    ],
    "url": "https://hailo.ai",
-   "source": "https://hailo.ai"
+   "source": "https://hailo.ai/products/ai-accelerators/hailo-8-ai-accelerator/"
   },
   {
    "name": "Horizon Robotics",
@@ -868,7 +868,7 @@
     "cost"
    ],
    "url": "https://www.houmo.ai",
-   "source": "https://www.houmo.ai"
+   "source": "https://www.houmo.ai/en/aboutus.php"
   },
   {
    "name": "Hygon",
@@ -1039,7 +1039,7 @@
     "sovereign"
    ],
    "url": "https://www.lisuantech.com",
-   "source": "https://www.lisuantech.com"
+   "source": "https://www.lisuantech.com/about/news/35"
   },
   {
    "name": "Lumai",
@@ -1230,25 +1230,32 @@
     "cost"
    ],
    "url": "https://www.mobilint.com",
-   "source": "https://www.mobilint.com"
+   "source": "https://www.mobilint.com/products/aries/mlx-a1-edge-ai-box"
   },
   {
    "name": "Modular",
    "kind": "company",
    "subsegments": [
     "n2.sw",
-    "n7.engine"
+    "n7.engine",
+    "n7.opt"
    ],
    "hq": "US",
    "region": "North America",
-   "status": "private",
-   "one_liner": "Mojo language and MAX platform for portable AI across NVIDIA, AMD and other chips",
+   "status": "acquired",
+   "one_liner": "Mojo language and MAX inference framework for portable AI serving across NVIDIA, AMD and other chips",
    "tags": [
     "performance",
-    "cost"
+    "cost",
+    "developer"
    ],
    "url": "https://www.modular.com",
-   "source": "https://www.modular.com"
+   "source": "https://www.modular.com/blog/qualcomm-completes-acquisition-of-modular",
+   "aka": [
+    "Modular (MAX)"
+   ],
+   "parent": "Qualcomm (2026)",
+   "note": "Qualcomm completed the acquisition 29 Jul 2026 (agreed Jun 2026, ~$3.9B in stock)"
   },
   {
    "name": "Monolithic Power Systems",
@@ -1327,7 +1334,7 @@
     "cost"
    ],
    "url": "https://www.neureality.ai",
-   "source": "https://www.neureality.ai"
+   "source": "https://www.neureality.ai/pressrelease/neurealitys-first-ai-inference-server-on-a-chip-validated-moved-to-production/"
   },
   {
    "name": "Neurophos",
@@ -1379,7 +1386,7 @@
     "cost"
    ],
    "url": "https://www.normalcomputing.com",
-   "source": "https://www.normalcomputing.com"
+   "source": "https://www.normalcomputing.com/blog/normal-computing-announces-tape-out-of-worlds-first-thermodynamic-computing-chip"
   },
   {
    "name": "Nubis Communications",
@@ -1446,7 +1453,7 @@
    "status": "public",
    "one_liner": "Automotive/industrial processors with eIQ NPUs; Kinara discrete edge AI chips",
    "url": "https://www.nxp.com",
-   "source": "https://www.nxp.com",
+   "source": "https://www.nxp.com/products/i.MX95",
    "note": "Acquired edge-AI chip startup Kinara (announced Feb 2025)"
   },
   {
@@ -1515,7 +1522,7 @@
     "performance"
    ],
    "url": "https://openlightphotonics.com",
-   "source": "https://openlightphotonics.com"
+   "source": "https://openlightphotonics.com/1.6t-pasic"
   },
   {
    "name": "Optalysys",
@@ -1645,7 +1652,7 @@
     "performance"
    ],
    "url": "https://ranovus.com",
-   "source": "https://ranovus.com"
+   "source": "https://ranovus.com/home-2/"
   },
   {
    "name": "Rebellions",
@@ -1794,7 +1801,7 @@
     "performance"
    ],
    "url": "https://www.scintil-photonics.com",
-   "source": "https://www.scintil-photonics.com"
+   "source": "https://www.scintil-photonics.com/post/scintil-photonics-raises-58m-to-scale-integrated-photonics-for-ai-factories"
   },
   {
    "name": "SiMa.ai",
@@ -1845,7 +1852,7 @@
     "sovereign"
    ],
    "url": "https://www.sophgo.com",
-   "source": "https://www.sophgo.com"
+   "source": "https://www.sophgo.com/ecology/detail.html?id=40"
   },
   {
    "name": "Spectral Compute (SCALE)",
@@ -2074,7 +2081,7 @@
     "sovereign"
    ],
    "url": "https://www.vastaitech.com",
-   "source": "https://www.vastaitech.com"
+   "source": "https://www.vastaitech.com/cn/view.php?id=204"
   },
   {
    "name": "VSORA",
@@ -2091,7 +2098,7 @@
     "cost"
    ],
    "url": "https://vsora.com",
-   "source": "https://vsora.com"
+   "source": "https://vsora.com/newsroom/press-releases/jotunn8-inference-chip-tape-out/"
   },
   {
    "name": "XConn Technologies",
@@ -2875,7 +2882,8 @@
    "status": "public",
    "one_liner": "Quantum annealing and gate-model systems with cloud access for optimisation workloads",
    "url": "https://www.dwavequantum.com",
-   "source": "https://www.dwavequantum.com"
+   "source": "https://www.dwavequantum.com/company/newsroom/press-release/d-wave-announces-agreement-to-acquire-davidson-technologies-inc/",
+   "note": "agreed to acquire defence contractor Davidson Technologies (announced Dec 2026, pending)"
   },
   {
    "name": "Google Quantum AI",
@@ -2889,7 +2897,7 @@
    "parent": "Alphabet",
    "one_liner": "Superconducting quantum processors (Willow) and error-correction research from Google",
    "url": "https://quantumai.google",
-   "source": "https://quantumai.google"
+   "source": "https://quantumai.google/static/site-assets/downloads/willow-spec-sheet.pdf"
   },
   {
    "name": "IBM Quantum",
@@ -2948,7 +2956,7 @@
    "status": "private",
    "one_liner": "Neutral-atom quantum processors for simulation and optimisation, on-prem and via cloud",
    "url": "https://www.pasqal.com",
-   "source": "https://www.pasqal.com"
+   "source": "https://www.pasqal.com/wp-content/uploads/2026/04/2026.04_Pasqal-Quantum-Computing-Processor-Brochure.pdf"
   },
   {
    "name": "PsiQuantum",
@@ -3024,7 +3032,7 @@
    "status": "private",
    "one_liner": "Neutral-atom quantum computers sold on-prem and through cloud access",
    "url": "https://www.quera.com",
-   "source": "https://www.quera.com"
+   "source": "https://www.quera.com/gemini"
   },
   {
    "name": "Rigetti Computing",
@@ -3037,7 +3045,7 @@
    "status": "public",
    "one_liner": "Superconducting quantum processors and systems, with its own chip fab",
    "url": "https://www.rigetti.com",
-   "source": "https://www.rigetti.com"
+   "source": "https://www.rigetti.com/novera"
   },
   {
    "name": "Sensesemi",
@@ -3070,6 +3078,40 @@
    ],
    "url": "https://vicharak.in",
    "source": "https://vicharak.in"
+  },
+  {
+   "name": "Atom Computing",
+   "kind": "company",
+   "status": "private",
+   "subsegments": [
+    "n2.quantum"
+   ],
+   "hq": "US",
+   "region": "North America",
+   "stage": "Series C+",
+   "last_round": "$355M Series D at $5.9B valuation, led by USIT, Dec 2026",
+   "round_source": "https://thequantuminsider.com/2026/12/08/atom-computing-raises-355-million-series-d-5-9-billion-valuation/",
+   "one_liner": "Neutral-atom quantum computers aimed at fault-tolerant operation",
+   "url": "https://atom-computing.com",
+   "source": "https://thequantuminsider.com/2026/12/08/atom-computing-raises-355-million-series-d-5-9-billion-valuation/"
+  },
+  {
+   "name": "Hoid",
+   "kind": "company",
+   "status": "private",
+   "subsegments": [
+    "n2.sw",
+    "n6.opt"
+   ],
+   "stage": "Pre-seed/Seed",
+   "last_round": "$7.8M seed led by Inovo.vc, Dec 2026",
+   "round_source": "https://siliconangle.com/2026/12/07/no-more-manual-tuning-hoid-raises-7-8m-to-automate-ai-model-optimization-for-non-nvidia-chips/",
+   "one_liner": "Agent-driven compiler and runtime that tunes AI models for non-NVIDIA chips",
+   "tags": [
+    "performance"
+   ],
+   "url": "https://runhoid.com/",
+   "source": "https://siliconangle.com/2026/12/07/no-more-manual-tuning-hoid-raises-7-8m-to-automate-ai-model-optimization-for-non-nvidia-chips/"
   }
  ]
 }

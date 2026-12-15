@@ -4,7 +4,7 @@
   "n0.power": "Utilities/IPPs with nuclear fleets (Constellation, Vistra, Talen) dominate near-term supply; SMR and fusion startups sell long-dated offtakes (Meta signed up to 6.6 GW of nuclear deals with Vistra, Oklo and TerraPower in Jan 2026); gas turbines are supply-constrained.",
   "n0.dcdev": "Hyperscale development is financed by infra/PE and sovereign capital (Aligned sold for $40B to AIP/MGX/GIP in 2026); ex-bitcoin miners and neoclouds (Crusoe, Core Scientific, IREN) are a fast-growing AI-only tier; India adds new GW-scale entrants (TCS HyperVault, Reliance Jamnagar, AdaniConneX-Google Vizag).",
   "n0.grid": "Concentrated among Schneider, Eaton, Vertiv, ABB, Siemens and GE Vernova; transformers and gas turbines have multi-year lead times, opening room for Korean transformer makers.",
-  "n0.cooling": "Rapid consolidation in 2025-26: Schneider-Motivair, Eaton-Boyd ($9.5B), Trane-LiquidStack, Ecolab-CoolIT ($4.75B); remaining independents are mostly two-phase/immersion startups.",
+  "n0.cooling": "Rapid consolidation in 2025-26: Schneider-Motivair, Eaton-Boyd ($9.5B), Trane-LiquidStack, Ecolab-CoolIT ($4.75B), Samsung-Modexus (formerly Modine, $14.5B, agreed Dec 2026); remaining independents are mostly two-phase/immersion startups.",
   "n0.build": "US general contractors (Turner, DPR, Holder) and electrical/mechanical specialists capture most spend; prefab power/cooling modules from Vertiv and Schneider shorten builds.",
   "n0.capital": "Private infra, PE and Gulf sovereign capital (MGX, PIF) fund most campuses; SoftBank took DigitalBridge private (Sep 2026).",
   "n0.opt": "Early-stage; grid-flexibility software (Emerald AI, $150M raise in 2026) is the newest category, alongside AI-driven cooling control and digital twins.",
@@ -1259,7 +1259,7 @@
    "status": "public",
    "one_liner": "Dry-type transformers for data centres and industry",
    "url": "https://www.hammondpowersolutions.com",
-   "source": "https://www.hammondpowersolutions.com"
+   "source": "https://americas.hammondpowersolutions.com/en/products/oem-products"
   },
   {
    "name": "HD Hyundai Electric",
@@ -1316,7 +1316,7 @@
    "parent": "Hitachi",
    "one_liner": "Power transformers, HVDC and grid connection equipment",
    "url": "https://www.hitachienergy.com",
-   "source": "https://www.hitachienergy.com"
+   "source": "https://www.hitachienergy.com/us/en/markets/data-centers"
   },
   {
    "name": "Holder Construction",
@@ -1504,7 +1504,7 @@
    "status": "public",
    "one_liner": "Engineering and design for hyperscale and advanced-manufacturing facilities",
    "url": "https://www.jacobs.com",
-   "source": "https://www.jacobs.com"
+   "source": "https://www.jacobs.com/industries/data-centers"
   },
   {
    "name": "JetCool",
@@ -1550,7 +1550,7 @@
    "status": "public",
    "one_liner": "York chillers, CDUs and building management systems for DCs",
    "url": "https://www.johnsoncontrols.com",
-   "source": "https://www.johnsoncontrols.com"
+   "source": "https://www.johnsoncontrols.com/industries/data-centers/building-controls"
   },
   {
    "name": "Kairos Power",
@@ -1608,7 +1608,7 @@
    "status": "public",
    "one_liner": "Largest US gas pipeline network; expanding capacity for power and data-centre demand",
    "url": "https://www.kindermorgan.com",
-   "source": "https://www.kindermorgan.com"
+   "source": "https://www.kindermorgan.com/ETV/Midwest-LNG/Industries/Data-Centers"
   },
   {
    "name": "KKR",
@@ -1722,7 +1722,7 @@
    "status": "public",
    "one_liner": "Korean switchgear, transformers and distribution for US data centres",
    "url": "https://www.ls-electric.com",
-   "source": "https://www.ls-electric.com"
+   "source": "https://www.ls-electric.com/media/press/401490"
   },
   {
    "name": "Macquarie Asset Management",
@@ -1782,10 +1782,10 @@
    "parent": "Mitsubishi Heavy Industries",
    "one_liner": "Large gas turbines and power plants supplied to utilities serving data centres",
    "url": "https://power.mhi.com",
-   "source": "https://power.mhi.com"
+   "source": "https://power.mhi.com/regions/amer/solutions/data-centers"
   },
   {
-   "name": "Modine",
+   "name": "Modexus Solutions",
    "kind": "company",
    "subsegments": [
     "n0.cooling"
@@ -1793,9 +1793,14 @@
    "hq": "US",
    "region": "North America",
    "status": "public",
-   "one_liner": "Airedale chillers and data-centre cooling systems",
-   "url": "https://www.modine.com",
-   "source": "https://www.modine.com"
+   "one_liner": "Air and liquid data-centre cooling, chillers and commercial HVAC",
+   "url": "https://modexussolutions.com",
+   "source": "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth",
+   "aka": [
+    "Modine"
+   ],
+   "parent": "Samsung Electronics (agreed Dec 2026)",
+   "note": "Listed on NYSE (MOD). Samsung signed a definitive agreement for 100% at about $14.5B equity value (9 Dec 2026); close expected mid-2027, subject to shareholder and regulatory approval"
   },
   {
    "name": "Modius",
@@ -1854,7 +1859,7 @@
    "status": "public",
    "one_liner": "Largest US renewables developer and utility; signing PPAs and nuclear restarts for hyperscalers",
    "url": "https://www.nexteraenergy.com",
-   "source": "https://www.nexteraenergy.com",
+   "source": "https://newsroom.nexteraenergy.com/2026-03-20-NextEra-Energy-receives-approval-from-President-Donald-J-Trump-to-develop-up-to-10-GW-of-natural-gas-powered-generation-to-meet-nations-historic-power-demand?l=12",
    "note": "Duane Arnold nuclear restart agreed with Google (Oct 2025)"
   },
   {
@@ -1882,7 +1887,7 @@
    "status": "public",
    "one_liner": "US power generator and retailer building gas capacity for data-centre load",
    "url": "https://www.nrg.com",
-   "source": "https://www.nrg.com"
+   "source": "https://nrg.com/assets/documents/energy-policy/nrg-response-to-doe-rfi-speed-to-power-initiative.pdf"
   },
   {
    "name": "Nscale",
@@ -1904,8 +1909,8 @@
     "sovereign"
    ],
    "url": "https://www.nscale.com",
-   "source": "https://www.nscale.com",
-   "note": "Filed registration for US IPO, Sep-Oct 2026"
+   "source": "https://finance.yahoo.com/news/nscale-anyscale-call-off-1-132657917.html",
+   "note": "Filed registration for US IPO, Sep-Oct 2026, since reported pushed to 2027; Anyscale acquisition called off Dec 2026"
   },
   {
    "name": "NTPC",
@@ -1948,7 +1953,7 @@
    "status": "public",
    "one_liner": "Light-water SMR (NRC-approved 77 MWe module) developer",
    "url": "https://www.nuscalepower.com",
-   "source": "https://www.nuscalepower.com"
+   "source": "https://interactive.nuscalepower.com/tva-program"
   },
   {
    "name": "nVent",
@@ -2990,7 +2995,7 @@
    "steward": "US DOE / National Renewable Energy Laboratory",
    "licence": "BSD-3-like",
    "access": "Download binaries; simulate building/DC energy and cooling",
-   "repo": "https://github.com/NREL/EnergyPlus",
+   "repo": "https://github.com/NatLabRockies/EnergyPlus",
    "stars": 1600,
    "archived": false,
    "one_liner": "Whole-building energy simulation engine incl. data-centre IT load and cooling-plant modelling",
@@ -2998,8 +3003,8 @@
     "open-source",
     "cost"
    ],
-   "url": "https://github.com/NREL/EnergyPlus",
-   "source": "https://github.com/NREL/EnergyPlus"
+   "url": "https://github.com/NatLabRockies/EnergyPlus",
+   "source": "https://github.com/NatLabRockies/EnergyPlus"
   },
   {
    "name": "GridLAB-D",
@@ -3069,7 +3074,10 @@
     "enterprise"
    ],
    "url": "https://github.com/netbox-community/netbox",
-   "source": "https://github.com/netbox-community/netbox"
+   "source": "https://github.com/netbox-community/netbox",
+   "stage": "Series C+",
+   "last_round": "$85M+ Series C (NetBox Labs), led by Lead Edge Capital, Dec 2026",
+   "round_source": "https://www.globenewswire.com/news-release/2026/12/14/3420671/0/id/netbox-labs-meraih-pendanaan-seri-c-sebesar-85-juta-untuk-membantu-perusahaan-mengelola-jaringan-yang-terbebani-oleh-ai-dengan-menarik-investasi-dari-lead-edge-capital-dan-jajaran-.html"
   },
   {
    "name": "OCP Data Center Facility specs (Advanced Cooling, OCP Ready)",
@@ -3240,6 +3248,41 @@
    "one_liner": "Greenfield hyperscale data centre in Bengaluru, partnering to host AI workloads",
    "url": "https://www.datasamudra.com",
    "source": "https://techobserver.in/news/enterprise-it/data-center/teleindia-networks-launches-greenfield-hyperscale-data-center-datasamudra-in-bengaluru-256557/"
+  },
+  {
+   "name": "Karman Industries",
+   "kind": "company",
+   "status": "private",
+   "subsegments": [
+    "n0.cooling"
+   ],
+   "hq": "US",
+   "region": "North America",
+   "stage": "Series B",
+   "last_round": "$320M Series B at $1.6B post-money, co-led by Interlagos and Riot Ventures, Dec 2026",
+   "round_source": "https://finance.yahoo.com/technology/articles/karman-industries-raises-320-million-140000076.html",
+   "one_liner": "10 MW heat processing units that cool data centres with supercritical CO2 instead of water",
+   "tags": [
+    "performance"
+   ],
+   "url": "https://karmanindustries.com",
+   "source": "https://finance.yahoo.com/technology/articles/karman-industries-raises-320-million-140000076.html"
+  },
+  {
+   "name": "Giga Energy",
+   "kind": "company",
+   "status": "private",
+   "subsegments": [
+    "n0.modular"
+   ],
+   "hq": "US",
+   "region": "North America",
+   "stage": "Series B",
+   "last_round": "$465M financing including Series B equity led by CIV, Dec 2026",
+   "round_source": "https://www.globenewswire.com/news-release/2026/12/09/3418274/0/en/giga-energy-raises-465m-to-deliver-turnkey-ai-data-centers-faster-and-accelerate-time-to-intelligence.html",
+   "one_liner": "Turnkey modular AI data centres with in-house power systems",
+   "url": "https://www.gigaenergy.com",
+   "source": "https://www.gigaenergy.com/giga-power-systems"
   }
  ]
 }
