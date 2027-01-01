@@ -1400,26 +1400,31 @@
    "note": "EAGLE 3.1 released with vLLM and TorchSpec (May 2026)"
   },
   {
-   "name": "Envoy AI Gateway",
+   "name": "Agent Router",
    "kind": "open-source project",
    "subsegments": [
-    "n7.route"
+    "n7.route",
+    "n8.mcpgw"
    ],
    "hq": "US",
    "region": "North America",
    "status": "open-source",
-   "steward": "Envoy project (CNCF; Tetrate, Bloomberg)",
+   "steward": "Agentic AI Foundation (Linux Foundation); maintainers from Bloomberg, Nutanix, AMD, Tetrate, Netflix",
    "licence": "Apache-2.0",
    "access": "Install on Kubernetes with Envoy Gateway; route to LLM providers",
-   "repo": "https://github.com/envoyproxy/ai-gateway",
+   "repo": "https://github.com/theagentrouter/agent-router",
    "stars": 2300,
    "archived": false,
-   "one_liner": "Envoy-based open-source gateway for routing and rate-limiting LLM traffic",
+   "one_liner": "Open-source Envoy-based AI gateway: OpenAI-compatible model API, MCP gateway, token limits, provider routing and failover",
    "tags": [
     "open-source"
    ],
-   "url": "https://aigateway.envoyproxy.io",
-   "source": "https://aigateway.envoyproxy.io"
+   "url": "https://theagentrouter.ai",
+   "source": "https://aaif.io/blog/agent-router-joins-aaif",
+   "aka": [
+    "Envoy AI Gateway"
+   ],
+   "note": "Renamed from Envoy AI Gateway and moved to the Agentic AI Foundation, 9 Sep 2026. Licence not re-checked on GitHub this run"
   },
   {
    "name": "ExecuTorch",
@@ -1574,7 +1579,7 @@
    "hq": "US",
    "region": "North America",
    "status": "acquired",
-   "parent": "Mintlify (2026)",
+   "parent": "Experiential Labs (2026)",
    "steward": "Helicone",
    "licence": "Apache-2.0",
    "access": "Self-host via Docker or change base_url to proxy",
@@ -1588,8 +1593,8 @@
     "cost"
    ],
    "url": "https://helicone.ai",
-   "source": "https://helicone.ai/blog/joining-mintlify",
-   "note": "Team joined Mintlify (Mar 2026); product in maintenance mode"
+   "source": "https://dealroom.co/news/179168-experiential-labs-acquires-llm-observability-startup-helicone/",
+   "note": "Mintlify acquired Helicone (Mar 2026) and put it in maintenance mode; Experiential Labs took over the Helicone product and infrastructure on 6 Dec 2026. Trade-press source"
   },
   {
    "name": "InferenceX (formerly InferenceMAX)",

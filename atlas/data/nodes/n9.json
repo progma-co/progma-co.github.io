@@ -907,8 +907,9 @@
    "status": "private",
    "one_liner": "Platform for chatting with user-created AI characters",
    "url": "https://character.ai",
-   "source": "https://techcrunch.com/2026/10/13/just-5-years-in-interactive-chatbot-platform-character-ai-files-for-bankruptcy/",
-   "note": "Filed Chapter 11 Oct 2026; Disney bid $20M for assets and hired ex-CEO; app runs during sale"
+   "source": "https://analyticsindiamag.com/ai-news/characterais-25-million-bankruptcy-sale-gets-court-nod-despite-data-concerns",
+   "note": "Filed Chapter 11 (Oct 2026). On 16 Dec 2026 the Delaware bankruptcy court approved the $24.7M sale of the app and chatbot business to Smirks and Pangs; not yet closed. Trade-press source. Earlier: Disney bid $20M for assets and hired the ex-CEO",
+   "parent": "Smirks and Pangs (agreed Dec 2026)"
   },
   {
    "name": "ChatGPT (OpenAI)",
@@ -1184,9 +1185,9 @@
     "enterprise"
    ],
    "url": "https://cresta.com",
-   "source": "https://www.salesforce.com/news/stories/salesforce-signs-definitive-agreement-to-acquire-cresta/",
+   "source": "https://www.salesforce.com/news/press-releases/2026/11/02/salesforce-signs-definitive-agreement-to-acquire-cresta/",
    "parent": "Salesforce (agreed Nov 2026)",
-   "note": "Pending acquisition by Salesforce (definitive agreement announced 2 Nov 2026; expected to close in Salesforce's Q1 FY2028, subject to regulatory approvals). Not closed as of 1 Dec 2026"
+   "note": "Salesforce definitive agreement 2 Nov 2026; expected close in Salesforce Q1 FY2028 (Feb-Apr 2027)"
   },
   {
    "name": "Cropin",
@@ -3636,7 +3637,7 @@
    "source": "https://www.numeric.io"
   },
   {
-   "name": "Nurix AI",
+   "name": "NuPlay AI",
    "kind": "company",
    "subsegments": [
     "n9.support",
@@ -3650,8 +3651,11 @@
     "enterprise"
    ],
    "url": "https://www.nurix.ai",
-   "source": "https://inc42.com/buzz/prosus-joins-mukesh-bansal-led-nurix-ais-cap-table-with-fresh-capital-infusion/",
-   "note": "$27.5M seed (Accel, General Catalyst, 2024); Prosus joined cap table (2026)"
+   "source": "https://analyticsindiamag.com/ai-news/nurix-ai-rebrands-to-nuplay-ai-targets-4x-growth",
+   "note": "Renamed from Nurix AI (Aug 2026); $27.5M seed (Accel, General Catalyst, 2024); Prosus joined cap table (2026). New website not confirmed, url kept",
+   "aka": [
+    "Nurix AI"
+   ]
   },
   {
    "name": "Nuro",
@@ -4145,7 +4149,10 @@
    "status": "private",
    "one_liner": "AI voice recorders (NotePin, Note) with transcription and summaries",
    "url": "https://www.plaud.ai",
-   "source": "https://www.plaud.ai"
+   "source": "https://www.plaud.ai",
+   "stage": "Series A",
+   "last_round": "$73M Series A (Dec 2026)",
+   "round_source": "https://dealroom.co/news/183768-plaud-raises-73m-series-a-to-scale-its-ai-note-taking-hardware/"
   },
   {
    "name": "Poe (Quora)",
@@ -7455,6 +7462,123 @@
    ],
    "url": "https://conduct.ai",
    "source": "https://www.globenewswire.com/news-release/2026/12/10/3419401/0/en/conduct-raises-100-million-at-a-1-35-billion-valuation.html"
+  },
+  {
+   "name": "Traversal",
+   "kind": "company",
+   "subsegments": [
+    "n9.itops",
+    "n4.ops"
+   ],
+   "hq": "US",
+   "region": "North America",
+   "status": "private",
+   "stage": "Series B",
+   "last_round": "$120M Series B at $1B valuation led by Kleiner Perkins, Redpoint, Khosla (Nov 2026)",
+   "round_source": "https://siliconangle.com/2026/11/03/autonomous-site-reliability-engineering-startup-traversal-bags-120m-in-funding-at-a-1b-valuation/",
+   "one_liner": "Autonomous AI site reliability engineer that finds root causes in logs, metrics and traces.",
+   "url": "https://www.traversal.com",
+   "source": "https://siliconangle.com/2026/11/03/autonomous-site-reliability-engineering-startup-traversal-bags-120m-in-funding-at-a-1b-valuation/",
+   "note": "New York. Trade-press source"
+  },
+  {
+   "name": "Reflexivity",
+   "aka": [
+    "Toggle AI",
+    "Alfred"
+   ],
+   "kind": "company",
+   "subsegments": [
+    "n9.finance"
+   ],
+   "hq": "US",
+   "region": "North America",
+   "status": "private",
+   "stage": "Series C+",
+   "last_round": "$52M Series C led by LSEG (Dec 2026)",
+   "round_source": "https://fintech.global/2026/12/08/reflexivity-raises-52m-series-c-led-by-lseg/",
+   "one_liner": "AI investment research engine with a market knowledge graph and an AI analyst for institutional investors.",
+   "url": "https://reflexivity.com",
+   "source": "https://fintech.global/2026/12/08/reflexivity-raises-52m-series-c-led-by-lseg/",
+   "note": "New York; offices London, Tokyo."
+  },
+  {
+   "name": "Kora Security",
+   "kind": "company",
+   "subsegments": [
+    "n9.secops"
+   ],
+   "hq": "IL",
+   "region": "Middle East",
+   "status": "private",
+   "stage": "Pre-seed/Seed",
+   "last_round": "$20M seed led by Team8 and Striker (Dec 2026)",
+   "round_source": "https://techfundingnews.com/kora-security-20m-seed-team8-striker/",
+   "one_liner": "AI agents built with and run for enterprise security teams; also evaluation tools for AI labs.",
+   "url": "https://www.kora.security",
+   "source": "https://techfundingnews.com/kora-security-20m-seed-team8-striker/",
+   "note": "Tel Aviv."
+  },
+  {
+   "name": "Terra Security",
+   "kind": "company",
+   "subsegments": [
+    "n9.secops",
+    "n8.security"
+   ],
+   "hq": "IL",
+   "region": "Middle East",
+   "status": "private",
+   "parent": "Palo Alto Networks (agreed Dec 2026)",
+   "stage": "Series A",
+   "one_liner": "Agentic offensive security: AI agents continuously pentest web, API, AI, cloud and identity surfaces",
+   "url": "https://terra.security",
+   "source": "https://morningstar.com/news/pr-newswire/20261223sf25977/palo-alto-networks-to-acquire-terra-security-bringing-agentic-offensive-security-to-defenders",
+   "note": "PANW agreed Dec 23 2026 to acquire; joins Cortex; close expected PANW fiscal Q3 2027. Price undisclosed, reported ~$450-550M. Founded 2024, raised $38M (SecurityWeek). url taken from links on CSO Online page - verify. Stage bucket is a guess from $38M total; drop if unsure."
+  },
+  {
+   "name": "CodeRabbit",
+   "kind": "company",
+   "subsegments": [
+    "n9.coding"
+   ],
+   "hq": "US",
+   "region": "North America",
+   "status": "private",
+   "stage": "Series C+",
+   "last_round": "$143M Series C at $1.5B valuation (Aug 2026)",
+   "round_source": "https://www.financialcontent.com/article/bizwire-2026-8-12-coderabbit-raises-143-million-at-15-billion-valuation-and-introduces-agentic-change-management",
+   "one_liner": "AI code review and governance for pull requests, including security scanning and automated testing",
+   "tags": [
+    "developer"
+   ],
+   "url": "https://coderabbit.ai",
+   "source": "https://sdtimes.com/agentic-ai/coderabbit-acquires-cardinal-to-bring-observability-to-autonomous-software-delivery/",
+   "note": "San Francisco. Acquired Cardinal (observability for autonomous software delivery), 21 Dec 2026"
+  },
+  {
+   "name": "Dreamteam",
+   "aka": [
+    "Company Brain"
+   ],
+   "kind": "company",
+   "subsegments": [
+    "n9.sor",
+    "n9.gtm"
+   ],
+   "hq": "US",
+   "region": "North America",
+   "status": "private",
+   "stage": "Series A",
+   "last_round": "$53M Seed + Series A (Nov 2026), led by Together Fund (seed) and Accel (A)",
+   "round_source": "https://techcrunch.com/2026/11/16/freshworks-alums-raise-53m-to-take-on-salesforce-hubspot-with-ai-native-crm/",
+   "one_liner": "AI-native CRM that captures email and conversation context automatically and includes built-in sales agents.",
+   "tags": [
+    "india-engineering"
+   ],
+   "url": "https://www.dreamteam.ai/",
+   "source": "https://techcrunch.com/2026/11/16/freshworks-alums-raise-53m-to-take-on-salesforce-hubspot-with-ai-native-crm/",
+   "note": "San Francisco HQ, engineering in Chennai. Founded by Freshworks alumni. Premji Invest also invested."
   }
  ]
 }

@@ -181,15 +181,16 @@
    ],
    "hq": "DE",
    "region": "Europe",
-   "status": "private",
+   "status": "acquired",
    "one_liner": "German sovereign AI stack (PhariaAI) for government and regulated enterprises",
    "tags": [
     "sovereign",
     "enterprise"
    ],
    "url": "https://aleph-alpha.com",
-   "source": "https://siliconangle.com/2026/09/16/cohere-and-aleph-alpha-agree-to-merge-in-reported-20b-deal/",
-   "note": "Merging into Cohere (agreement Sep 2026, pending regulators); Heidelberg to become research centre"
+   "source": "https://www.itpro.com/it-infrastructure/cloud-platforms/cohere-and-aleph-alpha-complete-merger-target-transatlantic-sovereignty-gains",
+   "note": "Cohere and Aleph Alpha completed their business combination in Dec 2026; the combined company operates under the Cohere brand. Trade-press source; Cohere blog not loaded. Heidelberg to become a research centre",
+   "parent": "Cohere (2026)"
   },
   {
    "name": "Alibaba Qwen",
@@ -339,7 +340,7 @@
    "tags": [
     "enterprise"
    ],
-   "note": "Pending acquisition by Palo Alto Networks (announced 18 Nov 2026, ~$4.5B all-stock; expected to close in PANW fiscal Q3 2027). HQ assumed US, not stated in sources",
+   "note": "Palo Alto Networks definitive agreement 18 Nov 2026, all-stock ~$4.5B; expected close in PANW fiscal Q3 2027 (Feb-Apr 2027). HQ assumed US, not stated in sources",
    "parent": "Palo Alto Networks (agreed Nov 2026)"
   },
   {
@@ -720,7 +721,9 @@
   {
    "name": "Cohere",
    "aka": [
-    "Cohere (Embed, Rerank, North)"
+    "Cohere (Embed, Rerank, North)",
+    "Aleph Alpha",
+    "Command A+"
    ],
    "kind": "company",
    "subsegments": [
@@ -731,7 +734,8 @@
     "n9.public",
     "n10.lab",
     "n8.vector",
-    "n8.platform"
+    "n8.platform",
+    "n6.open"
    ],
    "hq": "CA",
    "region": "North America",
@@ -743,8 +747,8 @@
     "sovereign"
    ],
    "url": "https://cohere.com",
-   "source": "https://siliconangle.com/2026/09/16/cohere-and-aleph-alpha-agree-to-merge-in-reported-20b-deal/",
-   "note": "Agreed to combine with Aleph Alpha (announced Apr 2026, merger agreement Sep 2026, reported ~$20B combined; pending regulatory clearance); dual HQ Berlin/Toronto planned; proposed acquisition of AISLE, AI vulnerability discovery (Oct 2026)"
+   "source": "https://www.itpro.com/it-infrastructure/cloud-platforms/cohere-and-aleph-alpha-complete-merger-target-transatlantic-sovereignty-gains",
+   "note": "Completed its combination with Aleph Alpha (Dec 2026; merger agreement Sep 2026). Command A+ weights released under Apache 2.0 (May 2026). Proposed acquisition of AISLE, AI vulnerability discovery (Oct 2026)"
   },
   {
    "name": "Contextual AI",
@@ -817,7 +821,7 @@
    ],
    "url": "https://decart.ai",
    "source": "https://www.aboutamazon.com/news/company-news/amazon-decart-ai-optimization",
-   "note": "Amazon signed an agreement (23 Nov 2026) to buy the technology behind the Decart Optimization Stack and hire the co-founders and team; pending regulatory clearance. This is a technology purchase plus hires, not announced as an acquisition of Decart the company; Israeli press reported a total of more than $7B"
+   "note": "Amazon signed an agreement (23 Nov 2026) to buy the technology behind the Decart Optimization Stack and hire the co-founders and team; pending regulatory clearance. This is a technology purchase plus hires, not announced as an acquisition of Decart the company; Israeli press reported a total of more than $7B. Still pending as of 1 Jan 2027"
   },
   {
    "name": "Deep Cogito",
@@ -1374,7 +1378,10 @@
     "security"
    ],
    "url": "https://www.goodfire.ai",
-   "source": "https://www.goodfire.ai"
+   "source": "https://www.goodfire.ai",
+   "stage": "Series C+",
+   "last_round": "$200M Series C at $2.1B valuation (Dec 2026)",
+   "round_source": "https://thenextweb.com/news/goodfire-200m-series-c-2-1b-valuation-interpretability"
   },
   {
    "name": "Google DeepMind",
@@ -1667,7 +1674,10 @@
    ],
    "url": "https://www.irregular.com",
    "source": "https://www.irregular.com",
-   "note": "Rebranded and raised $80M (Sep 2025)"
+   "note": "Rebranded and raised $80M (Sep 2025)",
+   "stage": "Series B",
+   "last_round": "$200M Series B at $1.5B valuation (Dec 2026)",
+   "round_source": "https://siliconangle.com/2026/12/15/ai-safety-specialist-irregular-closes-200m-investment/"
   },
   {
    "name": "Isaacus",
@@ -1767,15 +1777,15 @@
    ],
    "hq": "JP",
    "region": "Asia-Pacific",
-   "status": "private",
+   "status": "acquired",
    "one_liner": "Japanese voice AI lab; Koto model for Japanese TTS, STT and simultaneous speech-to-speech interpretation",
    "url": "https://www.kotoba.tech",
    "source": "https://elevenlabs.io/blog/kotoba",
    "tags": [
     "sovereign"
    ],
-   "note": "Pending acquisition by ElevenLabs (announced 16 Nov 2026, reported ~$100M; expected to close Q4 2026)",
-   "parent": "ElevenLabs (agreed Nov 2026)"
+   "note": "Acquisition announced 16 Nov 2026 (reported ~$100M); closed 17 Dec 2026",
+   "parent": "ElevenLabs (2026)"
   },
   {
    "name": "Krea",
@@ -3305,7 +3315,8 @@
    "name": "Soket AI",
    "kind": "company",
    "subsegments": [
-    "n6.sovereign"
+    "n6.sovereign",
+    "n6.open"
    ],
    "hq": "IN",
    "region": "India",
@@ -3316,7 +3327,11 @@
     "open-source"
    ],
    "url": "https://soket.ai",
-   "source": "https://soket.ai"
+   "source": "https://yourstory.com/2026/12/soketai-raises-27-million-seed-round-govt-india-ai-mission",
+   "stage": "Pre-seed/Seed",
+   "last_round": "$27M seed led by IndiaAI Mission (Dec 2026)",
+   "round_source": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+   "note": "Bengaluru. Seed of $27M total led by IndiaAI Mission (MeitY) with Bajaj Finserv, Pennant, Finvolve, India Accelerator. EKA-1 is a 26B open-weight multilingual model"
   },
   {
    "name": "Speechmatics",
@@ -4196,7 +4211,7 @@
    "region": "North America",
    "status": "open",
    "steward": "Biohub (originally EvolutionaryScale)",
-   "licence": "MIT (per repo README)",
+   "licence": "MIT (per repo README and PyPI)",
    "access": "pip install esm; Forge API for larger models",
    "repo": "https://github.com/Biohub/esm",
    "stars": 3100,
@@ -4207,8 +4222,8 @@
     "open-source"
    ],
    "url": "https://github.com/Biohub/esm",
-   "source": "https://github.com/Biohub/esm",
-   "note": "Earlier ESM3-open/ESM C weights shipped under non-commercial Cambrian terms; repo now states MIT - verify per checkpoint"
+   "source": "https://pypi.org/project/esm/",
+   "note": "PyPI esm 3.5.1 (4 Dec 2026) and repo state MIT. Earlier ESM3-open/ESM C weights shipped under non-commercial Cambrian terms, so check the licence per checkpoint. API moved from forge.evolutionaryscale.ai to biohub.ai; weights at huggingface.co/biohub"
   },
   {
    "name": "Evo 2",
@@ -5855,6 +5870,24 @@
    ],
    "url": "https://github.com/QwenLM/Qwen4",
    "source": "https://beevr.ai/blog/ai-model-releases-december-2026"
+  },
+  {
+   "name": "World Mechanics",
+   "kind": "company",
+   "subsegments": [
+    "n6.safety",
+    "n6.world"
+   ],
+   "hq": "US",
+   "region": "North America",
+   "status": "private",
+   "stage": "Pre-seed/Seed",
+   "last_round": "$30M pre-seed led by a16z (Dec 2026)",
+   "round_source": "https://www.unite.ai/world-mechanics-raises-30m-pre-seed-for-physical-ai-interpretability/",
+   "one_liner": "Interpretability and white-box evaluation for physical-AI and robotics models.",
+   "url": "https://worldmechanics.ai",
+   "source": "https://www.unite.ai/world-mechanics-raises-30m-pre-seed-for-physical-ai-interpretability/",
+   "note": "San Francisco; Montreal office planned 2027. Trade press."
   }
  ]
 }

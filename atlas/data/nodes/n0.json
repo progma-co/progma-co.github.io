@@ -987,7 +987,10 @@
    ],
    "url": "https://www.emeraldai.co",
    "source": "https://thenextweb.com/news/emerald-ai-150m-funding-data-centre-grid-flexibility",
-   "note": "Raised $150M at $1.05B valuation (2026); NVIDIA-backed"
+   "note": "Raised $150M at $1.05B valuation (2026); NVIDIA-backed",
+   "stage": "Series A",
+   "last_round": "$150M Series A at ~$1.05B valuation, co-led by DCVC (Aug 2026)",
+   "round_source": "https://www.dcvc.com/news-insights/dcvc-co-leads-emerald-ais-150-million-series-a-round-to-transform-data-centers-into-intelligent-grid-responsive-assets"
   },
   {
    "name": "Energy Transfer",
@@ -1273,7 +1276,7 @@
    "parent": "HD Hyundai",
    "one_liner": "Korean high-voltage transformer maker exporting to US grid/DC projects",
    "url": "https://www.hd-hyundaielectric.com",
-   "source": "https://www.hd-hyundaielectric.com"
+   "source": "https://www.hd-hyundaielectric.com/elect/en/product/product1.jsp"
   },
   {
    "name": "Heata",
@@ -1346,7 +1349,7 @@
     "security"
    ],
    "url": "https://buildings.honeywell.com",
-   "source": "https://buildings.honeywell.com"
+   "source": "https://buildings.honeywell.com/us/en/industries/data-centers"
   },
   {
    "name": "HUMAIN",
@@ -1396,7 +1399,7 @@
    "status": "public",
    "one_liner": "Korean power transformer and switchgear maker with US plant",
    "url": "https://www.hyosungheavyindustries.com",
-   "source": "https://www.hyosungheavyindustries.com"
+   "source": "https://www.hyosungheavyindustries.com/en/business/power-system-solutions/P010206"
   },
   {
    "name": "Hyperview",
@@ -1427,7 +1430,10 @@
    ],
    "url": "https://www.iceotope.com",
    "source": "https://datacentrereview.com/2026/05/iceotope-raises-26-million-to-scale-liquid-cooling-technology/",
-   "note": "Raised $26M (May 2026)"
+   "note": "Raised $26M (May 2026)",
+   "stage": "Series B",
+   "last_round": "$26M Series B led by Two Seas Capital and Barclays Climate Ventures (May 2026)",
+   "round_source": "https://thenextweb.com/news/iceotope-26m-series-b-liquid-cooling-ai"
   },
   {
    "name": "Inflect",
@@ -1528,15 +1534,16 @@
    "kind": "company",
    "subsegments": [
     "n0.ops",
-    "n0.land"
+    "n0.land",
+    "n0.build"
    ],
    "hq": "US",
    "region": "North America",
    "status": "public",
-   "one_liner": "DC facilities management and advisory",
+   "one_liner": "Data-centre site selection, power sourcing, construction management, commissioning and facilities management",
    "tags": [],
-   "url": "https://www.us.jll.com",
-   "source": "https://www.us.jll.com"
+   "url": "https://www.jll.com/en-us",
+   "source": "https://www.jll.com/en-us/industries/data-centers"
   },
   {
    "name": "Johnson Controls",
@@ -1640,18 +1647,22 @@
    "name": "L&T Vyoma",
    "kind": "company",
    "subsegments": [
-    "n0.dcdev"
+    "n0.dcdev",
+    "n4.neo"
    ],
    "hq": "IN",
    "region": "India",
    "status": "private",
    "parent": "Larsen & Toubro",
-   "one_liner": "L&T data-centre business building a 100MW Navi Mumbai campus for AI/neocloud workloads",
+   "one_liner": "L&T's AI cloud, GPU-as-a-Service and hyperscale colocation data-centre business in India",
    "tags": [
     "sovereign"
    ],
    "url": "https://www.larsentoubro.com",
-   "source": "https://inc42.com/features/indias-neocloud-players-ride-the-sovereign-ai-wave/"
+   "source": "https://www.larsentoubro.com/pressreleases/2026/2026-10-28-vyomaai-breaks-ground-on-52-mw-ai-ready-data-center-in-chennai",
+   "aka": [
+    "Vyoma.AI"
+   ]
   },
   {
    "name": "Lancium",
@@ -1683,14 +1694,16 @@
    "name": "Legrand",
    "kind": "company",
    "subsegments": [
-    "n0.grid"
+    "n0.grid",
+    "n0.cooling",
+    "n3.rackpower"
    ],
    "hq": "FR",
    "region": "Europe",
    "status": "public",
-   "one_liner": "Rack PDUs, busway, cabling and white-space infrastructure",
+   "one_liner": "Data-centre power, busway, UPS, rack PDUs, cooling, racks and cabling (Raritan, Server Technology, Starline, Usystems)",
    "url": "https://www.legrand.com",
-   "source": "https://www.legrand.com"
+   "source": "https://www.legrand.com/datacenter/en/grey-space/switchgear/switchgear-dpx3"
   },
   {
    "name": "LiquidStack",
@@ -1797,10 +1810,11 @@
    "url": "https://modexussolutions.com",
    "source": "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth",
    "aka": [
-    "Modine"
+    "Modine",
+    "Modine Manufacturing"
    ],
    "parent": "Samsung Electronics (agreed Dec 2026)",
-   "note": "Listed on NYSE (MOD). Samsung signed a definitive agreement for 100% at about $14.5B equity value (9 Dec 2026); close expected mid-2027, subject to shareholder and regulatory approval"
+   "note": "Modine Manufacturing renamed Modexus Solutions on 16 Nov 2026 after a shareholder vote; NYSE: MOD unchanged. Samsung Electronics agreed (9 Dec 2026) to buy 100% at $267.35 a share in cash (~$14.5B); close expected mid-2027, subject to shareholder, US antitrust and CFIUS approval"
   },
   {
    "name": "Modius",
@@ -1902,15 +1916,15 @@
    "region": "Europe",
    "status": "private",
    "stage": "Series C+",
-   "last_round": "$2B Series C at $14.6B valuation, Mar 2026, led by Aker",
-   "round_source": "https://tech.eu/2026/03/09/nvidia-backed-nscale-raises-2bn-appoints-sheryl-sandberg-nick-clegg-to-board/",
+   "last_round": "$3.36B round led by Third Point, incl. $1B NVIDIA tranche (Sep 2026)",
+   "round_source": "https://www.fierce-network.com/cloud/neocloud-nscale-raises-336b-ahead-ipo",
    "one_liner": "UK AI hyperscaler building GPU DCs in Norway, UK and Portugal",
    "tags": [
     "sovereign"
    ],
    "url": "https://www.nscale.com",
    "source": "https://finance.yahoo.com/news/nscale-anyscale-call-off-1-132657917.html",
-   "note": "Filed registration for US IPO, Sep-Oct 2026, since reported pushed to 2027; Anyscale acquisition called off Dec 2026"
+   "note": "Dec 2026: paused construction of its West Virginia campus for Anthropic, delayed its IPO and dropped the Anyscale deal amid financing pressure (Bloomberg Government). Filed for a US IPO Sep-Oct 2026"
   },
   {
    "name": "NTPC",
@@ -1926,7 +1940,7 @@
     "sovereign"
    ],
    "url": "https://www.ntpc.co.in",
-   "source": "https://www.ntpc.co.in"
+   "source": "https://ntpc.co.in/sites/default/files/conference_call/2026/NTPC_OFS_30.09.2026.pdf"
   },
   {
    "name": "NTT Global Data Centers",
@@ -3283,6 +3297,64 @@
    "one_liner": "Turnkey modular AI data centres with in-house power systems",
    "url": "https://www.gigaenergy.com",
    "source": "https://www.gigaenergy.com/giga-power-systems"
+  },
+  {
+   "name": "Starcloud",
+   "kind": "company",
+   "subsegments": [
+    "n0.dcdev",
+    "n0.modular"
+   ],
+   "hq": "US",
+   "region": "North America",
+   "status": "private",
+   "stage": "Series A",
+   "last_round": "$250M Series A extension at $2.3B valuation led by Manhattan West (Aug 2026)",
+   "round_source": "https://siliconangle.com/2026/08/21/starcloud-raises-250m-to-build-ai-data-centers-in-orbit/",
+   "one_liner": "Builds AI data centres in orbit on satellites powered by solar energy.",
+   "url": "https://www.starcloud.com",
+   "source": "https://siliconangle.com/2026/08/21/starcloud-raises-250m-to-build-ai-data-centers-in-orbit/",
+   "note": "Formerly Lumen Orbit; Redmond, WA. First $170M Series A at $1.1B (Mar 2026) led by Benchmark and EQT Ventures"
+  },
+  {
+   "name": "Neuralwatt",
+   "aka": [
+    "Neuralwatt Optimize",
+    "Neuralwatt Cloud"
+   ],
+   "kind": "company",
+   "subsegments": [
+    "n0.opt",
+    "n3.opt"
+   ],
+   "hq": "US",
+   "region": "North America",
+   "status": "private",
+   "stage": "Pre-seed/Seed",
+   "last_round": "$7M seed (Dec 2026; led by Blue Bear Capital)",
+   "round_source": "https://pgjonline.com/news/2026/december/7-mm-seed-round-neuralwatt-to-scale-software-that-frees-stranded-power-capacity-in-data-centers",
+   "one_liner": "GPU power-management software that frees stranded power capacity in data centres and AI clouds",
+   "url": "https://www.neuralwatt.com",
+   "source": "https://pgjonline.com/news/2026/december/7-mm-seed-round-neuralwatt-to-scale-software-that-frees-stranded-power-capacity-in-data-centers",
+   "note": "Seattle"
+  },
+  {
+   "name": "Blackstone Digital Infrastructure Trust",
+   "aka": [
+    "BXDC"
+   ],
+   "kind": "company",
+   "subsegments": [
+    "n0.dcdev",
+    "n0.capital"
+   ],
+   "hq": "US",
+   "region": "North America",
+   "status": "public",
+   "parent": "Blackstone (externally managed)",
+   "one_liner": "NYSE-listed REIT owning newly built data centres leased long-term to hyperscale cloud tenants",
+   "url": "https://www.bxdc.com/",
+   "source": "https://kalkine.com/news/announcements/blackstone-digital-infrastructure-closes-5b-data-center-deal"
   }
  ]
 }

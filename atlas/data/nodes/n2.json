@@ -86,9 +86,9 @@
    "hq": "US",
    "region": "North America",
    "status": "public",
-   "one_liner": "CVflow AI vision SoCs for cameras, robotics and automotive",
+   "one_liner": "CVflow AI vision SoCs and X7 standalone AI accelerator for cameras, robotics and automotive",
    "url": "https://www.ambarella.com",
-   "source": "https://www.ambarella.com"
+   "source": "https://www.ambarella.com/news/ambarella-launches-x7-its-first-standalone-ai-accelerator-to-add-physical-ai-to-any-host-processor/"
   },
   {
    "name": "AMD",
@@ -343,7 +343,8 @@
    "status": "public",
    "one_liner": "Graph streaming processors for edge AI; listed via SPAC Jan 2025",
    "url": "https://www.blaize.com",
-   "source": "https://www.blaize.com"
+   "source": "https://www.blaize.com",
+   "note": "Dec 2026: interim CEO appointed, Nasdaq notice for delayed Form 10-Q, $2.3M convertible note, possible reverse split; still listed"
   },
   {
    "name": "BrainChip",
@@ -574,23 +575,24 @@
    "parent": "WiseTech Global (2025)",
    "one_liner": "Global trade compliance and supply-chain software (ex-Amber Road)",
    "url": "https://www.e2open.com",
-   "source": "https://www.e2open.com"
+   "source": "https://www.e2open.com/news/press-releases/wisetech-global-completes-strategic-acquisition-of-e2open"
   },
   {
    "name": "EdgeCortix",
    "kind": "company",
    "subsegments": [
-    "n2.edge"
+    "n2.edge",
+    "n1.ip"
    ],
    "hq": "JP",
    "region": "Asia-Pacific",
    "status": "private",
-   "one_liner": "SAKURA edge AI accelerators and MERA compiler for low-power generative AI",
+   "one_liner": "SAKURA-II edge AI accelerators, RAIDEN chiplet physical-AI platform, MERA compiler and licensable DNA IP",
    "tags": [
     "cost"
    ],
    "url": "https://www.edgecortix.com",
-   "source": "https://www.edgecortix.com"
+   "source": "https://www.edgecortix.com/en/products"
   },
   {
    "name": "EnCharge AI",
@@ -1113,7 +1115,7 @@
     "cost"
    ],
    "url": "https://www.mediatek.com",
-   "source": "https://www.mediatek.com"
+   "source": "https://www.mediatek.com/products/data-center"
   },
   {
    "name": "Meta MTIA",
@@ -1538,7 +1540,10 @@
     "security"
    ],
    "url": "https://optalysys.com",
-   "source": "https://optalysys.com"
+   "source": "https://optalysys.com/resource/optalysys-secures-23m-funding-to-advance-photonic-computing/",
+   "stage": "Series A",
+   "last_round": "£23M Series A extension (Jan 2026)",
+   "round_source": "https://optalysys.com/resource/optalysys-secures-23m-funding-to-advance-photonic-computing/"
   },
   {
    "name": "Panmnesia",
@@ -1817,10 +1822,10 @@
     "cost"
    ],
    "url": "https://sima.ai",
-   "source": "https://sima.ai",
+   "source": "https://sima.ai/press-release/sima-ai-reaches-1-45b-valuation-with-500-million-in-total-funding-to-scale-physical-ai-in-humanoids-automotive-and-drones/",
    "stage": "Series C+",
-   "last_round": "$150M Series C at $1.45B valuation, Sep 2026",
-   "round_source": "https://thenextweb.com/news/sima-ai-150m-series-c-1-45bn-valuation-physical-ai"
+   "last_round": "$150M Series C (Sep 2026)",
+   "round_source": "https://sima.ai/press-release/sima-ai-reaches-1-45b-valuation-with-500-million-in-total-funding-to-scale-physical-ai-in-humanoids-automotive-and-drones/"
   },
   {
    "name": "SiPearl",
@@ -1831,12 +1836,15 @@
    "hq": "FR",
    "region": "Europe",
    "status": "private",
-   "one_liner": "Rhea Arm-based HPC/AI CPU for European exascale and sovereign systems",
+   "one_liner": "Rhea Arm-based HPC/AI CPUs for European exascale (JUPITER) and sovereign AI systems",
    "tags": [
     "sovereign"
    ],
    "url": "https://sipearl.com",
-   "source": "https://sipearl.com"
+   "source": "https://sipearl.com/wp-content/uploads/2026/07/PR_SiPearl_AETHER_Consortium.pdf",
+   "stage": "Series A",
+   "last_round": "€130M Series A (Series B round launched, Jul 2026)",
+   "round_source": "https://sipearl.com/wp-content/uploads/2026/07/PR_SiPearl_AETHER_Consortium.pdf"
   },
   {
    "name": "Sophgo",
@@ -1927,13 +1935,15 @@
    ],
    "hq": "IL",
    "region": "Middle East",
-   "status": "private",
+   "status": "acquired",
    "one_liner": "Detachable fibre-to-chip connectivity for co-packaged optics and silicon photonics",
    "tags": [
     "performance"
    ],
    "url": "https://www.teramount.com",
-   "source": "https://www.teramount.com"
+   "source": "https://www.molex.com/en-us/news/molex-completes-acquisition-of-teramount-ltd",
+   "parent": "Molex (2026)",
+   "note": "Molex completed the acquisition on 7 May 2026 (agreed Apr 2026); Teramount joins Molex's Optical Solutions business and stays on as a Jerusalem design hub. teramount.com pages now redirect to molex.com (TeraVERSE detachable optical chiplet connectors)."
   },
   {
    "name": "Tesla AI silicon",
@@ -2014,8 +2024,11 @@
     "cost"
    ],
    "url": "https://unconv.ai",
-   "source": "https://unconv.ai",
-   "note": "Large seed round in late 2025"
+   "source": "https://unconv.ai/blog/introducing-unconventional-ai/",
+   "note": "Large seed round in late 2025",
+   "stage": "Pre-seed/Seed",
+   "last_round": "$475M Seed (Dec 2025)",
+   "round_source": "https://unconv.ai/blog/introducing-unconventional-ai/"
   },
   {
    "name": "Upscale AI",
@@ -2032,7 +2045,10 @@
     "open-source"
    ],
    "url": "https://upscaleai.com",
-   "source": "https://upscaleai.com"
+   "source": "https://upscaleai.com",
+   "stage": "Series A",
+   "last_round": "$190M Series A extension at $2B valuation, led by Premji Invest (Jun 2026)",
+   "round_source": "https://siliconangle.com/2026/06/22/ai-networking-provider-upscale-ai-raises-190m-2b-valuation/"
   },
   {
    "name": "US Bureau of Industry and Security (BIS)",
@@ -2109,13 +2125,14 @@
    ],
    "hq": "US",
    "region": "North America",
-   "status": "private",
+   "status": "acquired",
    "one_liner": "CXL and PCIe switch silicon for memory pooling and composable servers",
    "tags": [
     "performance"
    ],
    "url": "https://www.xconn-tech.com",
-   "source": "https://www.cbinsights.com/company/xconn-technologies/financials"
+   "source": "https://www.marvell.com/company/newsroom/marvell-completes-acquisition-of-xconn-technologies.html",
+   "parent": "Marvell (2026)"
   },
   {
    "name": "Xscape Photonics",
@@ -2145,7 +2162,7 @@
     "cost"
    ],
    "url": "https://xsightlabs.com",
-   "source": "https://xsightlabs.com"
+   "source": "https://xsightlabs.com/about"
   },
   {
    "name": "Apache TVM",
@@ -2925,9 +2942,13 @@
    "hq": "US",
    "region": "North America",
    "status": "public",
-   "one_liner": "Trapped-ion quantum computers sold as systems and through major clouds",
+   "one_liner": "Trapped-ion quantum computers, quantum networking and sensing; owns US foundry SkyWater",
    "url": "https://ionq.com",
-   "source": "https://ionq.com"
+   "source": "https://www.ionq.com/news/ionq-completes-acquisition-of-skywater-technology",
+   "aka": [
+    "SkyWater Technology"
+   ],
+   "note": "IonQ completed the acquisition of SkyWater Technology (NASDAQ: SKYT) on 31 Jul 2026; SkyWater runs as a subsidiary and keeps serving foundry customers. SkyWater is a mature-node US foundry, so n1.foundry (leading-edge) is not proposed; the editor can decide whether to add it."
   },
   {
    "name": "IQM Quantum Computers",
@@ -2942,7 +2963,7 @@
    "tags": [
     "sovereign"
    ],
-   "url": "https://www.meetiqm.com",
+   "url": "https://iqm.tech",
    "source": "https://www.meetiqm.com"
   },
   {
@@ -3112,6 +3133,61 @@
    ],
    "url": "https://runhoid.com/",
    "source": "https://siliconangle.com/2026/12/07/no-more-manual-tuning-hoid-raises-7-8m-to-automate-ai-model-optimization-for-non-nvidia-chips/"
+  },
+  {
+   "name": "Ceres",
+   "aka": [
+    "Opticore"
+   ],
+   "kind": "company",
+   "subsegments": [
+    "n2.startup",
+    "n2.photonic"
+   ],
+   "hq": "US",
+   "region": "North America",
+   "status": "private",
+   "stage": "Series A",
+   "last_round": "$65M Series A (Dec 2026; led by Maverick Silicon)",
+   "round_source": "https://www.storagereview.com/news/ceres-photonic-ai-chips-65-million-series-a-256x256-matrix-processor",
+   "one_liner": "Silicon photonic inference chips, including a 256x256 photonic matrix processor",
+   "url": "https://ceres.cc",
+   "source": "https://www.storagereview.com/news/ceres-photonic-ai-chips-65-million-series-a-256x256-matrix-processor"
+  },
+  {
+   "name": "Nord Quantique",
+   "kind": "company",
+   "subsegments": [
+    "n2.quantum"
+   ],
+   "hq": "CA",
+   "region": "North America",
+   "status": "private",
+   "stage": "Series A",
+   "last_round": "$64M Series A (second close) at $1.4B valuation (Dec 2026)",
+   "round_source": "https://thequantuminsider.com/2026/12/07/nord-quantique-more-than-doubles-series-a-to-us64-million-as-additional-investors-join/",
+   "one_liner": "Fault-tolerant quantum computers using bosonic qubits with error correction built into each qubit.",
+   "url": "https://nordquantique.ca",
+   "source": "https://thequantuminsider.com/2026/12/07/nord-quantique-more-than-doubles-series-a-to-us64-million-as-additional-investors-join/",
+   "note": "Sherbrooke, Quebec. First $30M close May 2026; second close Dec 2026"
+  },
+  {
+   "name": "Quintessent",
+   "kind": "company",
+   "subsegments": [
+    "n2.photonic",
+    "n3.optics"
+   ],
+   "hq": "US",
+   "region": "North America",
+   "status": "private",
+   "stage": "Series A",
+   "last_round": "$40M Series A (Aug 2026; led by Cycle Capital)",
+   "round_source": "https://dealroom.co/news/146583-quintessent-lands-40m-series-a-to-fix-ais-laser-shortage/",
+   "one_liner": "Quantum-dot DWDM comb lasers and optical interconnect products for AI data centres",
+   "url": "https://www.quintessent.com/",
+   "source": "https://www.lightreading.com/ai-machine-learning/ai-tech-specialist-quintessent-pulls-in-40m-a-round",
+   "note": "Santa Barbara, CA"
   }
  ]
 }

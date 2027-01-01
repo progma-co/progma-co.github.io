@@ -833,8 +833,8 @@
    "region": "North America",
    "status": "private",
    "stage": "Series C+",
-   "last_round": "$5B Series L extension, Aug 2026 (Coatue, a16z, Blackstone)",
-   "round_source": "https://www.cbinsights.com/company/databricks/financials",
+   "last_round": "$4B at $236B valuation, led by TPG (Dec 2026)",
+   "round_source": "https://siliconangle.com/2026/12/16/databricks-raises-4b-following-latest-revenue-growth-milestone/",
    "one_liner": "Data intelligence platform for building, evaluating and governing agents on enterprise data",
    "tags": [
     "enterprise"
@@ -1178,9 +1178,9 @@
     "enterprise"
    ],
    "url": "https://www.fiddler.ai",
-   "source": "https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-acquire-fiddler-deliver-agent-observability-ai-trust",
+   "source": "https://www.crowdstrike.com/en-us/press-releases/crowdstrike-to-acquire-fiddler-to-deliver-agent-observability/",
    "parent": "CrowdStrike (agreed Nov 2026)",
-   "note": "Pending acquisition by CrowdStrike (announced 3 Nov 2026, ~$400M reported; expected to close in CrowdStrike's fiscal Q4 FY2027, i.e. by 31 Jan 2027). Not closed as of 1 Dec 2026."
+   "note": "CrowdStrike definitive agreement 3 Nov 2026; expected to close in CrowdStrike FQ4 FY27 (ends 31 Jan 2027). Not closed as of 1 Jan 2027"
   },
   {
    "name": "Future AGI",
@@ -1478,7 +1478,8 @@
    ],
    "url": "https://www.honeyhive.ai",
    "source": "https://elastic.co/blog/elastic-and-honeyhive",
-   "note": "Pending acquisition by Elastic (agreement announced 19 Nov 2026, terms undisclosed); not closed as of 1 Dec 2026"
+   "note": "Elastic agreed to acquire HoneyHive, 19 Nov 2026; no closing announced by 1 Jan 2027",
+   "parent": "Elastic (agreed Nov 2026)"
   },
   {
    "name": "Humanloop",
@@ -1582,7 +1583,11 @@
     "developer"
    ],
    "url": "https://www.onkernel.com",
-   "source": "https://www.onkernel.com"
+   "source": "https://www.onkernel.com",
+   "stage": "Series B",
+   "last_round": "$60M Series B at $600M valuation, led by Lightspeed (Dec 2026)",
+   "note": "Funding coverage gives kernel.sh as the site; url kept as onkernel.com until confirmed",
+   "round_source": "https://theaiinsider.tech/2026/12/04/kernel-raises-60m-series-b-led-by-lightspeed-to-build-the-best-infrastructure-layer-for-ai-agents-to-use-the-internet/"
   },
   {
    "name": "Keycard",
@@ -2517,7 +2522,8 @@
    "name": "Palo Alto Networks Prisma AIRS",
    "kind": "company",
    "subsegments": [
-    "n8.security"
+    "n8.security",
+    "n7.route"
    ],
    "hq": "US",
    "region": "North America",
@@ -2528,7 +2534,7 @@
     "enterprise"
    ],
    "url": "https://www.paloaltonetworks.com/prisma/prisma-ai-runtime-security",
-   "source": "https://www.paloaltonetworks.com/prisma/prisma-ai-runtime-security"
+   "source": "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-completes-acquisition-of-portkey-to-secure-ai-agents"
   },
   {
    "name": "Pangea",
@@ -2628,8 +2634,8 @@
     "security"
    ],
    "url": "https://www.pillar.security",
-   "source": "https://www.infosecurity-magazine.com/news-features/ma-roundup-crowdstrike-record/",
-   "note": "Pending acquisition by Vanta (definitive agreement announced 9 Nov 2026, terms undisclosed). Raised $9M seed (2025)",
+   "source": "https://www.financialcontent.com/article/bizwire-2026-11-9-vanta-to-acquire-pillar-security-to-turn-ai-policy-into-practice",
+   "note": "Vanta signed a definitive agreement (Business Wire, 9 Nov 2026); closing not announced as of 1 Jan 2027",
    "parent": "Vanta (agreed Nov 2026)"
   },
   {
@@ -2682,7 +2688,7 @@
    "aka": [
     "Pipecat (Daily)"
    ],
-   "note": "Steward Daily is being acquired by Deepgram (announced 29 Oct 2026; no completion notice found as of 15 Dec 2026). Pipecat is to move to an independent Pipecat Foundation and stay BSD-2 licensed"
+   "note": "Steward Daily is being acquired by Deepgram (announced 29 Oct 2026; no completion notice found as of 1 Jan 2027). Pipecat is to move to an independent Pipecat Foundation and stay BSD-2 licensed"
   },
   {
    "name": "Pipedream",
@@ -3811,8 +3817,9 @@
     "security"
    ],
    "url": "https://zenity.io",
-   "source": "https://www.securityweek.com/zenity-raises-125-million-in-series-c-funding/amp/",
-   "note": "Raised $125M Series C (Aug 2026)"
+   "source": "https://www.sec.gov/Archives/edgar/data/0001048695/000104869526000080/exhibit991-december2026.htm",
+   "note": "F5 agreed to acquire Zenity for ~$700M (announced 3 Dec 2026); close expected in F5 fiscal Q2 2027. Raised $125M Series C (Aug 2026)",
+   "parent": "F5 (agreed Dec 2026)"
   },
   {
    "name": "Zep",
@@ -5299,7 +5306,9 @@
     "agents"
    ],
    "url": "https://github.com/OpenHands/OpenHands",
-   "source": "https://github.com/OpenHands/OpenHands"
+   "source": "https://www.openhands.dev/blog/openhands-is-joining-micro1",
+   "parent": "micro1 (agreed Dec 2026)",
+   "note": "micro1 agreed to acquire the OpenHands team in a deal reported above $100M (21 Dec 2026); the project stays open source"
   },
   {
    "name": "OpenInference",
@@ -5959,6 +5968,113 @@
    "url": "https://clickhouse.com",
    "source": "https://clickhouse.com/blog/clickhouse-raises-500-million-series-e",
    "note": "Owns Langfuse, LLM observability (acquired Jan 2026), listed separately"
+  },
+  {
+   "name": "White Circle",
+   "kind": "company",
+   "subsegments": [
+    "n8.security",
+    "n8.gov",
+    "n6.safety"
+   ],
+   "hq": "FR",
+   "region": "Europe",
+   "status": "private",
+   "stage": "Series A",
+   "last_round": "$60M Series A at $500M valuation led by DST Global (Dec 2026)",
+   "round_source": "https://tech.eu/2026/12/08/white-circle-raises-60m-at-a-500m-valuation-to-build-a-control-layer-for-ai/",
+   "one_liner": "Enterprise control platform that tests, red-teams and supervises AI models and agents with real-time policy enforcement.",
+   "url": "https://whitecircle.com",
+   "source": "https://tech.eu/2026/12/08/white-circle-raises-60m-at-a-500m-valuation-to-build-a-control-layer-for-ai/",
+   "note": "Paris (Sifted). Open-sourced Halo post-training framework. One outlet (Crypto Briefing) called the $60M unconfirmed; Tech.eu and Sifted report it. Trade press only."
+  },
+  {
+   "name": "Formal",
+   "kind": "company",
+   "subsegments": [
+    "n8.identity",
+    "n8.security",
+    "n8.mcpgw"
+   ],
+   "hq": "US",
+   "region": "North America",
+   "status": "private",
+   "stage": "Series A",
+   "last_round": "$35M Series A led by a16z (Dec 2026)",
+   "round_source": "https://siliconangle.com/2026/12/08/formal-raises-35m-to-enforce-least-privilege-security-for-ai-agents-at-the-network-layer/",
+   "one_liner": "Network-layer proxy enforcing least-privilege, per-request access policies and credential brokering for AI agents.",
+   "url": "https://www.formal.ai",
+   "source": "https://siliconangle.com/2026/12/08/formal-raises-35m-to-enforce-least-privilege-security-for-ai-agents-at-the-network-layer/",
+   "note": "San Francisco. Thrive, YC, Definition participated. Trade press."
+  },
+  {
+   "name": "Zo Computer",
+   "kind": "company",
+   "subsegments": [
+    "n8.sandbox",
+    "n9.agentic"
+   ],
+   "hq": "US",
+   "region": "North America",
+   "status": "private",
+   "stage": "Series A",
+   "last_round": "$20M Series A led by Decibel (Dec 2026)",
+   "round_source": "https://alleywatch.com/2026/12/zo-computer-ai-agents-cloud-multi-agent-workspace-access-control-autonomous-software-infrastructure-rob-cheung",
+   "one_liner": "Programmable personal cloud where people and AI agents share compute, storage, databases and permissions.",
+   "url": "https://zo.computer",
+   "source": "https://alleywatch.com/2026/12/zo-computer-ai-agents-cloud-multi-agent-workspace-access-control-autonomous-software-infrastructure-rob-cheung",
+   "note": "New York (implied). Total funding $28.5M; Lightspeed, South Park Commons."
+  },
+  {
+   "name": "Cyera",
+   "kind": "company",
+   "subsegments": [
+    "n8.security",
+    "n8.identity"
+   ],
+   "hq": "US",
+   "region": "North America",
+   "status": "private",
+   "stage": "Series C+",
+   "last_round": "$1B at $20B valuation, led by Cyberstarts (Dec 2026)",
+   "round_source": "https://www.citybiz.co/article/948211/cyera-raises-1b-to-build-security-for-agentic-world/",
+   "one_liner": "AI and data security platform that monitors and controls what AI agents can access and do",
+   "tags": [
+    "security",
+    "enterprise"
+   ],
+   "url": "https://www.cyera.com",
+   "source": "https://www.citybiz.co/article/948211/cyera-raises-1b-to-build-security-for-agentic-world/",
+   "note": "Parent of Oasis Security (listed, n8.identity). Products: Omni, Agent Guardian."
+  },
+  {
+   "name": "Earendil",
+   "aka": [
+    "Pi",
+    "Pi Durable",
+    "Pi Roam",
+    "Radius"
+   ],
+   "kind": "company",
+   "subsegments": [
+    "n8.framework",
+    "n8.durable",
+    "n8.sandbox"
+   ],
+   "hq": "AT",
+   "region": "Europe",
+   "status": "private",
+   "stage": "Pre-seed/Seed",
+   "last_round": "$25M seed led by USV, Accel and Balderton (Dec 2026)",
+   "round_source": "https://siliconangle.com/2026/12/21/agent-harness-developer-earendil-raises-25m-in-seed-funding/",
+   "one_liner": "Commercial company behind Pi, an open-source agent harness, with durable sessions and remote agent access",
+   "tags": [
+    "open-source",
+    "developer"
+   ],
+   "url": "https://earendil.com",
+   "source": "https://siliconangle.com/2026/12/21/agent-harness-developer-earendil-raises-25m-in-seed-funding/",
+   "note": "Vienna-based. Licence of Pi not stated in source."
   }
  ]
 }

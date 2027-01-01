@@ -23,7 +23,7 @@
    "status": "public",
    "one_liner": "Chinese optical components and modules",
    "url": "https://www.accelink.com",
-   "source": "https://www.accelink.com"
+   "source": "https://www.accelink.com/en/lighting_your_dreams/1904410936018501633.html"
   },
   {
    "name": "Accton / Edgecore",
@@ -126,7 +126,7 @@
    "status": "public",
    "one_liner": "AI servers and rack systems",
    "url": "https://servers.asus.com",
-   "source": "https://servers.asus.com"
+   "source": "https://servers.asus.com/products/ASUS-AI-POD/NVIDIA-Grace-Blackwell-Ultra/XA-GB721-E2/"
   },
   {
    "name": "Aviz Networks",
@@ -144,7 +144,7 @@
     "cost"
    ],
    "url": "https://aviznetworks.com",
-   "source": "https://aviznetworks.com"
+   "source": "https://aviznetworks.com/products/ai-factory"
   },
   {
    "name": "Ayar Labs",
@@ -162,7 +162,7 @@
     "performance"
    ],
    "url": "https://ayarlabs.com",
-   "source": "https://ayarlabs.com",
+   "source": "https://ayarlabs.com/news/ayar-labs-unveils-worlds-first-ucie-optical-chiplet-for-ai-scale-up-architectures/",
    "stage": "Series C+",
    "last_round": "$650M Series E (Mar 2026, extended Sep 2026; led by Neuberger Berman)",
    "round_source": "https://siliconangle.com/2026/09/10/ayar-labs-bags-150m-in-additional-series-e-funding-to-help-make-bigger-ai-chip-clusters/"
@@ -249,7 +249,7 @@
    "status": "private",
    "one_liner": "S3-compatible object storage with GPUDirect for AI",
    "url": "https://cloudian.com",
-   "source": "https://cloudian.com"
+   "source": "https://cloudian.com/ai-factory/"
   },
   {
    "name": "Coherent",
@@ -330,7 +330,7 @@
     "cost"
    ],
    "url": "https://credosemi.com",
-   "source": "https://credosemi.com"
+   "source": "https://credosemi.com/products/zeroflapalc/"
   },
   {
    "name": "DDN",
@@ -383,7 +383,10 @@
     "cost"
    ],
    "url": "https://drivenets.com",
-   "source": "https://drivenets.com"
+   "source": "https://drivenets.com/news/drivenets-secures-410m-series-d-to-meet-surging-demand-for-ethernet-fabric-in-large-scale-ai-deployments/",
+   "stage": "Series C+",
+   "last_round": "$410M Series D (Jun 2026)",
+   "round_source": "https://drivenets.com/news/drivenets-secures-410m-series-d-to-meet-surging-demand-for-ethernet-fabric-in-large-scale-ai-deployments/"
   },
   {
    "name": "Enfabrica",
@@ -415,7 +418,7 @@
    "status": "public",
    "one_liner": "800G/1.6T transceivers incl. LPO",
    "url": "https://www.eoptolink.com",
-   "source": "https://www.eoptolink.com"
+   "source": "https://eoptolink.com/news/13-new-products/352-eoptolink-releases-osfp-1-6t-dr8-and-2fr4-series-transceivers-for-ai-ml-clusters-and-cloud-datacenter-networks"
   },
   {
    "name": "Eviden / Bull",
@@ -513,14 +516,19 @@
    "name": "Gigabyte (Giga Computing)",
    "kind": "company",
    "subsegments": [
-    "n3.servers"
+    "n3.servers",
+    "n4.neo"
    ],
    "hq": "TW",
    "region": "Asia-Pacific",
    "status": "public",
    "one_liner": "GPU servers and rack-scale systems",
    "url": "https://www.gigabyte.com",
-   "source": "https://www.gigabyte.com"
+   "source": "https://www.gigabyte.com/us/topics/ai-factory",
+   "aka": [
+    "GIGAPOD",
+    "GigatokeN"
+   ]
   },
   {
    "name": "GigaIO",
@@ -596,7 +604,7 @@
     "cost"
    ],
    "url": "https://hedgehog.cloud",
-   "source": "https://hedgehog.cloud"
+   "source": "https://hedgehog.cloud/product"
   },
   {
    "name": "Hewlett Packard Enterprise",
@@ -621,7 +629,7 @@
     "enterprise"
    ],
    "url": "https://www.hpe.com",
-   "source": "https://www.hpe.com",
+   "source": "https://www.hpe.com/us/en/newsroom/press-release/2025/07/hewlett-packard-enterprise-closes-acquisition-of-juniper-networks-to-offer-industry-leading-comprehensive-cloud-native-ai-driven-portfolio.html",
    "note": "Closed Juniper Networks acquisition (Jul 2025)"
   },
   {
@@ -759,7 +767,7 @@
    "parent": "Iron Mountain",
    "one_liner": "Data-centre ITAD and hardware resale (incl. ITRenew)",
    "url": "https://www.ironmountain.com",
-   "source": "https://www.ironmountain.com"
+   "source": "https://www.ironmountain.com/services/it-asset-lifecycle-management/data-center-decommissioning"
   },
   {
    "name": "Jabil",
@@ -803,7 +811,7 @@
    "parent": "HPE (2025)",
    "one_liner": "QFX/PTX switching and routing for AI data centres",
    "url": "https://www.juniper.net",
-   "source": "https://www.juniper.net"
+   "source": "https://www.hpe.com/us/en/newsroom/press-release/2025/07/hewlett-packard-enterprise-closes-acquisition-of-juniper-networks-to-offer-industry-leading-comprehensive-cloud-native-ai-driven-portfolio.html"
   },
   {
    "name": "Lenovo ISG",
@@ -855,7 +863,7 @@
    "tags": [
     "performance"
    ],
-   "url": "https://lightmatter.co",
+   "url": "https://lightmatter.com",
    "source": "https://lightmatter.co"
   },
   {
@@ -883,15 +891,16 @@
    "status": "public",
    "one_liner": "EML/CW lasers, transceivers and optical circuit switches",
    "url": "https://www.lumentum.com",
-   "source": "https://www.tomshardware.com/tech-industry/semiconductors/marvell-to-buy-lumentum-in-usd115-billion-all-stock-deal-combined-company-to-supply-scale-up-and-scale-in-optics-for-ai-data-centers",
+   "source": "https://investor.marvell.com/news-events/press-releases/detail/1040/marvell-and-lumentum-to-combine-creating-a-category-leader-in-ai-connectivity",
    "parent": "Marvell (agreed Nov 2026)",
-   "note": "Pending acquisition by Marvell (all-stock, ~$115B EV, announced Nov 2026); close expected H1 2028. NOT yet closed."
+   "note": "Marvell all-stock deal announced 2 Nov 2026, implied EV ~$115B (4.5 MRVL shares per LITE share); expected close 1H 2028, subject to both shareholder votes and regulatory approvals"
   },
   {
    "name": "MinIO",
    "kind": "company",
    "subsegments": [
-    "n3.storage"
+    "n3.storage",
+    "n8.memory"
    ],
    "hq": "US",
    "region": "North America",
@@ -900,25 +909,32 @@
    "tags": [
     "developer"
    ],
-   "url": "https://min.io",
-   "source": "https://min.io"
+   "url": "https://www.min.io",
+   "source": "https://www.min.io/product/aistor",
+   "aka": [
+    "AIStor",
+    "MemKV"
+   ]
   },
   {
    "name": "Mirantis",
    "kind": "company",
    "subsegments": [
     "n3.mgmt",
-    "n4.stack"
+    "n4.stack",
+    "n7.route"
    ],
    "hq": "US",
    "region": "North America",
-   "status": "private",
+   "status": "acquired",
    "one_liner": "k0rdent open-source platform for GPU infrastructure management",
    "tags": [
     "open-source"
    ],
    "url": "https://www.mirantis.com",
-   "source": "https://www.mirantis.com"
+   "source": "https://www.mirantis.com/company/press-center/",
+   "parent": "IREN (2026)",
+   "note": "IREN announced the acquisition on 4 May 2026 (reported $625M) and completed it on 30 Jul 2026; Mirantis still sells k0rdent AI and, since Dec 2026, an Enterprise AI Gateway with model access governance and spend limits."
   },
   {
    "name": "MiTAC Computing",
@@ -948,7 +964,7 @@
     "enterprise"
    ],
    "url": "https://www.netapp.com",
-   "source": "https://www.netapp.com"
+   "source": "https://www.netapp.com/newsroom/press-releases/news-rel-20260623-280939/"
   },
   {
    "name": "Netweb Technologies",
@@ -982,7 +998,10 @@
    ],
    "url": "https://nexthop.ai",
    "source": "https://siliconangle.com/2026/03/10/ai-networking-startup-nexthop-ai-raises-500m-launches-new-switches/",
-   "note": "$500M Series B at $4.2B valuation (Mar 2026)"
+   "note": "$500M Series B at $4.2B valuation (Mar 2026)",
+   "stage": "Series B",
+   "last_round": "$500M Series B at $4.2B valuation, led by Lightspeed (Mar 2026)",
+   "round_source": "https://siliconangle.com/2026/03/10/ai-networking-startup-nexthop-ai-raises-500m-launches-new-switches/"
   },
   {
    "name": "nEye",
@@ -1104,7 +1123,7 @@
    "source": "https://www.prysmian.com"
   },
   {
-   "name": "Pure Storage",
+   "name": "Everpure",
    "kind": "company",
    "subsegments": [
     "n3.storage"
@@ -1112,9 +1131,13 @@
    "hq": "US",
    "region": "North America",
    "status": "public",
-   "one_liner": "All-flash arrays; FlashBlade//EXA for AI",
-   "url": "https://www.purestorage.com",
-   "source": "https://www.purestorage.com"
+   "one_liner": "All-flash storage and data management; FlashBlade//EXA for AI",
+   "url": "https://www.everpuredata.com",
+   "source": "https://www.purestorage.com/company/newsroom/press-releases/pure-storage-becomes-everpure.html",
+   "aka": [
+    "Pure Storage"
+   ],
+   "note": "Renamed from Pure Storage (Feb 2026); announced intent to acquire 1touch (data security), not confirmed closed"
   },
   {
    "name": "Quanta Computer (QCT)",
@@ -1140,7 +1163,7 @@
    "status": "private",
    "one_liner": "Scale-out file storage across on-prem and cloud",
    "url": "https://qumulo.com",
-   "source": "https://qumulo.com"
+   "source": "https://qumulo.com/use-cases/ai-and-ml"
   },
   {
    "name": "Ruijie Networks",
@@ -1200,7 +1223,7 @@
    "parent": "Sims Limited",
    "one_liner": "IT asset disposition and hardware reuse for hyperscalers",
    "url": "https://www.simslifecycle.com",
-   "source": "https://www.simslifecycle.com"
+   "source": "https://www.simslifecycle.com/data-center/hyperscale/"
   },
   {
    "name": "Source Photonics",
@@ -1219,14 +1242,18 @@
    "name": "Spectro Cloud",
    "kind": "company",
    "subsegments": [
-    "n3.mgmt"
+    "n3.mgmt",
+    "n4.stack"
    ],
    "hq": "US",
    "region": "North America",
    "status": "private",
    "one_liner": "Palette Kubernetes and bare-metal fleet management incl. AI edge",
    "url": "https://www.spectrocloud.com",
-   "source": "https://www.spectrocloud.com"
+   "source": "https://www.spectrocloud.com/news/spectro-cloud-raises-100-million-series-d-to-accelerate-production-ai-adoption",
+   "stage": "Series C+",
+   "last_round": "$100M Series D (Jul 2026)",
+   "round_source": "https://www.spectrocloud.com/news/spectro-cloud-raises-100-million-series-d-to-accelerate-production-ai-adoption"
   },
   {
    "name": "Sterlite Technologies (STL)",
@@ -1270,7 +1297,7 @@
     "performance"
    ],
    "url": "https://www.supermicro.com",
-   "source": "https://www.supermicro.com"
+   "source": "https://www.supermicro.com/en/solutions/ai-supercluster"
   },
   {
    "name": "TE Connectivity",
@@ -1283,7 +1310,7 @@
    "status": "public",
    "one_liner": "High-speed copper interconnect and cable assemblies",
    "url": "https://www.te.com",
-   "source": "https://www.te.com"
+   "source": "https://www.te.com/en/products/fiber-optics/intersection/optical-transceiver.html"
   },
   {
    "name": "TES",
@@ -1365,7 +1392,7 @@
    "status": "private",
    "one_liner": "Parallel file system (ex-Panasas) for AI/HPC",
    "url": "https://www.vdura.com",
-   "source": "https://www.vdura.com"
+   "source": "https://www.vdura.com/2026/09/30/vdura-data-platform-v12-now-generally-available-the-hyperscaler-storage-playbook-to-ai-factories-and-neoclouds-on-supermicro/"
   },
   {
    "name": "WEKA",
@@ -2058,6 +2085,117 @@
    ],
    "url": "https://github.com/warewulf/warewulf",
    "source": "https://github.com/warewulf/warewulf"
+  },
+  {
+   "name": "Lucidean",
+   "kind": "company",
+   "subsegments": [
+    "n3.optics",
+    "n2.photonic"
+   ],
+   "hq": "US",
+   "region": "North America",
+   "status": "private",
+   "stage": "Series A",
+   "last_round": "$44M Series A (Dec 2026; led by Socratic Partners)",
+   "round_source": "https://www.unite.ai/lucidean-raises-44m-series-a-to-commercialize-ai-data-center-optics/",
+   "one_liner": "Optical interconnect technology restoring signal strength at 400Gb per lane for AI data-centre links",
+   "url": "https://www.lucidean-inc.com/",
+   "source": "https://www.unite.ai/lucidean-raises-44m-series-a-to-commercialize-ai-data-center-optics/"
+  },
+  {
+   "name": "CScale",
+   "kind": "company",
+   "subsegments": [
+    "n3.scaleup",
+    "n3.optics",
+    "n2.photonic"
+   ],
+   "hq": "US",
+   "region": "North America",
+   "status": "private",
+   "stage": "Series C+",
+   "last_round": "$145M Series C (Sep 2026; led by Atreides; $188M total)",
+   "round_source": "https://thenextweb.com/news/cscale-145m-series-c-optical-interconnect-ai",
+   "one_liner": "Optical scale-up interconnect: integrated light engine SoCs linking thousands of accelerators across racks",
+   "url": "https://cscale.ai",
+   "source": "https://siliconangle.com/2026/09/30/scale-up-interconnect-startup-cscale-launches-with-188m-in-funding/"
+  },
+  {
+   "name": "PicoJool",
+   "kind": "company",
+   "subsegments": [
+    "n3.optics",
+    "n2.photonic"
+   ],
+   "hq": "US",
+   "region": "North America",
+   "status": "private",
+   "stage": "Series A",
+   "last_round": "$27.5M Series A (Sep 2026; led by Socratic Partners)",
+   "round_source": "https://www.sdxcentral.com/news/pat-gelsinger-backed-optical-startup-raises-275m-to-scale-vcsels-for-ai-links/",
+   "one_liner": "VCSEL-based optical chips and modules for AI scale-up links",
+   "url": "https://www.picojool.com/",
+   "source": "https://www.sdxcentral.com/news/pat-gelsinger-backed-optical-startup-raises-275m-to-scale-vcsels-for-ai-links/"
+  },
+  {
+   "name": "Lumilens",
+   "aka": [
+    "LumiCore"
+   ],
+   "kind": "company",
+   "subsegments": [
+    "n3.optics",
+    "n3.scaleup",
+    "n2.photonic",
+    "n2.net"
+   ],
+   "hq": "US",
+   "region": "North America",
+   "status": "private",
+   "stage": "Series C+",
+   "last_round": "$700M+ Series C at $5.51B valuation (Aug 2026; >$900M total)",
+   "round_source": "https://www.financialcontent.com/article/bizwire-2026-8-6-lumilens-emerges-from-stealth-with-more-than-900-million-in-funding-to-break-ais-connectivity-bottlenecks-in-the-data-center",
+   "one_liner": "Optical connectivity for AI: CPO/NPO scale-up silicon and systems plus 800G/1.6T pluggable transceivers",
+   "url": "https://lumilens.com",
+   "source": "https://www.financialcontent.com/article/bizwire-2026-8-6-lumilens-emerges-from-stealth-with-more-than-900-million-in-funding-to-break-ais-connectivity-bottlenecks-in-the-data-center",
+   "note": "Emerged from stealth Aug 2026 with more than $900M total funding"
+  },
+  {
+   "name": "UBIX",
+   "aka": [
+    "Sichuan Fanlian Yuzhi Technology",
+    "UbiPower"
+   ],
+   "kind": "company",
+   "subsegments": [
+    "n3.storage"
+   ],
+   "hq": "CN",
+   "region": "China",
+   "status": "private",
+   "stage": "Series A",
+   "last_round": "RMB 80M Series A (Dec 2026)",
+   "round_source": "https://www.unite.ai/ubix-raises-rmb-80m-series-a-to-expand-ai-storage-and-inference/",
+   "one_liner": "Distributed all-flash storage platform (UbiPower 18000) for AI training and inference",
+   "url": "https://ubix.cn",
+   "source": "https://www.unite.ai/ubix-raises-rmb-80m-series-a-to-expand-ai-storage-and-inference/"
+  },
+  {
+   "name": "Folio Photonics",
+   "kind": "company",
+   "subsegments": [
+    "n3.storage"
+   ],
+   "hq": "US",
+   "region": "North America",
+   "status": "private",
+   "stage": "Series A",
+   "last_round": "$16M Series A-2 (Dec 2026)",
+   "round_source": "https://www.storagenewsletter.com/2026/12/18/folio-photonics-raises-16m-to-break-ais-data-storage-bottleneck/",
+   "one_liner": "Optical disc archive storage for AI-scale data at low cost and energy",
+   "url": "https://foliophotonics.com/",
+   "source": "https://www.storagenewsletter.com/2026/12/18/folio-photonics-raises-16m-to-break-ais-data-storage-bottleneck/"
   }
  ]
 }

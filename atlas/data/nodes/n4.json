@@ -254,22 +254,23 @@
    "subsegments": [
     "n4.serverless",
     "n7.api",
-    "n7.opt"
+    "n7.opt",
+    "n6.train"
    ],
    "hq": "US",
    "region": "North America",
    "status": "private",
    "stage": "Series C+",
-   "last_round": "$1.5B round at $13B valuation, Jun 2026",
-   "round_source": "https://www.baseten.co",
+   "last_round": "$3B Series G at up to $30B valuation, co-led by Sands Capital and Altimeter (Dec 2026)",
+   "round_source": "https://generalatlantic.com/media-article/baseten-raises-3-billion-to-help-companies-build-durable-intelligence",
    "one_liner": "Inference platform with dedicated and autoscaling GPU deployments",
    "tags": [
     "performance",
     "enterprise"
    ],
    "url": "https://www.baseten.co",
-   "source": "https://www.baseten.co",
-   "note": "Raised $1.5B at $13B valuation (Jun 2026)"
+   "source": "https://generalatlantic.com/media-article/baseten-raises-3-billion-to-help-companies-build-durable-intelligence",
+   "note": "Raised $3B in two tranches at $26B and $30B (Dec 2026); Baseten Training is GA"
   },
   {
    "name": "Beam",
@@ -1015,7 +1016,10 @@
    "status": "private",
    "one_liner": "GPU cloud with Asia-Pacific footprint (Taiwan roots)",
    "url": "https://www.gmicloud.ai",
-   "source": "https://www.gmicloud.ai"
+   "source": "https://www.gmicloud.ai",
+   "stage": "Series B",
+   "last_round": "$223M Series B equity plus $445M credit facility (Oct 2026)",
+   "round_source": "https://thenextweb.com/news/gmi-cloud-668m-series-b-nvidia-archiv-ctbc"
   },
   {
    "name": "GMO GPU Cloud",
@@ -1104,7 +1108,10 @@
    "name": "Grafana Labs",
    "kind": "company",
    "subsegments": [
-    "n4.ops"
+    "n4.ops",
+    "n6.open",
+    "n6.domain",
+    "n8.eval"
    ],
    "hq": "US",
    "region": "North America",
@@ -1114,7 +1121,8 @@
     "open-source"
    ],
    "url": "https://grafana.com",
-   "source": "https://grafana.com"
+   "source": "https://grafana.com/press/2026/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
+   "note": "10 Dec 2026: O11y-1 Flash observability model (Apache 2.0 open weights) and Gavel-1 agent-judge models (Flash and Nano open weight)"
   },
   {
    "name": "Harness Cloud Cost Management",
@@ -1236,8 +1244,8 @@
     "developer"
    ],
    "url": "https://huggingface.co",
-   "source": "https://semafor.com/article/09/03/2026/nvidia-to-buy-hugging-face-for-nearly-13-billion",
-   "note": "NVIDIA agreed to acquire Hugging Face for about $12.9B (Sep 2026); still pending. NVIDIA said on its 17 Nov 2026 earnings call that the deal remains on track after the CEO change. US DOJ reportedly making inquiries (Oct 2026)",
+   "source": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000078/nvda-20260902.htm",
+   "note": "NVIDIA definitive agreement 2 Sep 2026: ~$11.9B to stockholders plus up to ~$1.0B retention equity; expected close 1H 2027 subject to regulatory approvals. NVIDIA said on 17 Nov 2026 the deal remains on track; US DOJ reportedly making inquiries (Oct 2026)",
    "parent": "NVIDIA (agreed Sep 2026)"
   },
   {
@@ -3999,6 +4007,24 @@
    ],
    "url": "https://github.com/volcano-sh/volcano",
    "source": "https://github.com/volcano-sh/volcano"
+  },
+  {
+   "name": "PaleBlueDot AI",
+   "kind": "company",
+   "subsegments": [
+    "n4.neo",
+    "n4.market",
+    "n4.serverless"
+   ],
+   "hq": "US",
+   "region": "North America",
+   "status": "private",
+   "stage": "Series C+",
+   "last_round": "$200M Series C at $3.2B valuation (Oct 2026; led by ComputeCore)",
+   "round_source": "https://dealroom.co/news/158436-palebluedot-ai-raises-200m-series-c-to-expand-gpu-compute/",
+   "one_liner": "GPU cloud combining owned clusters, a GPU marketplace and serverless inference",
+   "url": "https://palebluedot.ai/",
+   "source": "https://siliconangle.com/2026/01/29/gpu-cluster-marketplace-palebluedot-ai-raises-150M-1b-valuation/"
   }
  ]
 }
