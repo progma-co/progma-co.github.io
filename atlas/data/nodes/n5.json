@@ -44,9 +44,12 @@
    "tags": [
     "performance"
    ],
-   "url": "https://www.afterquery.com",
+   "url": "https://afterquery.com",
    "source": "https://rl-list.com/",
-   "note": "~$30.5M raised"
+   "note": "~$30.5M raised",
+   "stage": "Series A",
+   "last_round": "$30M Series A at $300M valuation, led by Altos Ventures (Apr 2026)",
+   "round_source": "https://dealroom.co/news/127302-afterquery-hits-100m-run-rate-as-it-reveals-30m-series-a-backed-by-ai-la/"
   },
   {
    "name": "Aindo",
@@ -194,7 +197,8 @@
    "kind": "company",
    "subsegments": [
     "n5.curation",
-    "n5.synth"
+    "n5.synth",
+    "n5.rlenv"
    ],
    "hq": "US",
    "region": "North America",
@@ -204,7 +208,10 @@
     "open-source"
    ],
    "url": "https://www.bespokelabs.ai",
-   "source": "https://www.bespokelabs.ai"
+   "source": "https://www.bespokelabs.ai",
+   "stage": "Series A",
+   "last_round": "$40M total incl. Series A led by Wing VC (Jul 2026)",
+   "round_source": "https://thenextweb.com/news/bespoke-labs-40m-ai-agent-training-environments"
   },
   {
    "name": "Betterdata",
@@ -639,7 +646,10 @@
     "performance"
    ],
    "url": "https://deccan.ai",
-   "source": "https://deccan.ai"
+   "source": "https://deccan.ai",
+   "stage": "Series A",
+   "last_round": "$25M Series A led by A91 Partners (Mar 2026)",
+   "round_source": "https://techcrunch.com/2026/03/25/deccan-ai-raises-25m-as-ai-training-push-relies-on-india-based-workforce"
   },
   {
    "name": "Deeptune",
@@ -933,7 +943,10 @@
     "performance"
    ],
    "url": "https://halluminate.ai",
-   "source": "https://halluminate.ai"
+   "source": "https://halluminate.ai",
+   "stage": "Series A",
+   "last_round": "$30M Series A led by Oak HC/FT (Oct 2026)",
+   "round_source": "https://dealroom.co/news/158387-nine-person-halluminate-raises-30m-to-train-ai-for-finance-work/"
   },
   {
    "name": "Handshake AI",
@@ -1064,7 +1077,10 @@
    ],
    "url": "https://idler.ai/",
    "source": "https://ycombinator.com/companies/idler",
-   "note": "$9M seed led by Paradigm"
+   "note": "$9M seed led by Paradigm",
+   "stage": "Pre-seed/Seed",
+   "last_round": "$9M seed led by Paradigm (Aug 2026)",
+   "round_source": "https://dealroom.co/news/146192-idler-raises-9m-seed-from-paradigm-to-build-rl-environments/"
   },
   {
    "name": "IMATAG",
@@ -1090,14 +1106,15 @@
    ],
    "hq": "IN",
    "region": "India",
-   "status": "private",
+   "status": "acquired",
    "one_liner": "Expert annotation and RLHF services, strong in medical, autonomous driving and geospatial data",
    "tags": [
     "performance"
    ],
    "url": "https://imerit.net",
-   "source": "https://imerit.net",
-   "note": "Operations centred in India; corporate HQ also in US"
+   "source": "https://www.exlservice.com/about/newsroom/exl-completes-acquisition-of-imerit-accelerating-enterprise-ai-leadership",
+   "note": "EXL completed the acquisition on 3 Aug 2026; iMerit runs as a unit of EXL. Operations centred in India; corporate HQ also in US",
+   "parent": "EXL (2026)"
   },
   {
    "name": "Innodata",
@@ -1784,8 +1801,8 @@
    "region": "North America",
    "status": "private",
    "stage": "Series C+",
-   "last_round": "$100M Series D, May 2025",
-   "round_source": "https://enterprisedna.co/resources/ai-map/company/snorkel-ai",
+   "last_round": "$350M at $3.5B valuation, co-led by Insight Partners and S32 (Sep 2026)",
+   "round_source": "https://dealroom.co/news/155451-snorkel-ai-raises-350m-at-3-5b-valuation-on-ai-data-demand/",
    "one_liner": "Programmatic labelling platform and expert-data services for frontier labs and enterprises",
    "tags": [
     "performance",
@@ -3275,6 +3292,82 @@
    "one_liner": "Evaluation data for scientific AI",
    "url": "https://tacitlabs.co",
    "source": "https://www.tacitlabs.co/blog/announcing-tacit-labs-series-a"
+  },
+  {
+   "name": "Pangram",
+   "aka": [
+    "Pangram Labs"
+   ],
+   "kind": "company",
+   "subsegments": [
+    "n5.gov"
+   ],
+   "hq": "US",
+   "region": "North America",
+   "status": "private",
+   "stage": "Series A",
+   "last_round": "$50M Series A led by a16z (Dec 2026)",
+   "round_source": "https://techintelpro.com/news/ai/enterprise-ai/pangram-raises-50m-series-a-led-by-andreessen-horowitz",
+   "one_liner": "Detectors that identify AI-generated text, images and video.",
+   "url": "https://www.pangram.com",
+   "source": "https://techintelpro.com/news/ai/enterprise-ai/pangram-raises-50m-series-a-led-by-andreessen-horowitz",
+   "note": "Reported $250M valuation (Unite.AI). HQ not in source (US assumed). Segment fit borderline: provenance/detection."
+  },
+  {
+   "name": "Aktoria Robotics",
+   "kind": "company",
+   "subsegments": [
+    "n5.physical"
+   ],
+   "hq": "US",
+   "region": "North America",
+   "status": "private",
+   "stage": "Pre-seed/Seed",
+   "last_round": "$6M seed (Dec 2026; led by Accel)",
+   "round_source": "https://roboticsandautomationnews.com/2026/12/16/aktoria-robotics-6-million-seed-real-world-data/108772/",
+   "one_liner": "Teleoperation service that collects real-world robot training data for robotic foundation models",
+   "url": "https://www.aktoria.com/",
+   "source": "https://roboticsandautomationnews.com/2026/12/16/aktoria-robotics-6-million-seed-real-world-data/108772/"
+  },
+  {
+   "name": "MaxInsights",
+   "aka": [
+    "MaxGlove",
+    "MaxLoop"
+   ],
+   "kind": "company",
+   "subsegments": [
+    "n5.physical"
+   ],
+   "hq": "US",
+   "region": "North America",
+   "status": "private",
+   "stage": "Pre-seed/Seed",
+   "last_round": "$30M seed (Oct 2026; led by Peak XV)",
+   "round_source": "https://www.hpcwire.com/bigdatawire/this-just-in/maxinsights-raises-30m-to-build-physical-ai-datasets-from-everyday-work/",
+   "one_liner": "Physical-AI datasets from everyday work, with tactile glove capture and scoring software",
+   "url": "https://maxinsights.ai",
+   "source": "https://www.hpcwire.com/bigdatawire/this-just-in/maxinsights-raises-30m-to-build-physical-ai-datasets-from-everyday-work/"
+  },
+  {
+   "name": "Ropedia",
+   "aka": [
+    "HOMIE"
+   ],
+   "kind": "company",
+   "subsegments": [
+    "n5.physical"
+   ],
+   "hq": "SG",
+   "region": "Asia-Pacific",
+   "status": "private",
+   "stage": "Pre-seed/Seed",
+   "last_round": "$22M pre-Series A (Jul 2026)",
+   "round_source": "https://www.therobotreport.com/ropedia-raises-22m-scale-data-collection-training-robots/",
+   "one_liner": "Head-mounted 360-degree capture device and data collection for training robots",
+   "url": "https://ropedia.com/",
+   "source": "https://www.therobotreport.com/ropedia-raises-22m-scale-data-collection-training-robots/",
+   "note": "HQ unconfirmed: offices in Singapore and Mountain View"
   }
  ]
 }

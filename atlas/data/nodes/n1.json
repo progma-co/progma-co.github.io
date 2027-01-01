@@ -436,8 +436,8 @@
    "region": "North America",
    "status": "private",
    "stage": "Series A",
-   "last_round": "$21M Series A, Oct 2025",
-   "round_source": "https://convergedigest.com/chipagents-raises-21m-to-bring-agentic-ai-to-chip-design/",
+   "last_round": "$60M Series A2 extension led by B Capital (Aug 2026)",
+   "round_source": "https://semiwiki.com/eda/372067-chipagent-raises-130-million-and-why-it-matters/",
    "one_liner": "Agentic AI for RTL design and verification",
    "tags": [
     "performance",
@@ -1081,9 +1081,12 @@
    "region": "North America",
    "status": "acquired",
    "parent": "GlobalFoundries (2025)",
-   "one_liner": "RISC-V CPU IP for automotive and data-centre",
+   "one_liner": "RISC-V CPU and AI-acceleration IP for automotive, physical-AI and data-centre silicon",
    "url": "https://mips.com",
-   "source": "https://mips.com"
+   "source": "https://mips.com/wp-content/uploads/2026/09/MIPS-Overview-Sept-2026.pdf",
+   "aka": [
+    "MIPS by GF"
+   ]
   },
   {
    "name": "MosChip Technologies",
@@ -1313,7 +1316,7 @@
    "status": "public",
    "one_liner": "Packaging materials, CMP slurries, high-purity gases",
    "url": "https://www.resonac.com",
-   "source": "https://www.resonac.com"
+   "source": "https://www.resonac.com/sites/default/files/2025-09/JOINT3irHPe.pdf"
   },
   {
    "name": "Ricursive Intelligence",
@@ -1399,25 +1402,26 @@
    "hq": "JP",
    "region": "Asia-Pacific",
    "status": "public",
-   "one_liner": "Wafer cleaning equipment",
+   "one_liner": "Wafer cleaning, coat/develop, anneal, metrology, inspection and advanced-packaging lithography equipment",
    "url": "https://www.screen.co.jp",
-   "source": "https://www.screen.co.jp"
+   "source": "https://www.screen.co.jp/spe/en/process"
   },
   {
    "name": "Semidynamics",
    "kind": "company",
    "subsegments": [
-    "n1.ip"
+    "n1.ip",
+    "n2.startup"
    ],
    "hq": "ES",
    "region": "Europe",
    "status": "private",
-   "one_liner": "RISC-V CPU, vector and tensor IP combined into licensable AI processing elements",
+   "one_liner": "RISC-V AI inference chips with LPDDR memory, boards and liquid-cooled racks, plus licensable RISC-V IP",
    "tags": [
     "performance"
    ],
    "url": "https://semidynamics.com",
-   "source": "https://semidynamics.com"
+   "source": "https://semidynamics.com/ai-systems"
   },
   {
    "name": "Semifive",
@@ -1460,7 +1464,7 @@
    "parent": "Siemens",
    "one_liner": "Calibre physical verification, Questa, Aprisa; Altair simulation since 2025",
    "tags": [],
-   "url": "https://eda.sw.siemens.com",
+   "url": "https://www.siemens.com/en-us/solutions/electronic-design-automation/",
    "source": "https://eda.sw.siemens.com",
    "note": "Siemens completed Altair acquisition (Mar 2025)"
   },
@@ -1505,9 +1509,12 @@
    "hq": "US",
    "region": "North America",
    "status": "public",
-   "one_liner": "TCAD, analog/mixed-signal EDA and IP",
+   "one_liner": "TCAD, custom IC design EDA and licensed IP including Mixel MIPI PHYs",
    "url": "https://silvaco.com",
-   "source": "https://silvaco.com"
+   "source": "https://silvaco.com/products/design/",
+   "aka": [
+    "Mixel"
+   ]
   },
   {
    "name": "SK hynix",
@@ -1644,7 +1651,7 @@
     "performance"
    ],
    "url": "https://www.synopsys.com",
-   "source": "https://www.synopsys.com",
+   "source": "https://www.synopsys.com/blogs/chip-design/synopsys-ai-eda-tools.html",
    "note": "Closed Ansys acquisition (Jul 2025); sold ARC processor IP to GlobalFoundries and Optical Solutions to Keysight"
   },
   {
@@ -1742,7 +1749,7 @@
    "parent": "Hero Electronix",
    "one_liner": "Indian semiconductor engineering, design and test services",
    "url": "https://www.tessolve.com",
-   "source": "https://www.tessolve.com"
+   "source": "https://www.tessolve.com/asic/"
   },
   {
    "name": "Tokyo Electron",
@@ -1753,9 +1760,9 @@
    "hq": "JP",
    "region": "Asia-Pacific",
    "status": "public",
-   "one_liner": "Coater/developers, etch, deposition, cleaning",
+   "one_liner": "Coater/developers, etch, deposition, cleaning, wafer probers and 3D-integration bonders",
    "url": "https://www.tel.com",
-   "source": "https://www.tel.com"
+   "source": "https://www.tel.com/product/all/index.html"
   },
   {
    "name": "Tokyo Ohka Kogyo (TOK)",
@@ -1798,7 +1805,7 @@
     "performance"
    ],
    "url": "https://www.tsmc.com",
-   "source": "https://www.tsmc.com"
+   "source": "https://pr.tsmc.com/english/news/3302"
   },
   {
    "name": "UMC",
@@ -1809,9 +1816,9 @@
    "hq": "TW",
    "region": "Asia-Pacific",
    "status": "public",
-   "one_liner": "Mature-node foundry and interposer supplier",
+   "one_liner": "Mature-node foundry supplying interposers and deep-trench capacitors for AI/HPC power delivery",
    "url": "https://www.umc.com",
-   "source": "https://www.umc.com"
+   "source": "https://www.umc.com/en/News/press_release/Content/technology_related/20261022"
   },
   {
    "name": "Unimicron",
@@ -1851,7 +1858,7 @@
    "status": "private",
    "one_liner": "Semiconductor yield management and test-data analytics software",
    "url": "https://yieldwerx.com",
-   "source": "https://yieldwerx.com"
+   "source": "http://yieldwerx.com/solutions/customers/eda-vendor/"
   },
   {
    "name": "YMTC",
@@ -2484,7 +2491,7 @@
    "status": "private",
    "one_liner": "ASIC and SoC design services from RTL to GDSII, plus a RISC-V microcontroller platform",
    "url": "https://signoffsemiconductors.com",
-   "source": "https://signoffsemiconductors.com"
+   "source": "https://signoffsemiconductors.com/custom-silicon-for-ai-startups/"
   }
  ]
 }
